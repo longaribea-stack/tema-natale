@@ -18,7 +18,7 @@ def configurato() -> bool:
 
 def iscrivi(*, email: str, nome: str | None, compleanno: str, ora: str, luogo: str | None,
             ascendente: str, luna: str, sole: str, nakshatra: str, mahadasha: str | None,
-            newsletter: bool, ip: str | None) -> bool:
+            newsletter: bool, ip: str | None, motivo: str = "") -> bool:
     """Crea o aggiorna il contatto. Restituisce True se MailerLite ha accettato.
 
     I campi personalizzati devono esistere in MailerLite con queste chiavi;
@@ -45,6 +45,7 @@ def iscrivi(*, email: str, nome: str | None, compleanno: str, ora: str, luogo: s
             "nakshatra": nakshatra,
             "mahadasha": mahadasha or "",
             "consenso_marketing": "si" if newsletter else "no",
+            "motivo": motivo,          # risposta alla domanda iniziale
         },
         "groups": gruppi,
     }

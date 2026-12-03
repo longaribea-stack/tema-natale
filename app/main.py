@@ -13,7 +13,7 @@ from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, EmailStr, Field
 
-from . import interpretazione, mailerlite
+from . import lettura, mailerlite
 from .calcolo import DatiNascita, ErroreInput, calcola_tema
 from .carta_svg import carta_svg
 
@@ -65,6 +65,7 @@ class Richiesta(BaseModel):
     email: EmailStr | None = None
     consenso_privacy: bool = False
     consenso_newsletter: bool = False
+    motivo: str | None = Field(None, max_length=40, description="Risposta alla domanda iniziale (id)")
     sito_web: str | None = Field(None, description="Campo trappola per i bot: deve restare vuoto")
 
 
@@ -92,21 +93,11 @@ def tema_natale(req: Richiesta, request: Request, background: BackgroundTasks) -
     per_chiave = {p["chiave"]: p for p in tema["pianeti"]}
     luna, sole = per_chiave["luna"], per_chiave["sole"]
     d = tema["dasha"]
-    ad = next((a for a in d["antardasha_corrente"] if a["in_corso"]), None)
-    nak = TESTI["nakshatra"][luna["nakshatra"]]
 
     risposta = {
         "nascita": {"data": req.data, "ora": req.ora, "luogo": req.luogo, "lat": req.lat, "lon": req.lon},
         **tema,
-        "sintesi": interpretazione.letture(tema),
-        "janma_nakshatra": {"nome": luna["nakshatra"], "pada": luna["pada"],
-                            "signore": luna["nakshatra_signore"], **nak},
-        "periodo_attuale": {
-            "mahadasha": d["mahadasha_corrente"],
-            "mahadasha_testo": TESTI["dasha"].get(d["mahadasha_corrente"] or "", ""),
-            "antardasha": ad["signore"] if ad else None,
-            "antardasha_testo": TESTI["dasha"].get(ad["signore"], "") if ad else "",
-        },
+        "lettura": lettura.componi(tema, req.motivo),
         "invito": TESTI["invito"],
     }
     if req.includi_svg:
@@ -117,7 +108,8 @@ def tema_natale(req: Richiesta, request: Request, background: BackgroundTasks) -
             mailerlite.iscrivi, email=req.email, nome=req.nome, compleanno=req.data, ora=req.ora,
             luogo=req.luogo, ascendente=tema["lagna"]["rashi"], luna=luna["rashi"], sole=sole["rashi"],
             nakshatra=luna["nakshatra"], mahadasha=d["mahadasha_corrente"],
-            newsletter=req.consenso_newsletter, ip=ip or None)
+            newsletter=req.consenso_newsletter, ip=ip or None,
+            motivo=(lettura.opzione(req.motivo) or {}).get("etichetta", ""))
     return risposta
 
 
@@ -135,6 +127,12 @@ def configurazione() -> dict:
     """Usata dalla pagina per sapere se chiedere l'email."""
     return {"email_obbligatoria": EMAIL_OBBLIGATORIA,
             "privacy_url": os.getenv("PRIVACY_URL", "https://beatricelongari.com/privacy-policy/")}
+
+
+@app.get("/api/domanda")
+def domanda() -> dict:
+    """La domanda iniziale con le risposte e le schermate "specchio"."""
+    return lettura.T["domanda_iniziale"]
 
 
 @app.get("/api/salute")
