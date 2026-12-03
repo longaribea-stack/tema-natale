@@ -1,0 +1,233 @@
+{
+  "_nota": "Testi per la lettura del signore del segno e delle case. Il signore viene descritto componendo: natura del pianeta, casa (bhava), segno, dignità, retrogradazione, combustione, pianeti accanto e il testo 'signore_in_casa'. {pianeta} viene sostituito dal nome; {o} diventa 'a' per Luna e Venere, 'o' per gli altri.",
+  "di_cosa": {
+    "lagna": "del tuo Ascendente",
+    "luna": "del segno in cui si trova la tua Luna",
+    "sole": "del segno in cui si trova il tuo Sole"
+  },
+  "graha": {
+    "sole": {
+      "nome": "Sole",
+      "sanscrito": "Surya",
+      "breve": "anima e volontà",
+      "natura": "il principio dell'anima (atman), della luce e della volontà, il re del sistema planetario"
+    },
+    "luna": {
+      "nome": "Luna",
+      "sanscrito": "Chandra",
+      "breve": "mente ed emozioni",
+      "natura": "la mente che sente (manas), il nutrimento, la madre, la marea delle emozioni"
+    },
+    "marte": {
+      "nome": "Marte",
+      "sanscrito": "Mangala",
+      "breve": "fuoco e azione",
+      "natura": "il guerriero, il fuoco dell'azione e del coraggio, la forza che protegge e che separa"
+    },
+    "mercurio": {
+      "nome": "Mercurio",
+      "sanscrito": "Budha",
+      "breve": "intelletto e parola",
+      "natura": "il principe, l'intelligenza che discerne, la parola, la curiosità che gioca e collega"
+    },
+    "giove": {
+      "nome": "Giove",
+      "sanscrito": "Guru",
+      "breve": "saggezza e grazia",
+      "natura": "il maestro degli dei, la saggezza che espande e la grazia che protegge"
+    },
+    "venere": {
+      "nome": "Venere",
+      "sanscrito": "Shukra",
+      "breve": "amore e bellezza",
+      "natura": "nel mito è Shukracharya, il maestro degli asura, custode della conoscenza che riporta in vita; nel cielo è il pianeta dell'amore, della bellezza e del desiderio che si raffina"
+    },
+    "saturno": {
+      "nome": "Saturno",
+      "sanscrito": "Shani",
+      "breve": "tempo e karma",
+      "natura": "il tempo e il karma, il maestro severo che insegna attraverso la pazienza, il limite e la maturazione"
+    },
+    "rahu": {
+      "nome": "Rahu",
+      "sanscrito": "Rahu",
+      "breve": "desiderio e ricerca",
+      "natura": "la testa del serpente, il desiderio che non si sazia, la spinta verso ciò che ancora non si conosce"
+    },
+    "ketu": {
+      "nome": "Ketu",
+      "sanscrito": "Ketu",
+      "breve": "distacco e intuizione",
+      "natura": "la coda del serpente, il distacco, l'intuizione e la memoria di ciò che si è già attraversato"
+    }
+  },
+  "bhava": {
+    "1": {
+      "nome": "Tanu",
+      "significato": "la casa del corpo e del sé, del modo in cui si entra nella vita"
+    },
+    "2": {
+      "nome": "Dhana",
+      "significato": "la casa delle risorse, della parola, della famiglia d'origine e di ciò che nutre"
+    },
+    "3": {
+      "nome": "Sahaja",
+      "significato": "la casa del coraggio, dell'iniziativa, di fratelli e sorelle, della voce che osa"
+    },
+    "4": {
+      "nome": "Sukha",
+      "significato": "la casa del cuore, della madre, della casa e della pace interiore"
+    },
+    "5": {
+      "nome": "Putra",
+      "significato": "la casa della creatività, dei figli, dell'intelligenza e dei meriti delle vite passate (purva punya)"
+    },
+    "6": {
+      "nome": "Ari",
+      "significato": "la casa degli ostacoli, della salute, del servizio e delle prove che rendono più forti"
+    },
+    "7": {
+      "nome": "Kalatra",
+      "significato": "la casa dell'altro, dell'unione e del patto"
+    },
+    "8": {
+      "nome": "Randhra",
+      "significato": "la casa della trasformazione, dei segreti, delle crisi e di ciò che rinasce"
+    },
+    "9": {
+      "nome": "Dharma",
+      "significato": "la casa del senso, dei maestri, della fede e della fortuna (bhagya)"
+    },
+    "10": {
+      "nome": "Karma",
+      "significato": "la casa dell'azione nel mondo, del ruolo e della vocazione"
+    },
+    "11": {
+      "nome": "Labha",
+      "significato": "la casa dei frutti, dei desideri che si realizzano, delle amicizie e delle comunità"
+    },
+    "12": {
+      "nome": "Vyaya",
+      "significato": "la casa della dissoluzione, del ritiro, dei luoghi lontani e della liberazione (moksha)"
+    }
+  },
+  "colore_segno": {
+    "Mesha": "segno di fuoco mobile governato da Marte, dove l'energia si fa diretta, pioniera, impaziente di cominciare",
+    "Vrishabha": "segno di terra fisso governato da Venere, dove l'energia rallenta, si radica nei sensi e cerca stabilità e bellezza",
+    "Mithuna": "segno d'aria duale governato da Mercurio, dove l'energia si fa curiosa, mobile, bisognosa di scambio",
+    "Karka": "segno d'acqua mobile governato dalla Luna, dove l'energia diventa sensibile, protettiva, legata alle radici",
+    "Simha": "segno di fuoco fisso governato dal Sole, dove l'energia cerca espressione, dignità e un centro da cui irradiare",
+    "Kanya": "segno di terra duale governato da Mercurio, dove l'energia si fa precisa, analitica, orientata al servizio",
+    "Tula": "segno d'aria mobile governato da Venere, dove l'energia cerca equilibrio, relazione e giustizia",
+    "Vrishchika": "segno d'acqua fisso governato da Marte, dove ogni energia scende in profondità, si fa intensa e chiede di trasformarsi",
+    "Dhanu": "segno di fuoco duale governato da Giove, dove l'energia si apre all'orizzonte e cerca senso, fede e verità",
+    "Makara": "segno di terra mobile governato da Saturno, dove l'energia si struttura, si assume responsabilità e costruisce nel tempo",
+    "Kumbha": "segno d'aria fisso governato da Saturno, dove l'energia si rivolge al collettivo, all'ideale e a ciò che va oltre l'individuo",
+    "Meena": "segno d'acqua duale governato da Giove, dove l'energia si dissolve, si fa compassionevole e tende verso l'invisibile"
+  },
+  "dignita": {
+    "esaltato": "Qui {pianeta} è esaltat{o} (uccha): si trova nel luogo dello zodiaco in cui la sua natura si esprime nella forma più alta e luminosa, e ciò che governa riceve una forza particolare.",
+    "caduta": "Qui {pianeta} è in caduta (neecha): la sua energia non trova il terreno più naturale per esprimersi, e chiede di essere vissuta con consapevolezza. Nello Jyotish è spesso proprio da questa fatica iniziale che nascono le trasformazioni più profonde, e talvolta i talenti più rari.",
+    "domicilio": "Qui {pianeta} è nel proprio segno (swakshetra): è a casa, e ciò che governa può esprimersi con naturalezza, stabilità e fiducia.",
+    "amico": "Qui {pianeta} si trova in un segno amico: l'ambiente l{o} accoglie, e la sua energia scorre con relativa facilità.",
+    "nemico": "Qui {pianeta} si trova in un segno nemico: deve muoversi in un ambiente che non parla la sua stessa lingua, e questo attrito può diventare, nel tempo, una forma di maturazione."
+  },
+  "retrogrado": "{pianeta} è anche retrograd{o} (vakri): la sua energia si rivolge verso l'interno, come un movimento di ritorno su qualcosa che chiede ancora di essere compreso. Nello Jyotish i pianeti vakri hanno una forza particolare ma agiscono in modo meno lineare: ciò che rappresentano va rivissuto e rielaborato prima di potersi esprimere pienamente fuori.",
+  "combusto": "{pianeta} è inoltre molto vicin{o} al Sole (asta, combust{o}): la sua luce viene in parte assorbita da quella di Surya, e ciò che governa può faticare a farsi vedere, o vivere a lungo all'ombra dell'identità e della volontà.",
+  "congiunzione": "nello Jyotish i pianeti che abitano la stessa casa intrecciano le loro energie, e ciascuno colora il modo in cui l'altro si esprime.",
+  "signore_di_se": {
+    "luna": "La tua Luna si trova nel segno che lei stessa governa: è signora di sé stessa. Nello Jyotish questa è una condizione di grande forza (swakshetra): la mente ha radici proprie, una memoria profonda e la capacità di nutrirsi da sé, a patto di non chiudersi nel proprio guscio quando il mondo fa paura.",
+    "sole": "Il tuo Sole si trova nel segno che lui stesso governa: è signore di sé stesso. Nello Jyotish questa condizione (swakshetra) dona all'anima una luce stabile e una naturale dignità, la capacità di stare al centro senza bisogno di conferme, e insieme la sfida di non confondere la propria luce con il bisogno di essere al centro."
+  },
+  "signore_in_casa": {
+    "lagna": {
+      "1": "Il signore dell'Ascendente torna nella sua stessa casa: la vita si costruisce attorno al sé, al corpo, alla propria presenza. Nello Jyotish è un segno di forza personale e di autonomia – sei tu, più di ogni circostanza esterna, a dare forma al tuo cammino – e insieme un invito a non restare chiusə nel proprio punto di vista.",
+      "2": "Il signore dell'Ascendente vive nella casa delle risorse e della parola: la tua identità si intreccia con ciò che possiedi, con ciò che dici e con ciò che hai ricevuto dalla tua famiglia. Valore, nutrimento e voce diventano il terreno su cui impari chi sei, e la domanda su che cosa valga davvero ti accompagna per tutta la vita.",
+      "3": "Il signore dell'Ascendente vive nella casa del coraggio: la tua vita si costruisce attraverso l'iniziativa, la comunicazione, le mani che fanno. Nello Jyotish la terza è la casa dello sforzo personale (parakrama): ciò che ottieni nasce soprattutto dal tuo osare, scrivere, muoverti, e i legami con fratelli, sorelle o compagnə di strada ne fanno parte.",
+      "4": "Il signore dell'Ascendente vive nella casa del cuore: la tua identità è profondamente legata alla casa, alla madre, alle radici e alla ricerca di una pace interiore. Nello Jyotish questa posizione indica che la vera realizzazione passa da sukha, la serenità che si costruisce dentro, e che nessun successo esterno può sostituire.",
+      "5": "Il signore dell'Ascendente vive nella casa della creatività e dei meriti passati: una delle posizioni più benedette dello Jyotish, perché unisce il sé a una delle case di Lakshmi. La tua vita chiede di essere creata, espressa, condivisa (attraverso l'arte, l'insegnamento, i figli, la pratica spirituale) e porta con sé un'intelligenza che viene da lontano.",
+      "6": "Il signore dell'Ascendente vive nella casa delle prove: la tua vita si costruisce attraverso gli ostacoli, il lavoro quotidiano, il servizio e la cura del corpo. Nello Jyotish la sesta casa è un fuoco che purifica: ciò che altrove sarebbe una difficoltà qui diventa disciplina, e la capacità di affrontare le sfide (anche nella salute) diventa una delle tue forze più grandi.",
+      "7": "Il signore dell'Ascendente vive nella casa dell'altro: è come se il tuo sé si cercasse nello specchio delle relazioni. Le persone che incontri – partner, soci, interlocutori – non sono un dettaglio della tua storia ma il luogo stesso in cui ti scopri. Nello Jyotish questa posizione chiede di imparare a incontrare l'altro senza perdere il proprio centro.",
+      "8": "Il signore dell'Ascendente vive nella casa della trasformazione: la tua vita non procede in linea retta, ma attraverso morti e rinascite, crisi che aprono, passaggi che cambiano tutto. Nello Jyotish l'ottava è anche la casa dei misteri e delle scienze occulte: hai un accesso naturale a ciò che è nascosto, e la profondità non è una scelta, ma il tuo modo di stare al mondo.",
+      "9": "Il signore dell'Ascendente vive nella casa del dharma: una posizione di grande grazia, perché lega il sé alla fortuna, ai maestri e alla ricerca di senso. La tua vita tende naturalmente verso ciò che è più grande di te – la filosofia, la spiritualità, il viaggio, l'insegnamento – e spesso trovi protezione proprio quando segui ciò in cui credi.",
+      "10": "Il signore dell'Ascendente vive nella casa del karma, l'azione nel mondo: la tua identità si esprime attraverso ciò che fai, il ruolo che assumi, l'impronta che lasci. Nello Jyotish è una posizione di realizzazione e di visibilità, che chiede però di ricordare che la vocazione non coincide con il riconoscimento.",
+      "11": "Il signore dell'Ascendente vive nella casa dei frutti: la tua vita è orientata verso la realizzazione dei desideri, le amicizie, le comunità e le reti in cui ti riconosci. Nello Jyotish l'undicesima casa porta guadagni e sostegno, e chiede di domandarsi quali desideri siano davvero tuoi.",
+      "12": "Il signore dell'Ascendente vive nella casa della dissoluzione: il tuo sé tende a perdersi in qualcosa di più ampio – la spiritualità, i luoghi lontani, il ritiro, il servizio silenzioso. Nello Jyotish la dodicesima è la casa di moksha, la liberazione: ciò che può sembrare una perdita di centro è, in profondità, un cammino di resa e di ritorno all'essenziale."
+    },
+    "luna": {
+      "1": "Il signore del segno lunare si trova nella casa del sé: le emozioni passano direttamente dal corpo e dalla tua presenza, si vedono, si sentono. La tua mente si nutre quando ti senti padronə della tua vita, e vacilla quando devi adattarti troppo agli altri.",
+      "2": "Il signore del segno lunare si trova nella casa della parola e delle risorse: la tua serenità emotiva è legata alla sicurezza materiale, alla famiglia d'origine, al cibo e alla voce. Spesso le emozioni passano dalla bocca – da ciò che dici, che taci, che mangi – e chiedono di essere nominate.",
+      "3": "Il signore del segno lunare si trova nella casa del coraggio e della comunicazione: la tua mente ha bisogno di muoversi, di esprimersi, di fare. Scrivere, parlare, creare con le mani diventa un modo per digerire ciò che senti, e l'inquietudine si scioglie quando trova una forma.",
+      "4": "Il signore del segno lunare si trova nella casa del cuore, la sede naturale della Luna: una posizione che rafforza la mente e la riporta alle sue radici. La tua pace dipende profondamente dalla casa, dalla madre, dalle origini e dagli spazi in cui puoi davvero abbandonarti.",
+      "5": "Il signore del segno lunare si trova nella casa della creatività: le tue emozioni chiedono di diventare qualcosa – un'opera, un gesto, un progetto, una pratica. La mente si nutre di gioia, di gioco, di bellezza creata, e porta con sé un'intelligenza emotiva che sembra venire da molto lontano.",
+      "6": "Il signore del segno lunare si trova nella casa delle prove: la mente tende a preoccuparsi, a cercare ciò che non va, a farsi carico. Nello Jyotish questa posizione chiede di trasformare l'ansia in cura: quando metti le emozioni al servizio di qualcosa (o di qualcunə), smettono di consumarti.",
+      "7": "Il signore del segno lunare si trova nella casa dell'altro: la tua serenità passa molto dalle relazioni, e la mente si calma o si agita a seconda di come stanno le persone che ami. Il lavoro, qui, è sentire ciò che provi anche quando l'altro non c'è.",
+      "8": "Il signore del segno lunare si trova nella casa della trasformazione: le emozioni sono intense, profonde, a volte travolgenti, e la mente conosce bene il territorio delle crisi. Nello Jyotish questa posizione dona un'intuizione rara e un accesso diretto all'invisibile, ma chiede strumenti per non restare in balia delle maree interiori.",
+      "9": "Il signore del segno lunare si trova nella casa del dharma: la tua mente trova pace nella fede, nello studio, nei maestri, nei viaggi che hanno il sapore del pellegrinaggio. Le emozioni si placano quando sono inscritte in un senso più ampio, e la fiducia nella vita è una delle tue medicine più profonde.",
+      "10": "Il signore del segno lunare si trova nella casa del karma: la tua serenità emotiva è legata a ciò che fai nel mondo, al ruolo che ricopri, al sentirti utile e riconosciutə. Il rischio è che il lavoro diventi l'unico luogo in cui ti senti al sicuro; la possibilità è portare cura e sensibilità dentro la tua vocazione.",
+      "11": "Il signore del segno lunare si trova nella casa dei frutti: la tua mente si nutre di amicizie, comunità, progetti condivisi e desideri che prendono forma. Ti senti bene quando appartieni a qualcosa, e la tua sensibilità sa creare legami che durano.",
+      "12": "Il signore del segno lunare si trova nella casa della dissoluzione: la tua mente ha bisogno di silenzio, di solitudine, di spazi in cui ritirarsi e lasciar andare. Nello Jyotish è una posizione profondamente spirituale, che dona sogni vividi e una sensibilità sottile, e chiede di non confondere il ritiro con la fuga."
+    },
+    "sole": {
+      "1": "Il signore del segno solare si trova nella casa del sé: la tua luce chiede di essere incarnata, vissuta in prima persona, resa visibile attraverso la tua presenza. La realizzazione passa dal diventare pienamente chi sei, senza delegare ad altri la direzione della tua vita.",
+      "2": "Il signore del segno solare si trova nella casa della parola e dei valori: la tua luce si esprime attraverso la voce, ciò che costruisci e ciò che custodisci. Il tuo cammino passa dal riconoscere i tuoi talenti come una ricchezza, e dal parlare in modo che le tue parole nutrano.",
+      "3": "Il signore del segno solare si trova nella casa del coraggio: la tua luce si accende quando osi, quando comunichi, quando prendi l'iniziativa. Scrivere, insegnare, creare con le mani o con la voce sono vie attraverso cui la tua anima si mostra al mondo.",
+      "4": "Il signore del segno solare si trova nella casa del cuore: la tua luce è rivolta verso l'interno, verso la casa e le radici. Il tuo cammino passa dal costruire uno spazio (dentro e fuori) in cui sentirti in pace, e la tua realizzazione più profonda è una serenità che nessunə può toglierti.",
+      "5": "Il signore del segno solare si trova nella casa della creatività: la tua anima chiede di creare, generare, esprimersi. È una posizione luminosa, che porta intelligenza, talento e una gioia profonda nel dare forma a ciò che senti – un'opera, un insegnamento, una pratica, una vita.",
+      "6": "Il signore del segno solare si trova nella casa delle prove: la tua luce si forgia attraverso le sfide, il lavoro, il servizio. Il tuo cammino non è privo di ostacoli, ma proprio affrontandoli scopri una forza che non sapevi di avere, e spesso la vocazione nasce dall'aver attraversato una difficoltà.",
+      "7": "Il signore del segno solare si trova nella casa dell'altro: la tua luce si riflette e si accende nell'incontro. Le relazioni, le collaborazioni, il confronto sono il luogo in cui la tua anima si riconosce, e la sfida è brillare insieme all'altro senza spegnerti per lui.",
+      "8": "Il signore del segno solare si trova nella casa della trasformazione: la tua luce attraversa il buio. Il tuo cammino passa da crisi, cambiamenti radicali e verità nascoste, e la tua anima ha un'affinità naturale con la ricerca interiore, la psicologia, le pratiche di guarigione e tutto ciò che trasforma.",
+      "9": "Il signore del segno solare si trova nella casa del dharma: una posizione di grande benedizione, perché unisce la luce dell'anima alla ricerca di senso. Il tuo cammino passa dallo studio, dalla spiritualità, dal viaggio, dall'insegnamento, e dalla fedeltà a ciò in cui credi.",
+      "10": "Il signore del segno solare si trova nella casa del karma: la tua luce chiede di essere portata nel mondo, attraverso un ruolo, una vocazione, un'azione che lasci un segno. È una posizione di realizzazione e di visibilità, che chiede di agire per ciò che è giusto, non solo per ciò che viene riconosciuto.",
+      "11": "Il signore del segno solare si trova nella casa dei frutti: la tua luce si realizza attraverso le comunità, le amicizie, i progetti condivisi. Il tuo cammino porta a raccogliere ciò che semini, e la tua anima brilla di più quando è al servizio di un desiderio più grande del tuo.",
+      "12": "Il signore del segno solare si trova nella casa della dissoluzione: la tua luce non cerca il palcoscenico, ma il silenzio, il ritiro, i luoghi lontani. Il tuo cammino ha una qualità profondamente spirituale: ciò che dai senza essere vistə, e ciò che lasci andare, diventa la tua vera realizzazione."
+    }
+  },
+  "luna_in_casa": {
+    "1": "La Luna nella casa del sé rende le emozioni visibili, immediate, scritte sul volto. La tua presenza è morbida e mutevole come le fasi lunari, e il tuo benessere dipende molto da come ti senti nel corpo.",
+    "2": "La Luna nella casa della parola rende la voce calda e nutriente, e lega la serenità alla famiglia, al cibo, alla sicurezza. Ciò che dici ha il potere di nutrire, o di ferire, più di quanto immagini.",
+    "3": "La Luna nella casa del coraggio rende la mente vivace, curiosa, bisognosa di esprimersi. Le emozioni si muovono quando comunichi, scrivi, ti sposti, e i legami con fratelli, sorelle o persone vicine hanno un peso affettivo importante.",
+    "4": "La Luna nella casa del cuore è nella sua sede naturale (dig bala): una posizione di forza, che rende la casa e la madre il centro della tua vita emotiva. Hai bisogno di un nido, e sai crearne per gli altri.",
+    "5": "La Luna nella casa della creatività rende la mente fertile, immaginativa, legata alla gioia di creare. Le emozioni chiedono di diventare espressione, e c'è una tenerezza particolare verso i figli – reali o simbolici – e verso tutto ciò che nasce da te.",
+    "6": "La Luna nella casa delle prove rende la mente sensibile alle preoccupazioni e al carico quotidiano, e il corpo pronto a dare voce a ciò che la mente trattiene. Hai una grande capacità di cura, che ti chiede di ricordare che anche tu hai bisogno di essere curatə.",
+    "7": "La Luna nella casa dell'altro rende le relazioni il luogo centrale della vita emotiva: senti il bisogno di un legame che ti nutra, e spesso incontri persone sensibili, accoglienti, mutevoli. La serenità dipende molto dall'equilibrio nella coppia.",
+    "8": "La Luna nella casa della trasformazione rende le emozioni profonde, intense, a volte segrete. La mente sente ciò che gli altri nascondono, e attraversa periodi di crisi che, nel tempo, diventano rinascite.",
+    "9": "La Luna nella casa del dharma rende la mente devota, aperta, in cerca di senso. Ti nutrono la fede, i maestri, i viaggi e lo studio, e spesso hai un legame emotivo profondo con la tua tradizione, o con quella che hai scelto.",
+    "10": "La Luna nella casa del karma porta le emozioni nella vita pubblica: hai bisogno di sentirti utile e di prenderti cura di qualcosa nel mondo. È una posizione di visibilità, che chiede però di non confondere il valore personale con il riconoscimento.",
+    "11": "La Luna nella casa dei frutti rende la mente socievole, legata alle amicizie e alle comunità. I desideri sono molti e mutevoli, e ti senti bene quando puoi condividere ciò che senti con le persone che ti somigliano.",
+    "12": "La Luna nella casa della dissoluzione rende la mente sottile, sognante, permeabile all'invisibile. Hai bisogno di solitudine e di silenzio per ritrovarti, e una pratica spirituale può diventare il tuo nutrimento più profondo."
+  },
+  "sole_in_casa": {
+    "1": "Il Sole nella casa del sé dona una presenza luminosa, vitale, che si nota. La tua anima chiede di essere vista per ciò che è, e la sfida è guidare senza dominare.",
+    "2": "Il Sole nella casa della parola rende la voce autorevole e i valori molto chiari. La tua luce si esprime attraverso ciò che dici e ciò che costruisci, e il rapporto con la famiglia d'origine (e con il padre) plasma il tuo senso di valore.",
+    "3": "Il Sole nella casa del coraggio dona iniziativa, forza di volontà e una voce che vuole farsi sentire. La tua anima si esprime attraverso la comunicazione e lo sforzo personale, e cresce ogni volta che osi.",
+    "4": "Il Sole nella casa del cuore rivolge la luce verso l'interno: la tua anima cerca radici, stabilità, una casa in cui sentirsi sovrana. Il rapporto con le origini e con la terra è centrale nel tuo cammino.",
+    "5": "Il Sole nella casa della creatività dona intelligenza, talento ed espressività. La tua anima brilla quando crea, insegna, gioca, e c'è in te una luce che chiede di essere condivisa.",
+    "6": "Il Sole nella casa delle prove dona una forza particolare nell'affrontare gli ostacoli: nello Jyotish è una posizione di vittoria sulle difficoltà. La tua anima si realizza nel servizio, nella cura, nel lavoro fatto con dedizione.",
+    "7": "Il Sole nella casa dell'altro porta la luce nelle relazioni: incontri persone forti, a volte dominanti, e attraverso di loro impari a riconoscere la tua stessa luce. Il lavoro è non cercare nell'altro il sole che sei tu.",
+    "8": "Il Sole nella casa della trasformazione porta la luce nel buio: la tua anima conosce le crisi, i passaggi, le verità nascoste. È una posizione di ricerca profonda, che spesso conduce verso la psicologia, la guarigione o lo studio dei misteri.",
+    "9": "Il Sole nella casa del dharma dona una luce che cerca la verità. La tua anima è guidata da principi, da maestri, dalla fede, e il rapporto con il padre o con le figure di guida ha un peso importante nel tuo cammino.",
+    "10": "Il Sole nella casa del karma è nella sua posizione di massima forza direzionale (dig bala): la tua anima chiede di agire nel mondo, di guidare, di lasciare un segno. La vocazione è un tema centrale della tua vita.",
+    "11": "Il Sole nella casa dei frutti porta la luce nelle comunità e nelle amicizie: la tua anima si realizza nel contribuire a qualcosa di collettivo, e i desideri tendono, col tempo, a trovare compimento.",
+    "12": "Il Sole nella casa della dissoluzione rivolge la luce verso l'invisibile: la tua anima non cerca il palcoscenico ma il senso profondo, e trova la sua realizzazione nel ritiro, nella spiritualità, nei luoghi lontani o nel servizio silenzioso."
+  },
+  "nome_ruolo": {
+    "lagna": "l'Ascendente",
+    "luna": "la Luna",
+    "sole": "il Sole"
+  },
+  "accenno": {
+    "lagna": [
+      "Questo è il primo filo. {pianeta}, dalla {casa} casa, dialoga anche con gli altri pianeti del tuo tema – con gli sguardi che riceve, con il nakshatra in cui si trova, con i periodi che stai attraversando – e solo una lettura completa può mostrare come questi fili si intrecciano tra loro.",
+      "Ciò che hai letto è una prima soglia. L'Ascendente non vive da solo: prende sfumature diverse a seconda degli aspetti, dei nakshatra, degli yoga che si formano nel tuo cielo, e molte delle sue risonanze emergono solo quando il tema viene guardato nella sua interezza.",
+      "Fermarsi qui sarebbe come leggere solo la prima pagina di un libro. Il fatto che {pianeta} si trovi in {casa} casa si intreccia con il resto del tuo tema in modi che soltanto una lettura completa, dentro la tua storia, può portare alla luce.",
+      "Questa è la superficie di qualcosa di più profondo. Nello Jyotish ogni elemento del tema rimanda agli altri, e i nessi più significativi – quelli che spesso fanno dire \"ecco perché\" – si rivelano solo quando tutto il cielo viene letto insieme."
+    ],
+    "luna": [
+      "Quello che hai letto apre una porta. La tua Luna dialoga con il suo nakshatra, con {pianeta} in {casa} casa, con gli altri pianeti che la guardano e con le dasha che stai vivendo: è nell'intreccio di questi fili che la tua mente si racconta davvero.",
+      "La Luna è il punto più sensibile del tema, e anche il più sfumato. Ciò che la nutre e ciò che la turba prende forma attraverso relazioni sottili con tutto il resto del tuo cielo, che solo una lettura completa può far emergere.",
+      "Questo è un primo sguardo sulla tua mente. Le sue maree dipendono anche da come {pianeta}, dalla {casa} casa, si lega agli altri pianeti e ai periodi della tua vita: è lì che molte cose cominciano ad avere un senso.",
+      "C'è molto di più, dietro questa Luna. Nello Jyotish è da lei che partono i grandi cicli della vita, e il modo in cui il suo racconto si intreccia con il resto del tema si comprende davvero solo leggendolo nella sua interezza."
+    ]
+  }
+}
