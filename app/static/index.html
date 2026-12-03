@@ -104,7 +104,8 @@
   .punto h2 { font-size:clamp(1.8rem, 5vw, 2.4rem); margin:10px 0 20px; }
   .punto .apertura { font-size:1.12rem; line-height:1.65; font-weight:500; margin:0 0 16px; }
   .punto .svolta { margin:0 0 20px; }
-  .punto .prova { font-size:.9rem; font-style:italic; opacity:.8; margin:0; padding-left:16px; border-left:2px solid var(--sabbia); }
+  .punto .ponte { font-family:var(--titoli); font-size:1.22rem; line-height:1.5; color:var(--bordeaux); margin:4px 0 22px; }
+  .punto .prova { font-size:.92rem; font-style:italic; opacity:.85; margin:0; padding-left:16px; border-left:2px solid var(--sabbia); }
   .chiusura { background:var(--carta); padding:40px clamp(22px, 5vw, 48px); margin-top:10px; text-align:center; }
   .chiusura h2 { font-size:clamp(1.7rem, 5vw, 2.2rem); margin:10px 0 16px; }
   .chiusura p { margin:0; }
@@ -236,7 +237,7 @@
   <div class="contenuto">
     <details class="tecnico">
       <summary>I dettagli del tuo tema</summary>
-      <h3>I pianeti nei nakshatra</h3>
+      <h3>I pianeti nelle nakshatra</h3>
       <div class="tabella-scorri"><table id="r-tabella"></table></div>
       <h3>Le Mahadasha della tua vita</h3>
       <div class="tabella-scorri"><table id="r-maha"></table></div>
@@ -415,6 +416,8 @@ function disegna(t) {
       <h2>${esc(p.titolo)}</h2>
       <p class="apertura">${esc(p.apertura)}</p>
       ${p.svolta ? `<p class="svolta">${esc(p.svolta)}</p>` : ""}
+      ${p.profondo ? `<p class="svolta">${esc(p.profondo)}</p>` : ""}
+      ${p.ponte ? `<p class="ponte">${esc(p.ponte)}</p>` : ""}
       <p class="prova">${esc(p.prova)}</p>
     </article>`).join("");
   document.getElementById("r-chiusura").innerHTML =
@@ -422,7 +425,7 @@ function disegna(t) {
 
   const inv = t.invito;
   document.getElementById("r-invito").innerHTML = `<div class="occhiello">Lettura del tema natale</div><h2>${esc(inv.titolo)}</h2>
-    <p>${esc(inv.testo)}</p><a class="bottone" href="${esc(inv.link)}" target="_blank" rel="noopener">${esc(inv.bottone)}</a>`;
+    <p>${esc(L.invito_testo || inv.testo)}</p><a class="bottone" href="${esc(inv.link)}" target="_blank" rel="noopener">${esc(inv.bottone)}</a>`;
 
   const righe = [{ sigla: "AS", nome: "Ascendente", ...t.lagna, casa: 1 }, ...t.pianeti];
   document.getElementById("r-tabella").innerHTML =
