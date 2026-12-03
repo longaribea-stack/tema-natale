@@ -1,6 +1,6 @@
 FROM python:3.12-slim
-# Swiss Ephemeris (pyswisseph) va compilata: serve il compilatore C
-RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev \
+# Swiss Ephemeris (pyswisseph) va compilata: servono i compilatori C e C++
+RUN apt-get update && apt-get install -y --no-install-recommends gcc g++ libc6-dev \
     && rm -rf /var/lib/apt/lists/*
 WORKDIR /srv
 COPY requirements.txt .
