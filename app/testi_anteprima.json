@@ -1,6 +1,5 @@
 {
   "_nota": "Testi della lettura gratuita (anteprima). Ogni punto ha: titolo, apertura (ciò che la persona sente), svolta (la riformulazione) e una prova astrologica composta in automatico. Puoi riscrivere tutto liberamente.",
-
   "domanda_iniziale": {
     "testo": "Che cosa senti più spesso, in questo periodo?",
     "opzioni": [
@@ -15,7 +14,7 @@
         "id": "freno",
         "etichetta": "So cosa vorrei, ma qualcosa mi trattiene",
         "specchio_titolo": "Quel freno ha una storia.",
-        "specchio_testo": "Non è debolezza, e non è mancanza di volontà: spesso ciò che ci trattiene sta proteggendo qualcosa. Nel tuo tema c'è una mappa di come ti muovi, e di dove ti fermi.",
+        "specchio_testo": "Spesso ciò che ci trattiene, più che una mancanza di volontà, è una parte di noi che sta proteggendo qualcosa – e che chiede di essere ascoltata prima di lasciarci andare. Nel tuo tema c'è una mappa di come ti muovi, e di dove ti fermi.",
         "apertura": "Mi hai detto che qualcosa ti trattiene. Guardiamo insieme da dove potrebbe venire."
       },
       {
@@ -34,46 +33,80 @@
       }
     ]
   },
-
   "lagna": {
-    "Mesha": {"titolo": "Il fuoco che non sa aspettare",
+    "Mesha": {
+      "titolo": "Il fuoco che non sa aspettare",
       "apertura": "C'è in te una spinta che arriva prima di ogni ragionamento: senti di dover partire, agire, rompere l'immobilità. Quando la vita ti costringe ad aspettare, il corpo lo vive come una gabbia.",
-      "svolta": "Non è impazienza, né incapacità di stare fermə: è un fuoco che ha bisogno di una direzione. Quando non ce l'ha, brucia dentro."},
-    "Vrishabha": {"titolo": "Il bisogno di sentire la terra sotto i piedi",
+      "svolta": "Dentro c'è un fuoco che ha bisogno di una direzione, più che di un freno: quando non la trova, brucia dentro, e il corpo è il primo a saperlo.",
+      "profondo": "Nel profondo, spesso, c'è la paura di restare intrappolatə – in una relazione, in un ruolo, in una versione di te che non respira più – e una parte di te misura il proprio valore dalla capacità di agire. Scoprire che anche fermarsi può essere una scelta, e non una resa, è forse uno dei passaggi più delicati del tuo cammino."
+    },
+    "Vrishabha": {
+      "titolo": "Il bisogno di sentire la terra sotto i piedi",
       "apertura": "Hai bisogno di tempo per fidarti: delle persone, dei luoghi, perfino dei tuoi stessi desideri. Quando qualcosa cambia troppo in fretta, il tuo corpo si irrigidisce prima ancora che tu capisca perché.",
-      "svolta": "Non è rigidità, e non è paura del nuovo: è un corpo che sa che ciò che conta davvero cresce lentamente, e che non vuole essere strappato via prima di aver messo radici."},
-    "Mithuna": {"titolo": "Una mente che non smette mai di cercare",
+      "svolta": "Dentro di te c'è la certezza che ciò che conta davvero cresce lentamente, come gli alberi: chiedi soltanto di non essere strappatə via prima di aver messo radici.",
+      "profondo": "Nel profondo c'è un bisogno antico di sicurezza, che a volte si traveste da lentezza o da testardaggine: è una parte di te che ha bisogno di sapere che ciò che ama non le verrà tolto. Quando si sente al sicuro, diventa capace di una dolcezza e di una costanza rare."
+    },
+    "Mithuna": {
+      "titolo": "Una mente che non smette mai di cercare",
       "apertura": "La tua mente è sempre un passo avanti: collega, immagina, si interroga. Ma proprio quando avresti bisogno di quiete, spesso è lei a non lasciarti dormire.",
-      "svolta": "Non è dispersione: è un'intelligenza che ha bisogno di nutrimento vero. Quando non lo trova gira a vuoto, e ti stanca più di qualsiasi fatica fisica."},
-    "Karka": {"titolo": "Senti tutto, anche ciò che nessunə dice",
+      "svolta": "La tua è un'intelligenza affamata di nutrimento vero: quando non lo trova gira a vuoto, e ti stanca più di qualsiasi fatica fisica.",
+      "profondo": "Nel profondo, la mente sempre accesa è spesso un modo per non sentire troppo: finché pensi, collegi, organizzi, qualcosa resta a distanza. E forse il tuo nutrimento più vero arriva proprio quando smetti di cercare la risposta giusta e ti concedi, per un momento, di non sapere."
+    },
+    "Karka": {
+      "titolo": "Senti tutto, anche ciò che nessunə dice",
       "apertura": "Entri in una stanza e sai già com'è l'aria, chi sta male, che cosa non viene detto. Prenderti cura degli altri ti viene così naturale che spesso dimentichi di chiederti come stai tu.",
-      "svolta": "Non è fragilità: è una sensibilità che funziona come un radar. Ma un radar sempre acceso, prima o poi, chiede di poter tornare a casa."},
-    "Simha": {"titolo": "Una luce che a volte hai paura di mostrare",
+      "svolta": "La tua sensibilità funziona come un radar sempre acceso, e un radar sempre acceso, prima o poi, ha bisogno di tornare a casa. Chi si prende cura di te?",
+      "profondo": "Nel profondo, prenderti cura degli altri può essere anche un modo per sentirti necessariə, e quindi al sicuro. Una parte di te teme che, se smettessi di dare, verresti dimenticatə; eppure è proprio quando ti lasci accudire che la tua sensibilità diventa forza."
+    },
+    "Simha": {
+      "titolo": "Una luce che a volte hai paura di mostrare",
       "apertura": "Sai di avere qualcosa da dare: una forza, un calore, una visione. Eppure ci sono momenti in cui ti fai più piccolə, per non disturbare, per non sembrare troppo.",
-      "svolta": "Non è vanità voler essere vistə: è il modo in cui la tua anima si ricorda di esistere. Quando ti spegni per gli altri, si spegne anche qualcosa di vitale in te."},
-    "Kanya": {"titolo": "Il peso di dover fare tutto bene",
+      "svolta": "Voler essere vistə è il modo in cui la tua anima si ricorda di esistere; e ogni volta che ti spegni per gli altri, si spegne anche qualcosa di vitale in te.",
+      "profondo": "Nel profondo c'è spesso una ferita legata al riconoscimento: un momento, magari lontano, in cui ti sei sentitə invisibile o non abbastanza. Da lì nascono il bisogno di essere vistə e, insieme, il timore di esporti troppo. La tua luce si accende davvero quando smette di chiedere il permesso."
+    },
+    "Kanya": {
+      "titolo": "Il peso di dover fare tutto bene",
       "apertura": "Vedi ogni dettaglio, ogni crepa, ogni cosa che si potrebbe migliorare, e il primo posto in cui la vedi sei tu. Riposare, a volte, ti sembra quasi una colpa.",
-      "svolta": "Non è perfezionismo fine a sé stesso: è un bisogno profondo di sentirti al sicuro attraverso l'ordine. Ma nessun ordine esterno può darti la pace che chiedi a te stessə."},
-    "Tula": {"titolo": "Quando l'armonia degli altri costa la tua",
+      "svolta": "Sotto quel bisogno di ordine ce n'è uno ancora più profondo: sentirti al sicuro. Ma nessun ordine esterno può darti la pace che chiedi a te stessə.",
+      "profondo": "Nel profondo, la ricerca della perfezione è spesso un modo per tenere a bada il caos, fuori e dentro. Una parte di te ha imparato che, se fai tutto bene, nessunə potrà rimproverarti; ma il corpo, stanco di essere sempre vigile, chiede da tempo un po' di indulgenza."
+    },
+    "Tula": {
+      "titolo": "Quando l'armonia degli altri costa la tua",
       "apertura": "Senti le tensioni prima che esplodano, e spesso sei tu a scioglierle: cedendo, mediando, rimandando ciò che vorresti davvero. Poi, da solə, ti chiedi dove sei finitə.",
-      "svolta": "Non è indecisione: è un senso di giustizia così fine da pesare ogni cosa. La domanda è se, su quella bilancia, c'è posto anche per te."},
-    "Vrishchika": {"titolo": "Niente a metà",
-      "apertura": "Non ti basta la superficie, né nelle persone né nella vita: vuoi la verità, anche quando fa male. E quando ti fidi, ti fidi con tutto, per questo un tradimento può lasciare segni che durano anni.",
-      "svolta": "Non è eccesso: è un'anima che conosce le profondità e non sa fingere di non averle viste. È da lì che passano le tue rinascite."},
-    "Dhanu": {"titolo": "La fame di un senso più grande",
+      "svolta": "Hai un senso della giustizia così fine da pesare ogni parola, ogni gesto, ogni equilibrio. La domanda è se, su quella bilancia, c'è posto anche per te.",
+      "profondo": "Nel profondo, la paura del conflitto è spesso paura di perdere l'amore: come se dire di no, o chiedere qualcosa per te, potesse rompere il legame. Eppure le relazioni che durano sono proprio quelle in cui anche il tuo desiderio ha diritto di esistere."
+    },
+    "Vrishchika": {
+      "titolo": "Niente a metà",
+      "apertura": "Non ti basta la superficie, né nelle persone né nella vita: vuoi la verità, anche quando fa male. E quando ti fidi, ti fidi con tutto: per questo un tradimento può lasciare segni che durano anni.",
+      "svolta": "La tua anima conosce le profondità e non sa fingere di non averle viste, ed è proprio da lì, da ciò che ti ha fatto male, che passano le tue rinascite.",
+      "profondo": "Nel profondo, il bisogno di controllo è spesso il modo in cui una parte di te si protegge dal dolore di essere ferita di nuovo. Lasciare andare, per te, è un atto di enorme coraggio, e ogni volta che lo fai qualcosa rinasce più libero."
+    },
+    "Dhanu": {
+      "titolo": "La fame di un senso più grande",
       "apertura": "Hai bisogno che la tua vita significhi qualcosa. Quando le giornate diventano solo dovere senti una specie di asfissia, come se ti mancasse l'orizzonte.",
-      "svolta": "Non è irrequietezza: è una fede che cerca la sua forma. Il punto non è scappare, ma trovare ciò per cui valga la pena restare."},
-    "Makara": {"titolo": "Essere forte troppo presto",
+      "svolta": "Dentro di te c'è una fede che cerca la sua forma, e forse il punto, più che partire, è trovare ciò per cui valga la pena restare.",
+      "profondo": "Nel profondo, la ricerca continua di orizzonti può essere anche un modo per non sentire il peso del presente. Una parte di te teme di restare intrappolata nella banalità; eppure il senso che cerchi così lontano, a volte, ti aspetta nelle cose più semplici."
+    },
+    "Makara": {
+      "titolo": "Essere forte troppo presto",
       "apertura": "Probabilmente hai imparato presto a cavartela da solə, a non pesare, a portare responsabilità più grandi della tua età. Oggi ti riesce più facile sostenere che lasciarti sostenere.",
-      "svolta": "Non è freddezza: è una forza costruita sul bisogno. E ogni forza che non può mai riposare, prima o poi, presenta il conto al corpo."},
-    "Kumbha": {"titolo": "Sentirsi sempre un po' fuori posto",
+      "svolta": "È una forza nata dal bisogno, più che dalla scelta; e ogni forza che non può mai riposare, prima o poi, presenta il conto al corpo.",
+      "profondo": "Nel profondo c'è spesso unə bambinə che non ha potuto esserlo fino in fondo: che ha dovuto crescere in fretta, essere responsabile, non creare problemi. Concederti leggerezza, gioco, aiuto può sembrarti strano, eppure è proprio lì che la tua forza trova finalmente riposo."
+    },
+    "Kumbha": {
+      "titolo": "Sentirsi sempre un po' fuori posto",
       "apertura": "Spesso hai avuto la sensazione di guardare il mondo da un angolo diverso, di non appartenere del tutto ai luoghi in cui eri. Hai imparato a stare da solə, e a volte a preferirlo.",
-      "svolta": "Non è distacco: è una visione che arriva prima del suo tempo. Il tuo posto non si trova adattandoti, ma lasciando che gli altri ti trovino per ciò che sei."},
-    "Meena": {"titolo": "Confini sottili come l'acqua",
+      "svolta": "La tua visione arriva spesso prima del suo tempo; e forse il tuo posto, più che adattandoti, si trova lasciando che gli altri ti riconoscano per ciò che ti rende diversə.",
+      "profondo": "Nel profondo, il distacco è spesso una protezione: se non ti lasci coinvolgere fino in fondo, nessunə può farti sentire di nuovo fuori posto. Eppure c'è in te un desiderio forte di appartenenza – a una comunità, a un ideale, a persone che ti somiglino davvero."
+    },
+    "Meena": {
+      "titolo": "Confini sottili come l'acqua",
       "apertura": "Assorbi tutto: gli umori delle stanze, il dolore degli altri, emozioni che non sono tue. A volte non sai più distinguere dove finisci tu e dove inizia il mondo.",
-      "svolta": "Non è debolezza: è una permeabilità rara, una porta aperta verso l'invisibile. Ma anche l'oceano ha bisogno di una riva per non perdersi."}
+      "svolta": "È una permeabilità rara, una porta aperta verso l'invisibile; ma anche l'oceano ha bisogno di una riva per non perdersi.",
+      "profondo": "Nel profondo, la fatica a mettere confini nasce spesso da una sensibilità che ha imparato a sopravvivere adattandosi, sciogliendosi negli altri. Ritrovare la tua forma, per te, può voler dire scoprire che si può amare il mondo restando interə."
+    }
   },
-
   "signore_lagna_in_casa": {
     "1": "la tua strada passa prima di tutto da te, dal tuo corpo e dalla tua presenza, e nessunə può percorrerla al posto tuo",
     "2": "il tuo senso di sicurezza è intrecciato con ciò che possiedi, con la tua voce e con la famiglia da cui vieni",
@@ -81,111 +114,595 @@
     "4": "senza una casa interiore in cui tornare, nessun traguardo ti basta",
     "5": "hai bisogno di creare, e quando non lo fai qualcosa in te appassisce",
     "6": "cresci spesso attraverso le difficoltà, come se ogni ostacolo ti chiedesse di diventare più forte",
-    "7": "ti scopri soprattutto attraverso l'altro, ed è proprio lì che rischi di perderti",
+    "7": "ti scopri soprattutto nelle relazioni, ed è proprio lì che rischi di perderti",
     "8": "la tua vita procede per trasformazioni profonde, crisi che chiudono un capitolo e ne aprono un altro",
     "9": "ti salva sempre la ricerca di un senso: quando segui ciò in cui credi, le porte si aprono",
     "10": "ti senti vivə quando lasci un segno nel mondo, ma rischi di misurarti solo su ciò che fai",
     "11": "i tuoi desideri sono un motore potente, e le persone giuste arrivano quando resti fedele a te",
     "12": "una parte di te cerca il silenzio, la distanza, qualcosa di più grande in cui sciogliersi"
   },
-
   "luna": {
-    "Mesha": {"titolo": "Emozioni che bruciano in fretta",
+    "Mesha": {
+      "titolo": "Emozioni che bruciano in fretta",
       "apertura": "Quando senti qualcosa lo senti tutto e subito: la rabbia, l'entusiasmo, la ferita. Trattenere ti costa più che esplodere.",
-      "svolta": "Non è impulsività: è una mente che ha bisogno di muoversi per digerire. Ciò che non trova sfogo resta acceso dentro."},
-    "Vrishabha": {"titolo": "Il bisogno di una pace che nessunə possa toglierti",
+      "svolta": "La tua mente ha bisogno di muoversi per digerire ciò che sente: quello che non trova sfogo resta acceso dentro, a lungo.",
+      "profondo": "Nel profondo, la rabbia è spesso il modo più rapido che la tua mente ha trovato per non sentirsi impotente. Sotto quella fiamma, a volte, c'è una ferita che chiede solo di essere vista, prima ancora di essere difesa."
+    },
+    "Vrishabha": {
+      "titolo": "Il bisogno di una pace che nessunə possa toglierti",
       "apertura": "Ti calmano le cose semplici: un pasto condiviso, una casa in ordine, una presenza che resta. Il cambiamento improvviso, invece, ti toglie il respiro.",
-      "svolta": "Non è attaccamento: è una mente che sa nutrirsi di bellezza. Ma la pace che cerchi fuori, prima o poi, chiede di diventare tua."},
-    "Mithuna": {"titolo": "Capire per non dover sentire",
+      "svolta": "Hai il dono di saperti nutrire di bellezza. Ma la pace che cerchi fuori, prima o poi, chiede di diventare tua.",
+      "profondo": "Nel profondo, la tua mente associa la sicurezza all'amore: ciò che resta, ciò che non cambia, ti fa sentire amatə. Per questo ogni perdita può risuonare più a fondo di quanto sembri, e chiedere un tempo lungo per essere digerita."
+    },
+    "Mithuna": {
+      "titolo": "Capire per non dover sentire",
       "apertura": "Quando qualcosa ti tocca, la prima cosa che fai è cercare le parole: spiegarlo, analizzarlo, parlarne.",
-      "svolta": "Non è freddezza: è il tuo modo di mettere in salvo ciò che provi. Ma ci sono emozioni che chiedono solo di essere attraversate."},
-    "Karka": {"titolo": "Una memoria che custodisce tutto",
+      "svolta": "Le parole sono il tuo modo di mettere in salvo ciò che provi. Ma ci sono emozioni che chiedono solo di essere attraversate.",
+      "profondo": "Nel profondo c'è forse il timore che le emozioni, lasciate libere, possano travolgerti. La tua mente, allora, le traduce in parole per renderle più maneggevoli; ma il corpo continua a sentirle, e aspetta il suo turno."
+    },
+    "Karka": {
+      "titolo": "Una memoria che custodisce tutto",
       "apertura": "Ricordi ogni gesto d'amore e ogni mancanza. Certe ferite antiche si risvegliano ancora oggi, con lo stesso odore e lo stesso peso.",
-      "svolta": "Non è restare nel passato: è un cuore che non sa dimenticare chi ha amato. Il lavoro è imparare a farti casa anche da solə."},
-    "Simha": {"titolo": "Il bisogno di essere vistə davvero",
-      "apertura": "Hai bisogno di sentirti importante per qualcunə, non per vanità, ma per sentire di esistere. L'indifferenza ti ferisce più di qualsiasi conflitto.",
-      "svolta": "Non è egocentrismo: è un cuore grande che chiede di essere riconosciuto. La sfida è diventare tu il primo sguardo che ti vede."},
-    "Kanya": {"titolo": "Una mente che non si concede tregua",
+      "svolta": "Il tuo cuore non sa dimenticare chi ha amato. Il lavoro, forse, è imparare a farti casa anche da solə.",
+      "profondo": "Nel profondo, la tua mente cerca un rifugio, un luogo in cui potersi abbandonare senza difese. Quando non lo trova fuori tende a chiudersi nel proprio guscio, e il lavoro di una vita, forse, è imparare a costruire quella casa anche dentro di te."
+    },
+    "Simha": {
+      "titolo": "Il bisogno di essere vistə davvero",
+      "apertura": "Hai bisogno di sentirti importante per qualcunə: è anche attraverso quello sguardo che senti di esistere. L'indifferenza ti ferisce più di qualsiasi conflitto.",
+      "svolta": "Dentro c'è un cuore grande che chiede di essere riconosciuto. E se il primo sguardo capace di vederti fosse il tuo?",
+      "profondo": "Nel profondo, il bisogno di essere vistə racconta spesso di un momento in cui ti sei sentitə trascuratə o non abbastanza importante. Da allora la tua mente cerca conferme; ma la conferma che guarisce davvero è quella che impari a darti."
+    },
+    "Kanya": {
+      "titolo": "Una mente che non si concede tregua",
       "apertura": "Ti preoccupi per tutto, anticipi ogni problema, controlli ciò che puoi controllare. Quando qualcosa sfugge, l'ansia arriva prima nella pancia che nei pensieri.",
-      "svolta": "Non è debolezza: è il tuo modo di proteggere ciò che ami. Ma una mente sempre in servizio dimentica di avere anche lei bisogno di cura."},
-    "Tula": {"titolo": "In pace solo se lo sono anche gli altri",
+      "svolta": "È il tuo modo di proteggere ciò che ami. Ma una mente sempre in servizio dimentica di avere anche lei bisogno di cura.",
+      "profondo": "Nel profondo, l'ansia è spesso amore che non sa dove posarsi: il bisogno di proteggere, di prevenire, di fare in modo che niente vada storto. Una parte di te crede che, se abbassasse la guardia, qualcosa crollerebbe; e forse è arrivato il momento di scoprire se è davvero così."
+    },
+    "Tula": {
+      "titolo": "In pace solo se lo sono anche gli altri",
       "apertura": "La tua serenità dipende moltissimo da come stanno le persone accanto a te. Un silenzio teso, una parola storta, e il tuo equilibrio vacilla.",
-      "svolta": "Non è dipendenza: è una sensibilità relazionale finissima. La domanda è che cosa resta di te, quando l'altrə non c'è."},
-    "Vrishchika": {"titolo": "Emozioni che vanno fino in fondo",
+      "svolta": "Hai una sensibilità finissima per le relazioni. La domanda è che cosa resta di te, quando l'altrə non c'è.",
+      "profondo": "Nel profondo, la tua mente ha imparato che l'armonia è una forma di sicurezza: finché tutto è in equilibrio, nessunə se ne andrà. Per questo può costarti molto esprimere un disaccordo, anche quando sarebbe proprio ciò che il legame chiede."
+    },
+    "Vrishchika": {
+      "titolo": "Emozioni che vanno fino in fondo",
       "apertura": "Senti tutto con un'intensità che a volte spaventa anche te. Ti fidi lentamente, e quando ti tradiscono non dimentichi.",
-      "svolta": "Non è eccesso: è una profondità che la maggior parte delle persone non conosce. Ciò che ti ha fatto male è anche ciò che ti ha insegnato a rinascere."},
-    "Dhanu": {"titolo": "Il bisogno che tutto abbia un senso",
+      "svolta": "Senti con una profondità che pochi conoscono, e ciò che ti ha fatto male è anche ciò che ti ha insegnato a rinascere.",
+      "profondo": "Nel profondo, la tua mente tiene traccia di tutto: delle promesse mantenute e di quelle tradite. È un modo di proteggerti dal dolore, ma può diventare un peso; e una parte di te desidera, più di ogni altra cosa, potersi fidare di nuovo senza riserve."
+    },
+    "Dhanu": {
+      "titolo": "Il bisogno che tutto abbia un senso",
       "apertura": "Quando soffri, cerchi subito di capire che cosa la vita ti stia insegnando. Ma a volte il dolore arriva prima del significato, e non si lascia saltare.",
-      "svolta": "Non è fuga: è una fede profonda nella vita. E anche la fede, a volte, ha bisogno di fermarsi a piangere."},
-    "Makara": {"titolo": "Le emozioni che tieni per te",
+      "svolta": "Hai una fede profonda nella vita. E anche la fede, a volte, ha bisogno di fermarsi a piangere.",
+      "profondo": "Nel profondo, la ricerca di senso può essere anche un modo per non restare nel dolore troppo a lungo. Una parte di te ha bisogno di credere che tutto accada per una ragione; un'altra, più silenziosa, chiede soltanto di essere consolata."
+    },
+    "Makara": {
+      "titolo": "Le emozioni che tieni per te",
       "apertura": "Hai imparato a sistemare da solə ciò che senti, e a mostrarlo solo quando è in ordine. Chiedere aiuto ti sembra quasi una sconfitta.",
-      "svolta": "Non è chiusura: è una forza nata dal dover contare solo su di sé. Ma anche chi è fortissimə ha diritto a qualcunə che lə sostenga."},
-    "Kumbha": {"titolo": "Sentire da lontano",
+      "svolta": "È una forza nata dal dover contare solo su di sé. Ma anche chi è fortissimə ha diritto a qualcunə che lə sostenga.",
+      "profondo": "Nel profondo, la tua mente ha spesso legato le emozioni alla vulnerabilità, e la vulnerabilità al pericolo. Così hai imparato a cavartela da solə; ma sotto quella compostezza c'è un bisogno di tenerezza che merita di essere ascoltato."
+    },
+    "Kumbha": {
+      "titolo": "Sentire da lontano",
       "apertura": "Osservi le tue emozioni come se riguardassero un'altra persona: le capisci, le analizzi, ma non sempre ti lasci toccare. La vicinanza troppo stretta ti fa venire voglia d'aria.",
-      "svolta": "Non è freddezza: è un modo antico di proteggerti. La libertà che cerchi può esistere anche dentro un legame."},
-    "Meena": {"titolo": "Un cuore senza confini",
+      "svolta": "È un modo antico di proteggerti. Eppure la libertà che cerchi può esistere anche dentro un legame.",
+      "profondo": "Nel profondo, il distacco può essere la memoria di un momento in cui sentire tutto era troppo. La tua mente ha imparato a osservare da lontano per restare al sicuro, ma una parte di te desidera, a volte con forza, qualcunə con cui potersi finalmente lasciare andare."
+    },
+    "Meena": {
+      "titolo": "Un cuore senza confini",
       "apertura": "Le emozioni degli altri ti attraversano come se fossero tue. Ti commuovi per un film, per qualcunə che non conosci, per un dolore che non sai da dove arrivi.",
-      "svolta": "Non è eccessiva sensibilità: è compassione allo stato puro. Ma senza confini, anche l'amore più grande rischia di consumarti."}
+      "svolta": "La tua è compassione allo stato puro. Ma senza confini, anche l'amore più grande rischia di consumarti.",
+      "profondo": "Nel profondo, la tua mente non conosce confini netti tra ciò che è tuo e ciò che è degli altri: per questo a volte ti senti stancə senza sapere perché. Imparare a riconoscere che cosa ti appartiene, e che cosa puoi lasciare andare, è forse la tua medicina più grande."
+    }
   },
-
   "frizione": {
-    "Fuoco-Fuoco": {"titolo": "Due fuochi nello stesso petto",
-      "testo": "Ciò che fai e ciò che senti bruciano della stessa fiamma: quando ti accendi, niente ti ferma. Ma un fuoco senza pause non conosce il riposo, e rischi di accorgerti di essere stancə solo quando sei già senza forze."},
-    "Fuoco-Terra": {"titolo": "Lo slancio e la paura di perdere",
-      "testo": "Il tuo corpo vuole partire, la tua mente vuole sicurezza. Così ti ritrovi a desiderare un salto e, nello stesso momento, a cercare tutte le ragioni per non farlo."},
-    "Fuoco-Aria": {"titolo": "Il fuoco e il vento",
-      "testo": "Le idee alimentano la tua azione, e l'azione accende nuove idee: sei capace di grandi slanci. Ma il vento che ravviva il fuoco può anche disperderlo, e a volte inizi più cose di quante riesci a portare a termine."},
-    "Fuoco-Acqua": {"titolo": "Agire e sentire non vanno allo stesso ritmo",
-      "testo": "Fuori sembri forte, decisə, prontə a tutto; dentro senti molto più di quanto mostri. È una frizione che stanca: il fuoco vuole andare, l'acqua chiede di fermarsi a sentire."},
-    "Terra-Fuoco": {"titolo": "Una calma che nasconde un incendio",
-      "testo": "Gli altri vedono la tua stabilità, la tua affidabilità. Pochi sanno quanto fuoco c'è sotto: desideri, impazienze, slanci che trattieni per non mettere a rischio ciò che hai costruito."},
-    "Terra-Terra": {"titolo": "Costruire per sentirsi al sicuro",
-      "testo": "Corpo e mente parlano la stessa lingua concreta: hai bisogno di basi solide, di tempo, di cose vere. Il rischio è che la sicurezza diventi una stanza da cui non esci più, anche quando la vita bussa."},
-    "Terra-Aria": {"titolo": "Il corpo vuole radici, la mente vuole il cielo",
-      "testo": "Una parte di te ha bisogno di stabilità, l'altra di libertà, di idee, di spazio. Quando scegli l'una, l'altra protesta, e questo andirivieni può farti sentire mai del tutto al tuo posto."},
-    "Terra-Acqua": {"titolo": "Una sensibilità protetta da un argine",
-      "testo": "Dentro senti in profondità, ma fuori offri solidità, concretezza, presenza. Sei spesso tu il porto sicuro degli altri, ed è facile dimenticare che anche l'acqua ha bisogno di qualcunə che la contenga."},
-    "Aria-Fuoco": {"titolo": "Pensare veloce, sentire ancora più forte",
-      "testo": "Ti presenti con leggerezza e intelligenza, ma sotto c'è un fuoco emotivo che a volte esplode all'improvviso. Gli altri si sorprendono; tu sai che quel fuoco era lì da tempo."},
-    "Aria-Terra": {"titolo": "La leggerezza fuori, il bisogno di sicurezza dentro",
-      "testo": "Sembri liberə, curiosə, capace di adattarti a tutto; dentro hai bisogno di certezze molto più di quanto ammetti. Quando la terra trema, la tua leggerezza diventa ansia."},
-    "Aria-Aria": {"titolo": "Vivere nella testa",
-      "testo": "Pensiero e sentimento passano entrambi dalla mente: capisci tutto, di te e degli altri. Ma capire non è sentire, e a volte il corpo resta indietro, in attesa di essere ascoltato."},
-    "Aria-Acqua": {"titolo": "Spiegare ciò che vorresti solo piangere",
-      "testo": "Fuori ragioni, dentro senti come un oceano. Usi le parole per mettere ordine nelle maree, ma ci sono emozioni che non si lasciano spiegare, e chiedono solo di essere accolte."},
-    "Acqua-Fuoco": {"titolo": "Una tenerezza che si difende col fuoco",
-      "testo": "La tua presenza è morbida, accogliente; ma quando ti feriscono, dentro si accende un fuoco che sorprende anche te. È il modo in cui la tua parte più tenera ha imparato a proteggersi."},
-    "Acqua-Terra": {"titolo": "Sentire tanto, contenere tutto",
-      "testo": "Assorbi le emozioni degli ambienti e delle persone, e poi le custodisci, le porti, le trattieni. La tua mente cerca stabilità proprio perché il tuo corpo sente così tanto."},
-    "Acqua-Aria": {"titolo": "Il cuore sente, la mente prende le distanze",
-      "testo": "Accogli tutto, ma poi hai bisogno di allontanarti per capire che cosa hai sentito. Gli altri vedono la tua empatia; pochi vedono quanto spazio ti serve per tornare a te."},
-    "Acqua-Acqua": {"titolo": "Un mare senza argini",
-      "testo": "Presenza ed emozioni sono acqua: senti tutto, ovunque, in chiunque. È un dono raro di empatia e intuizione, e insieme un invito urgente a imparare dove finisci tu."}
+    "Fuoco-Fuoco": {
+      "titolo": "Due fuochi nello stesso petto",
+      "apertura": "Ciò che fai e ciò che senti bruciano della stessa fiamma: quando ti accendi, niente ti ferma.",
+      "svolta": "Ma un fuoco senza pause non conosce il riposo, e rischi di accorgerti di essere stancə solo quando sei già senza forze."
+    },
+    "Fuoco-Terra": {
+      "titolo": "Lo slancio e la paura di perdere",
+      "apertura": "Il tuo corpo vuole partire, la tua mente vuole sicurezza. Così ti ritrovi a desiderare un salto e, nello stesso momento, a cercare tutte le ragioni per non farlo.",
+      "svolta": "Sono due bisogni ugualmente veri, bruciare e mettere radici: la domanda è come lasciare che il fuoco scaldi la terra senza incendiarla."
+    },
+    "Fuoco-Aria": {
+      "titolo": "Il fuoco e il vento",
+      "apertura": "Le idee alimentano la tua azione, e l'azione accende nuove idee: sei capace di grandi slanci.",
+      "svolta": "Ma il vento che ravviva il fuoco può anche disperderlo, e a volte inizi più cose di quante riesci a portare a termine."
+    },
+    "Fuoco-Acqua": {
+      "titolo": "Agire e sentire non vanno allo stesso ritmo",
+      "apertura": "Fuori sembri forte, decisə, prontə a tutto; dentro senti molto più di quanto mostri.",
+      "svolta": "È una frizione che stanca: il fuoco vuole andare, l'acqua chiede di fermarsi a sentire. E se la tua forza si lasciasse vedere, ogni tanto, anche fragile?"
+    },
+    "Terra-Fuoco": {
+      "titolo": "Una calma che nasconde un incendio",
+      "apertura": "Gli altri vedono la tua stabilità, la tua affidabilità. Pochi sanno quanto fuoco c'è sotto: desideri, impazienze, slanci che trattieni per non mettere a rischio ciò che hai costruito.",
+      "svolta": "Ma il fuoco tenuto a lungo sotto la terra trova sempre una via per uscire."
+    },
+    "Terra-Terra": {
+      "titolo": "Costruire per sentirsi al sicuro",
+      "apertura": "Corpo e mente parlano la stessa lingua concreta: hai bisogno di basi solide, di tempo, di cose vere.",
+      "svolta": "Il rischio è che la sicurezza diventi una stanza da cui non esci più, anche quando la vita bussa."
+    },
+    "Terra-Aria": {
+      "titolo": "Il corpo vuole radici, la mente vuole il cielo",
+      "apertura": "Una parte di te ha bisogno di stabilità, l'altra di libertà, di idee, di spazio. Quando scegli l'una, l'altra protesta.",
+      "svolta": "E questo andirivieni può farti sentire mai del tutto al tuo posto, né del tutto altrove."
+    },
+    "Terra-Acqua": {
+      "titolo": "Una sensibilità protetta da un argine",
+      "apertura": "Dentro senti in profondità, ma fuori offri solidità, concretezza, presenza. Sei spesso tu il porto sicuro degli altri.",
+      "svolta": "Ed è facile dimenticare che anche l'acqua ha bisogno di qualcunə che la contenga."
+    },
+    "Aria-Fuoco": {
+      "titolo": "Pensare veloce, sentire ancora più forte",
+      "apertura": "Ti presenti con leggerezza e intelligenza, ma sotto c'è un fuoco emotivo che a volte esplode all'improvviso.",
+      "svolta": "Gli altri si sorprendono; tu sai che quel fuoco era lì da tempo."
+    },
+    "Aria-Terra": {
+      "titolo": "La leggerezza fuori, il bisogno di sicurezza dentro",
+      "apertura": "Sembri liberə, curiosə, capace di adattarti a tutto; dentro hai bisogno di certezze molto più di quanto ammetti.",
+      "svolta": "Quando la terra trema, la tua leggerezza diventa ansia."
+    },
+    "Aria-Aria": {
+      "titolo": "Vivere nella testa",
+      "apertura": "Pensiero e sentimento passano entrambi dalla mente: capisci tutto, di te e degli altri.",
+      "svolta": "Ma capire e sentire sono due cose diverse, e a volte il corpo resta indietro, in attesa di essere ascoltato."
+    },
+    "Aria-Acqua": {
+      "titolo": "Spiegare ciò che vorresti solo piangere",
+      "apertura": "Fuori ragioni, dentro senti come un oceano. Usi le parole per mettere ordine nelle maree.",
+      "svolta": "Ma ci sono emozioni che non si lasciano spiegare, e chiedono solo di essere accolte."
+    },
+    "Acqua-Fuoco": {
+      "titolo": "Una tenerezza che si difende col fuoco",
+      "apertura": "La tua presenza è morbida, accogliente; ma quando ti feriscono, dentro si accende un fuoco che sorprende anche te.",
+      "svolta": "È il modo in cui la tua parte più tenera ha imparato a proteggersi."
+    },
+    "Acqua-Terra": {
+      "titolo": "Sentire tanto, contenere tutto",
+      "apertura": "Assorbi le emozioni degli ambienti e delle persone, e poi le custodisci, le porti, le trattieni.",
+      "svolta": "La tua mente cerca stabilità proprio perché il tuo corpo sente così tanto."
+    },
+    "Acqua-Aria": {
+      "titolo": "Il cuore sente, la mente prende le distanze",
+      "apertura": "Accogli tutto, ma poi hai bisogno di allontanarti per capire che cosa hai sentito.",
+      "svolta": "Gli altri vedono la tua empatia; pochi vedono quanto spazio ti serve per tornare a te."
+    },
+    "Acqua-Acqua": {
+      "titolo": "Un mare senza argini",
+      "apertura": "Presenza ed emozioni sono acqua: senti tutto, ovunque, in chiunque.",
+      "svolta": "È un dono raro di empatia e intuizione, e insieme un invito urgente a imparare dove finisci tu."
+    }
   },
-
   "dasha": {
-    "Ketu": {"titolo": "Un tempo che toglie per liberare",
-      "testo": "È un periodo in cui ciò che non è più essenziale tende a staccarsi da te, a volte con dolcezza, a volte con uno strappo. Puoi sentirti meno interessatə a cose che prima contavano, più attrattə dal silenzio."},
-    "Venere": {"titolo": "Un tempo per scoprire che cosa ami davvero",
-      "testo": "Relazioni, bellezza, piacere, valore personale: in questo periodo la vita ti chiede quanto ti permetti di ricevere, e se ciò che desideri è davvero tuo."},
-    "Sole": {"titolo": "Un tempo per tornare al centro",
-      "testo": "È un periodo che chiama in causa la tua identità, la tua direzione, il rapporto con l'autorità, fuori e dentro di te. La domanda di fondo è se stai vivendo la tua vita o quella che altri si aspettano."},
-    "Luna": {"titolo": "Un tempo in cui il cuore chiede ascolto",
-      "testo": "Le emozioni salgono in superficie, la casa e i legami tornano al centro. È un periodo di grande sensibilità, in cui ciò che non hai mai sentito fino in fondo chiede finalmente spazio."},
-    "Marte": {"titolo": "Un tempo di fuoco e di decisioni",
-      "testo": "Energia, conflitti, scelte che non si possono più rimandare. È un periodo che ti chiede di prendere posizione, e di capire per che cosa valga la pena combattere."},
-    "Rahu": {"titolo": "Un tempo di fame e di trasformazione",
-      "testo": "Desideri nuovi, inquietudini, spinte verso ciò che non hai mai vissuto. È un periodo intenso, che può portarti molto lontano, a patto di non confondere ciò che vuoi con ciò che ti è stato insegnato a volere."},
-    "Giove": {"titolo": "Un tempo di espansione e di grazia",
-      "testo": "Incontri, insegnamenti, aperture: è un periodo in cui la vita tende ad allargarsi. La sfida è riconoscere i maestri che arrivano, anche quando hanno forme inattese."},
-    "Saturno": {"titolo": "Un tempo che costruisce attraverso il limite",
-      "testo": "Responsabilità, lentezza, prove che chiedono pazienza. È un periodo che può sembrare pesante, ma che sta gettando fondamenta, e ciò che nasce adesso è fatto per durare."},
-    "Mercurio": {"titolo": "Un tempo di parola e di apprendimento",
-      "testo": "Studio, comunicazione, nuove competenze, scambi. È un periodo in cui la mente si accende e chiede di imparare, scrivere, dire, e in cui ciò che non hai ancora detto chiede voce."}
+    "Ketu": {
+      "titolo": "Un tempo che toglie per liberare",
+      "apertura": "È un periodo in cui ciò che non è più essenziale tende a staccarsi, a volte con dolcezza, a volte con uno strappo. Può portare un senso di vuoto o di estraneità verso cose che prima contavano, e insieme una spinta verso l'interiorità, verso ciò che resta quando il resto cade."
+    },
+    "Venere": {
+      "titolo": "Un tempo che chiede che cosa ami davvero",
+      "apertura": "È un periodo che muove il rapporto con l'amore, con il piacere, con il valore che ti riconosci. Le relazioni possono diventare uno specchio, e la domanda di fondo – quanto ti permetti di ricevere? – può tornare in molte forme diverse."
+    },
+    "Sole": {
+      "titolo": "Un tempo per tornare al centro",
+      "apertura": "È un periodo che tocca l'identità e la direzione: il rapporto con l'autorità, con le figure di riferimento, con la tua voce. Diventa più difficile vivere una vita presa in prestito, e più urgente chiederti chi sei, quando smetti di adattarti."
+    },
+    "Luna": {
+      "titolo": "Un tempo in cui il cuore chiede ascolto",
+      "apertura": "È un periodo che porta in superficie il mondo emotivo: i bisogni, le memorie, i legami, la casa interiore. Ciò che non è mai stato sentito fino in fondo può chiedere spazio, e la cura – data e ricevuta – diventa centrale."
+    },
+    "Marte": {
+      "titolo": "Un tempo che chiede di prendere posizione",
+      "apertura": "È un periodo che accende il fuoco: l'energia, la rabbia, il desiderio di agire, a volte i conflitti. Può portarti a confrontarti con i tuoi confini e con il coraggio di difenderli, trasformando ciò che brucia in direzione."
+    },
+    "Rahu": {
+      "titolo": "Un tempo di fame e di trasformazione",
+      "apertura": "È un periodo che porta desideri nuovi, inquietudini, attrazioni verso ciò che non conosci ancora. Può spingerti lontano dai tuoi schemi abituali, e chiederti, lungo la strada, di distinguere ciò che vuoi davvero da ciò che ti è stato insegnato a desiderare."
+    },
+    "Giove": {
+      "titolo": "Un tempo di apertura e di grazia",
+      "apertura": "È un periodo che tende ad allargare lo sguardo: nuovi significati, incontri che orientano, una fiducia che può crescere anche dopo momenti difficili. I maestri, in questi anni, possono arrivare in forme inattese – una persona, una crisi, una perdita che apre."
+    },
+    "Saturno": {
+      "titolo": "Un tempo che costruisce attraverso il limite",
+      "apertura": "È un periodo che porta il peso del tempo e della responsabilità: rallentamenti, prove, il confronto con ciò che non può più essere rimandato. Può sembrare faticoso, eppure è spesso il tempo in cui si gettano le fondamenta più solide, e ciò che non è autentico tende a cadere."
+    },
+    "Mercurio": {
+      "titolo": "Un tempo in cui la mente chiede di capire",
+      "apertura": "È un periodo che attiva la mente e il bisogno di dare un senso alle cose: comprendere, collegare, trovare le parole per ciò che stai vivendo. Può rendere il pensiero più vivace e insieme più inquieto, e chiederti di distinguere ciò che senti da ciò che ti racconti."
+    }
   },
-
   "chiusura": {
     "titolo": "Hai letto solo i primi fili",
-    "testo": "Questi punti sono volutamente brevi. Nella lettura completa il tuo tema viene guardato come un insieme vivo – il Sole e tutti i pianeti, le case, gli aspetti, gli yoga, i nakshatra, i cicli che stai attraversando – e ogni elemento viene collegato agli altri e alla tua storia. È lì che emergono i nessi: perché certe cose si ripetono, che cosa stanno proteggendo, dove si trova la tua forza."
+    "testo": "Questi punti sono volutamente brevi. Nella lettura completa il tuo tema viene guardato come un insieme vivo – il Sole e tutti i pianeti, le case, gli aspetti, gli yoga, le nakshatra, i cicli che stai attraversando – e ogni elemento viene collegato agli altri e alla tua storia. È lì che emergono i nessi: perché certe cose si ripetono, che cosa stanno proteggendo, dove si trova la tua forza."
+  },
+  "nakshatra_luna": {
+    "Ashwini": "il suo simbolo è una testa di cavallo, e porta la rapidità di chi guarisce e sa ricominciare quando tutto sembra fermo",
+    "Bharani": "il suo simbolo è il grembo, e porta la forza di chi sa contenere nascite e fini, e portare le cose fino in fondo",
+    "Krittika": "il suo simbolo è una lama di fuoco, e porta una mente che taglia, purifica e separa il vero dal falso",
+    "Rohini": "è la nakshatra più amata dalla Luna, e porta una mente fertile e sensuale, che fa crescere lentamente ciò che ama",
+    "Mrigashira": "il suo simbolo è la testa di un cervo, e porta una mente che cerca sempre qualcosa che sente vicinissimo e non riesce mai del tutto ad afferrare",
+    "Ardra": "il suo simbolo è una lacrima, e porta una mente che conosce i temporali interiori, e la pioggia che dopo rinnova",
+    "Punarvasu": "il suo nome evoca il ritorno della luce, e porta una mente che sa ritrovare la fiducia dopo il buio",
+    "Pushya": "il suo simbolo è un fiore, e porta una mente che nutre e protegge, e che a volte dimentica di nutrire anche sé stessa",
+    "Ashlesha": "il suo simbolo è un serpente avvolto, e porta una mente intuitiva e magnetica, capace di vedere ciò che si nasconde",
+    "Magha": "il suo simbolo è un trono, ed è legata agli antenati: porta il peso e la dignità di ciò che hai ricevuto da chi è venuto prima",
+    "Purva Phalguni": "il suo simbolo è un'amaca, e porta una mente che cerca la gioia, il riposo, il piacere di stare insieme",
+    "Uttara Phalguni": "è la nakshatra del patto, e porta una mente leale, che mantiene la parola data anche quando costa",
+    "Hasta": "il suo simbolo è una mano aperta, e porta una mente che pensa con le mani, che guarisce e crea dando forma alle cose",
+    "Chitra": "il suo simbolo è un gioiello luminoso, e porta una mente che cerca la bellezza e sa costruire mondi",
+    "Swati": "il suo simbolo è un germoglio mosso dal vento, e porta una mente libera, che si piega senza spezzarsi",
+    "Vishakha": "il suo simbolo è un arco trionfale, e porta una mente che punta a una meta e non si arrende",
+    "Anuradha": "il suo simbolo è il fiore di loto, e porta una mente capace di fiorire anche nel fango",
+    "Jyeshtha": "il suo nome significa 'la maggiore', e porta una mente che protegge e si sente responsabile, a volte più di quanto le spetterebbe",
+    "Mula": "il suo nome significa 'radice', e porta una mente che scava fino all'origine delle cose, anche a costo di sradicare ciò che sembrava certo",
+    "Purva Ashadha": "è la nakshatra delle acque che purificano, e porta una forza silenziosa che nessuna sconfitta riesce davvero a piegare",
+    "Uttara Ashadha": "è la nakshatra della vittoria che dura, e porta una mente integra, che non accetta scorciatoie",
+    "Shravana": "il suo simbolo è un orecchio, e porta una mente che ascolta e sa cogliere ciò che sta sotto le parole",
+    "Dhanishta": "il suo simbolo è un tamburo, e porta una mente che sente il ritmo della vita e si accende insieme agli altri",
+    "Shatabhisha": "è la nakshatra dei cento guaritori, e porta una mente solitaria e misteriosa, che cerca rimedi anche per sé",
+    "Purva Bhadrapada": "è la nakshatra del fuoco che non nasce, e porta una mente con un fuoco antico, capace di bruciare tutto ciò che non è vero",
+    "Uttara Bhadrapada": "è legata al serpente degli abissi, e porta una mente profonda e calma come le acque più scure",
+    "Revati": "è l'ultima delle nakshatra, e porta una mente compassionevole, che accompagna gli altri nei passaggi e conosce la nostalgia del ritorno"
+  },
+  "antardasha": {
+    "Ketu": "qualcosa tende a staccarsi, e lo sguardo si volge verso dentro.",
+    "Venere": "il cuore chiede più dolcezza, e il rapporto con ciò che ami torna in primo piano.",
+    "Sole": "si fa più forte il bisogno di scegliere per te, e di essere riconosciutə per ciò che sei.",
+    "Luna": "le emozioni si avvicinano alla superficie, e i bisogni profondi chiedono ascolto.",
+    "Marte": "l'energia si accende, e qualcosa chiede di essere affrontato senza più rimandare.",
+    "Rahu": "si fa strada un'inquietudine nuova, la spinta verso qualcosa che ancora non sai nominare.",
+    "Giove": "si aprono spazi di fiducia e di respiro, e può arrivare un aiuto inatteso.",
+    "Saturno": "il ritmo rallenta e ti chiede pazienza, presenza, fedeltà a ciò che stai costruendo.",
+    "Mercurio": "la mente si fa più attiva, e il bisogno di capire e di dire si fa sentire."
+  },
+  "antardasha_stessa": "In questo momento sei proprio all'inizio di questo ciclo, quando i suoi temi si mostrano nella forma più pura.",
+  "antardasha_testo": "In questo momento, fino a {fine}, attraversi la sottofase di {pianeta}: {clausola}",
+  "casa_breve": {
+    "1": "casa del sé",
+    "2": "casa delle risorse",
+    "3": "casa del coraggio",
+    "4": "casa del cuore",
+    "5": "casa della creatività",
+    "6": "casa delle prove",
+    "7": "casa dell'altro",
+    "8": "casa delle trasformazioni",
+    "9": "casa del senso",
+    "10": "casa dell'azione nel mondo",
+    "11": "casa dei desideri",
+    "12": "casa del ritiro"
+  },
+  "simbolo": {
+    "Mesha": "l'ariete",
+    "Vrishabha": "il toro",
+    "Mithuna": "la coppia",
+    "Karka": "il granchio",
+    "Simha": "il leone",
+    "Kanya": "la fanciulla con la spiga",
+    "Tula": "la bilancia",
+    "Vrishchika": "lo scorpione",
+    "Dhanu": "l'arciere",
+    "Makara": "il makara, creatura di terra e d'acqua",
+    "Kumbha": "chi versa l'acqua",
+    "Meena": "i due pesci"
+  },
+  "ponte": {
+    "lagna": {
+      "Mesha": {
+        "lontananza": "Forse ti senti lontanə da te perché per troppo tempo il tuo fuoco ha dovuto aspettare: ritrovarti potrebbe cominciare da un gesto, anche piccolo, che sia solo tuo.",
+        "freno": "Forse il freno che senti nasce proprio da qui: un fuoco che non trova una direzione finisce per girarsi contro di te, e trattenerti.",
+        "cambiamento": "Il cambiamento, per te, può essere anche un sollievo: il tuo fuoco riconosce gli inizi, e forse aspettava proprio questa occasione per ripartire.",
+        "conoscermi": "Conoscerti, per te, passa anche dal guardare dove va il tuo fuoco quando nessunə lo frena: lì c'è qualcosa di molto vero su chi sei."
+      },
+      "Vrishabha": {
+        "lontananza": "Forse ti senti lontanə da te perché qualcosa ti ha strappatə via da un ritmo che era tuo: tornare a casa, per te, comincia dal corpo e dalle cose semplici.",
+        "freno": "Forse ciò che ti trattiene è proprio questo bisogno di terra: finché non ti senti al sicuro, il tuo corpo preferisce restare, anche quando una parte di te vorrebbe andare.",
+        "cambiamento": "Per te il cambiamento può essere particolarmente faticoso, perché tocca le radici: concederti tempo è il modo in cui il tuo corpo impara a fidarsi di ciò che arriva.",
+        "conoscermi": "Conoscerti, per te, significa forse ascoltare il corpo prima della mente: è lui a sapere, molto prima di te, che cosa ti fa bene."
+      },
+      "Mithuna": {
+        "lontananza": "Forse ti senti lontanə da te perché la mente corre così tanto da lasciare indietro il resto: il filo, a volte, si ritrova rallentando.",
+        "freno": "Forse il freno che senti è una mente che vede troppe possibilità insieme: quando tutte le strade sembrano aperte, sceglierne una può diventare la cosa più difficile.",
+        "cambiamento": "La tua mente sa adattarsi al cambiamento meglio di quanto pensi; ciò che chiede, forse, è un momento di silenzio per capire che cosa sta cambiando davvero, dentro.",
+        "conoscermi": "Conoscerti, per te, può voler dire ascoltare entrambe le voci che porti dentro, senza dover decidere subito quale sia quella vera."
+      },
+      "Karka": {
+        "lontananza": "Forse ti senti lontanə da te perché per troppo tempo ti sei presə cura degli altri: tornare a te può cominciare dal chiederti, semplicemente, di che cosa hai bisogno.",
+        "freno": "Forse ciò che ti trattiene è la paura di lasciare indietro qualcunə: muoverti verso ciò che desideri, per te, può sembrare quasi un abbandono.",
+        "cambiamento": "Il cambiamento tocca il tuo bisogno di casa, e può farti sentire spaesatə; forse il compito, adesso, è portare con te ciò che ti fa sentire al sicuro.",
+        "conoscermi": "Conoscerti, per te, passa dal riconoscere la tua sensibilità come una forma di intelligenza, da ascoltare oltre che da proteggere."
+      },
+      "Simha": {
+        "lontananza": "Forse ti senti lontanə da te perché hai abbassato la tua luce per troppo tempo, per stare in luoghi in cui non c'era spazio per lei.",
+        "freno": "Forse il freno che senti è la paura di esporti: mostrarsi davvero significa anche rischiare di non essere accoltə.",
+        "cambiamento": "Il cambiamento può essere, per te, l'occasione di smettere di recitare una parte: la tua luce chiede un luogo in cui potersi mostrare per intero.",
+        "conoscermi": "Conoscerti, per te, significa forse chiederti che cosa faresti se nessunə ti guardasse, e che cosa invece fai solo per essere vistə."
+      },
+      "Kanya": {
+        "lontananza": "Forse ti senti lontanə da te perché sei statə così attentə a fare tutto bene da dimenticare che cosa ti piace davvero.",
+        "freno": "Forse ciò che ti trattiene è il bisogno che tutto sia pronto, perfetto, sicuro: e la vita, intanto, aspetta un tuo primo passo imperfetto.",
+        "cambiamento": "Il cambiamento mette alla prova il tuo bisogno di ordine, e forse ti sta chiedendo proprio questo: fidarti anche di ciò che non puoi controllare.",
+        "conoscermi": "Conoscerti, per te, passa anche dall'ascoltare con gentilezza la voce che ti giudica, e dal chiederle da che cosa stia cercando di proteggerti."
+      },
+      "Tula": {
+        "lontananza": "Forse ti senti lontanə da te perché per molto tempo hai pesato tutto sui bisogni degli altri: ritrovarti potrebbe cominciare da un desiderio solo tuo.",
+        "freno": "Forse ciò che ti trattiene è il timore che scegliere per te possa deludere qualcunə: e così l'equilibrio degli altri resta in piedi, mentre il tuo vacilla.",
+        "cambiamento": "Il cambiamento rompe equilibri, e per te questo può spaventare; forse, però, ne sta preparando uno nuovo, in cui ci sia più spazio per te.",
+        "conoscermi": "Conoscerti, per te, significa forse scoprire che cosa vuoi quando nessunə ti chiede niente."
+      },
+      "Vrishchika": {
+        "lontananza": "Forse ti senti lontanə da te perché una ferita ti ha costrettə a chiuderti: la parte più viva di te, però, è ancora lì sotto, che aspetta.",
+        "freno": "Forse il freno che senti è la paura di essere feritə di nuovo: è difficile buttarsi del tutto, quando si conosce così bene il prezzo della fiducia.",
+        "cambiamento": "Il cambiamento è un terreno che conosci: la tua storia è fatta di morti e rinascite, e forse anche questa volta qualcosa sta finendo perché un'altra parte di te possa nascere.",
+        "conoscermi": "Conoscerti, per te, significa avere il coraggio di guardare anche ciò che tieni nascosto, perché è proprio lì che si trova la tua forza."
+      },
+      "Dhanu": {
+        "lontananza": "Forse ti senti lontanə da te perché la tua vita, per un po', ha smesso di avere un senso: ritrovarti potrebbe voler dire ritrovare ciò in cui credi.",
+        "freno": "Forse ciò che ti trattiene è il timore di sbagliare direzione: quando hai bisogno che tutto abbia un senso, anche un solo passo può sembrare enorme.",
+        "cambiamento": "Il cambiamento, per te, può essere un orizzonte che si apre: forse la vita ti sta chiedendo di cercare un senso nuovo, più vicino a chi sei diventatə.",
+        "conoscermi": "Conoscerti, per te, passa dal capire che cosa ti fa sentire vivə, e da dove nasce la tua fame di significato."
+      },
+      "Makara": {
+        "lontananza": "Forse ti senti lontanə da te perché per tanto tempo sei statə ciò che dovevi essere, più di ciò che sei: ritrovarti potrebbe cominciare dal concederti di non essere sempre forte.",
+        "freno": "Forse il freno che senti è la responsabilità: è difficile andare verso ciò che desideri quando ti senti in dovere di reggere tutto.",
+        "cambiamento": "Il cambiamento può farti sentire senza appigli, tu che hai sempre costruito con cura; forse ti sta chiedendo di fidarti di qualcosa che non dipende solo da te.",
+        "conoscermi": "Conoscerti, per te, significa forse scoprire chi sei quando non stai facendo niente per nessunə."
+      },
+      "Kumbha": {
+        "lontananza": "Forse ti senti lontanə da te perché hai provato per troppo tempo ad adattarti a luoghi che non ti somigliavano.",
+        "freno": "Forse ciò che ti trattiene è la paura di non essere capitə: quando la tua visione arriva prima del suo tempo, è facile tenerla per te.",
+        "cambiamento": "Il cambiamento, per te, può essere una liberazione: forse ti sta portando verso persone e luoghi in cui la tua diversità diventa finalmente casa.",
+        "conoscermi": "Conoscerti, per te, passa dal riconoscere il tuo sentirti diversə come una strada, da percorrere più che da correggere."
+      },
+      "Meena": {
+        "lontananza": "Forse ti senti lontanə da te perché hai assorbito così tanto degli altri da non riconoscere più la tua voce: ritrovarla può cominciare dal silenzio.",
+        "freno": "Forse ciò che ti trattiene è la difficoltà a distinguere i tuoi desideri da quelli degli altri: è difficile andare verso qualcosa, quando non sai se è davvero tuo.",
+        "cambiamento": "Il cambiamento ti attraversa con forza, perché senti tutto; forse il compito, adesso, è lasciarti portare senza perdere la riva.",
+        "conoscermi": "Conoscerti, per te, significa forse imparare dove finisci tu, e scoprire quanta bellezza c'è in quel confine."
+      }
+    },
+    "luna": {
+      "Mesha": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: emozioni trattenute troppo a lungo finiscono per allontanarci da noi stessə.",
+        "freno": "Anche la tua mente può trattenerti: una rabbia che non ha trovato voce, quando non può uscire, si trasforma in peso.",
+        "cambiamento": "Il cambiamento può accendere le tue emozioni tutte insieme; lasciarle uscire, invece di tenerle a bada, può aiutarti ad attraversarlo.",
+        "conoscermi": "Conoscerti, per te, passa dall'ascoltare le tue reazioni più immediate: dicono molto di ciò che per te conta davvero."
+      },
+      "Vrishabha": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: ti mancano, forse, le cose semplici che ti nutrono, e ritrovarle può essere il primo passo per tornare.",
+        "freno": "Anche la tua mente può trattenerti: la paura di perdere la pace che hai costruito rende difficile lasciare un luogo sicuro, anche quando è diventato stretto.",
+        "cambiamento": "Il cambiamento tocca la tua mente proprio nel punto più sensibile, quello della stabilità; per questo merita tempo, e molta gentilezza.",
+        "conoscermi": "Conoscerti, per te, passa dal riconoscere che cosa ti nutre davvero, al di là delle abitudini."
+      },
+      "Mithuna": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: forse hai capito tutto di ciò che senti, senza esserti ancora concessə di sentirlo davvero.",
+        "freno": "Anche la tua mente può trattenerti: finché c'è ancora qualcosa da analizzare, lasciarsi andare sembra impossibile.",
+        "cambiamento": "Nel cambiamento la tua mente cerca subito le parole per spiegarlo; forse, questa volta, ha bisogno anche di tempo per sentirlo.",
+        "conoscermi": "Conoscerti, per te, significa forse scoprire che cosa resta quando smetti di spiegarti."
+      },
+      "Karka": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: la tua casa interiore è rimasta vuota mentre ti occupavi di quella degli altri.",
+        "freno": "Anche la tua mente può trattenerti: una memoria antica, una ferita che ti chiede di non esporti di nuovo.",
+        "cambiamento": "Il cambiamento può risvegliare vecchie paure di perdita; forse è il momento di portare con te ciò che ti fa sentire a casa.",
+        "conoscermi": "Conoscerti, per te, passa dal guardare con tenerezza le tue memorie, anche quelle che fanno ancora male."
+      },
+      "Simha": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: per molto tempo nessunə ti ha vistə davvero, e hai smesso di vederti anche tu.",
+        "freno": "Anche la tua mente può trattenerti: è difficile osare quando lo sguardo degli altri pesa così tanto.",
+        "cambiamento": "Il cambiamento può farti sentire espostə o, al contrario, dimenticatə; forse è l'occasione per diventare tu il tuo primo sguardo.",
+        "conoscermi": "Conoscerti, per te, significa forse chiederti che cosa ti rende fierə di te, al di là di ciò che pensano gli altri."
+      },
+      "Kanya": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: la mente è sempre occupata a prevenire, sistemare, controllare, e a te non resta spazio.",
+        "freno": "Anche la tua mente può trattenerti: è difficile muoversi quando ogni passo deve essere quello giusto.",
+        "cambiamento": "Il cambiamento mette in allarme la tua mente, che vorrebbe prevedere tutto; forse ti sta insegnando che si può abitare anche l'incertezza.",
+        "conoscermi": "Conoscerti, per te, passa dal notare quando la cura per gli altri diventa un modo per non ascoltare te."
+      },
+      "Tula": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: la tua serenità è dipesa troppo a lungo da quella degli altri.",
+        "freno": "Anche la tua mente può trattenerti: scegliere per te può sembrare un rischio per i legami a cui tieni.",
+        "cambiamento": "Il cambiamento scuote le relazioni, e per te questo pesa molto; forse è il momento di scoprire quali legami restano anche quando cambi.",
+        "conoscermi": "Conoscerti, per te, significa forse imparare ad ascoltare ciò che senti tu, prima di sentire che cosa sentono gli altri."
+      },
+      "Vrishchika": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: hai chiuso a chiave ciò che ti ha fatto più male, e con lui anche una parte di te.",
+        "freno": "Anche la tua mente può trattenerti: quando si è statə traditə, perfino le occasioni belle possono sembrare un pericolo.",
+        "cambiamento": "Il cambiamento è un territorio che la tua mente conosce bene: forse anche ora qualcosa sta morendo perché qualcos'altro possa rinascere.",
+        "conoscermi": "Conoscerti, per te, passa dal guardare in faccia le tue emozioni più intense, senza giudicarle."
+      },
+      "Dhanu": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: forse hai smesso di credere in qualcosa che ti dava direzione.",
+        "freno": "Anche la tua mente può trattenerti: il bisogno di capire il senso di tutto prima di muoverti, quando a volte il senso arriva solo camminando.",
+        "cambiamento": "Il cambiamento può farti perdere, per un po', la bussola; forse ti sta chiedendo di cercare una fede nuova, più vicina a chi sei oggi.",
+        "conoscermi": "Conoscerti, per te, significa forse chiederti in che cosa credi davvero, al di là di ciò che ti hanno insegnato."
+      },
+      "Makara": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: hai messo da parte le tue emozioni per essere forte, e lì, in quell'angolo, ti aspettano ancora.",
+        "freno": "Anche la tua mente può trattenerti: quando ti senti responsabile di tutto, i tuoi desideri finiscono sempre in fondo alla lista.",
+        "cambiamento": "Il cambiamento può farti sentire fuori controllo; forse ti sta chiedendo di lasciare che qualcunə ti aiuti a portarne il peso.",
+        "conoscermi": "Conoscerti, per te, passa dal concederti di sentire anche ciò che non è utile, ordinato, sotto controllo."
+      },
+      "Kumbha": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: hai osservato le tue emozioni da lontano così a lungo da non sentirle più tue.",
+        "freno": "Anche la tua mente può trattenerti: andare verso qualcosa, o qualcunə, può sembrare una perdita di libertà.",
+        "cambiamento": "Il cambiamento, per te, può portare aria nuova; forse ti sta avvicinando a una forma di vicinanza che non ti chiede di rinunciare alla libertà.",
+        "conoscermi": "Conoscerti, per te, significa forse lasciarti toccare da ciò che di solito osservi da lontano."
+      },
+      "Meena": {
+        "lontananza": "La distanza che senti da te può nascere anche da qui: hai sentito così tanto per gli altri da non sapere più che cosa senti tu.",
+        "freno": "Anche la tua mente può trattenerti: è difficile andare avanti quando porti con te anche il peso degli altri.",
+        "cambiamento": "Il cambiamento ti attraversa in profondità, perché senti tutto; forse ti sta chiedendo di affidarti, senza perdere la tua riva.",
+        "conoscermi": "Conoscerti, per te, passa dal distinguere ciò che è tuo da ciò che hai raccolto lungo la strada."
+      }
+    },
+    "frizione": {
+      "Fuoco-Fuoco": {
+        "lontananza": "Sentirti lontanə da te può voler dire che il tuo fuoco, da tempo, brucia per gli altri più che per te.",
+        "freno": "Il freno può nascere proprio da qui: quando tutto brucia così forte, a volte l'unico modo che il corpo trova per fermarsi è spegnersi.",
+        "cambiamento": "Nel cambiamento i tuoi due fuochi vorrebbero correre insieme: concederti delle pause può essere ciò che ti permette di arrivare.",
+        "conoscermi": "Conoscerti, qui, significa forse chiederti che cosa nutre davvero il tuo fuoco, e che cosa invece lo consuma."
+      },
+      "Fuoco-Terra": {
+        "lontananza": "Sentirti lontanə da te può voler dire che una delle due parti – quella che vuole saltare o quella che vuole restare – è stata zittita troppo a lungo.",
+        "freno": "Il freno può nascere proprio da qui: il fuoco spinge, la terra trattiene, e tu resti nel mezzo.",
+        "cambiamento": "Nel cambiamento questa frizione si fa più forte: una parte di te lo desidera, l'altra lo teme, e hanno entrambe le loro ragioni.",
+        "conoscermi": "Conoscerti, qui, significa forse ascoltare tutte e due le voci, senza dare sempre ragione alla più prudente."
+      },
+      "Fuoco-Aria": {
+        "lontananza": "Sentirti lontanə da te può voler dire che hai iniziato tante strade, ma nessuna ti ha ancora riportatə a casa.",
+        "freno": "Il freno può nascere proprio da qui: troppe idee accese insieme, e la paura di sceglierne una sola.",
+        "cambiamento": "Nel cambiamento il vento soffia forte sul tuo fuoco: è un momento fertile, se scegli che cosa vuoi davvero far crescere.",
+        "conoscermi": "Conoscerti, qui, significa forse capire quale tra le tue tante fiamme è davvero tua."
+      },
+      "Fuoco-Acqua": {
+        "lontananza": "Sentirti lontanə da te può voler dire che hai mostrato a lungo solo la tua forza, lasciando la tua parte sensibile senza voce.",
+        "freno": "Il freno può nascere proprio da qui: il fuoco vorrebbe andare, ma l'acqua dentro chiede prima di essere ascoltata.",
+        "cambiamento": "Nel cambiamento fuori puoi sembrare prontə a tutto, mentre dentro senti tutto il peso di ciò che lasci: sono vere entrambe le cose.",
+        "conoscermi": "Conoscerti, qui, significa forse lasciare che anche la tua parte più tenera abbia un posto accanto alla tua forza."
+      },
+      "Terra-Fuoco": {
+        "lontananza": "Sentirti lontanə da te può voler dire che il tuo fuoco è rimasto sepolto troppo a lungo sotto la stabilità.",
+        "freno": "Il freno può nascere proprio da qui: hai costruito così tanto che ogni desiderio nuovo sembra mettere tutto a rischio.",
+        "cambiamento": "Nel cambiamento il fuoco che custodivi può finalmente uscire, e forse è proprio lui a guidarti, adesso.",
+        "conoscermi": "Conoscerti, qui, significa forse dare voce ai desideri che hai tenuto sotto la superficie."
+      },
+      "Terra-Terra": {
+        "lontananza": "Sentirti lontanə da te può voler dire che la sicurezza, a un certo punto, ha preso il posto del desiderio.",
+        "freno": "Il freno può nascere proprio da qui: quando tutto parla di stabilità, ogni salto sembra troppo rischioso.",
+        "cambiamento": "Il cambiamento, per te, può essere faticoso proprio perché tocca le basi: ha bisogno di tempo, e di qualcosa di solido a cui appoggiarsi.",
+        "conoscermi": "Conoscerti, qui, significa forse chiederti che cosa desideri, oltre ciò che ti fa sentire al sicuro."
+      },
+      "Terra-Aria": {
+        "lontananza": "Sentirti lontanə da te può voler dire che hai scelto per troppo tempo una sola parte di te: le radici, o il cielo.",
+        "freno": "Il freno può nascere proprio da qui: ogni volta che stai per volare il corpo chiede terra, e ogni volta che ti fermi la mente chiede aria.",
+        "cambiamento": "Nel cambiamento questa frizione si fa sentire di più, ma può diventare un'occasione: costruire una vita che abbia spazio per le radici e per il cielo.",
+        "conoscermi": "Conoscerti, qui, significa forse smettere di chiederti quale delle due parti sia quella vera."
+      },
+      "Terra-Acqua": {
+        "lontananza": "Sentirti lontanə da te può voler dire che sei statə per tanto tempo il porto degli altri, e hai dimenticato il tuo.",
+        "freno": "Il freno può nascere proprio da qui: chi sostiene tuttə fatica a muoversi, per paura che qualcosa crolli.",
+        "cambiamento": "Nel cambiamento continui a offrire solidità agli altri; forse, questa volta, sei tu ad aver bisogno di un argine.",
+        "conoscermi": "Conoscerti, qui, significa forse lasciar emergere ciò che senti sotto la superficie solida che mostri."
+      },
+      "Aria-Fuoco": {
+        "lontananza": "Sentirti lontanə da te può voler dire che hai lasciato parlare la mente, mentre il fuoco dentro restava inascoltato.",
+        "freno": "Il freno può nascere proprio da qui: un fuoco trattenuto troppo a lungo dietro le parole giuste.",
+        "cambiamento": "Nel cambiamento quel fuoco nascosto può finalmente farsi sentire, e forse ha qualcosa di importante da dirti.",
+        "conoscermi": "Conoscerti, qui, significa forse ascoltare ciò che il tuo fuoco cerca di dire quando esplode."
+      },
+      "Aria-Terra": {
+        "lontananza": "Sentirti lontanə da te può voler dire che la tua leggerezza ha coperto un bisogno di sicurezza che nessunə ha visto.",
+        "freno": "Il freno può nascere proprio da qui: sembri liberə, ma dentro hai bisogno di una certezza prima di muoverti.",
+        "cambiamento": "Nel cambiamento la leggerezza può trasformarsi in ansia: cerca qualcosa di stabile, anche piccolo, a cui tornare.",
+        "conoscermi": "Conoscerti, qui, significa forse riconoscere quanto bisogno di terra si nasconde sotto la tua leggerezza."
+      },
+      "Aria-Aria": {
+        "lontananza": "Sentirti lontanə da te può voler dire che sei vissutə a lungo nella testa, lasciando indietro il corpo.",
+        "freno": "Il freno può nascere proprio da qui: pensi così bene a ogni possibilità che il movimento non arriva mai.",
+        "cambiamento": "Nel cambiamento la mente cerca di capire tutto in anticipo; forse, questa volta, il corpo conosce la strada prima di lei.",
+        "conoscermi": "Conoscerti, qui, significa forse tornare al corpo, e ascoltare ciò che sa senza bisogno di parole."
+      },
+      "Aria-Acqua": {
+        "lontananza": "Sentirti lontanə da te può voler dire che hai spiegato così bene ciò che senti da non sentirlo più.",
+        "freno": "Il freno può nascere proprio da qui: emozioni profonde che aspettano di essere accolte prima di lasciarti andare.",
+        "cambiamento": "Nel cambiamento la mente cerca le parole, mentre dentro si muovono maree: lascia spazio anche a loro.",
+        "conoscermi": "Conoscerti, qui, significa forse permetterti di sentire senza dover capire subito."
+      },
+      "Acqua-Fuoco": {
+        "lontananza": "Sentirti lontanə da te può voler dire che la tua tenerezza si è nascosta dietro un fuoco di difesa.",
+        "freno": "Il freno può nascere proprio da qui: una parte tenera di te che non si sente ancora abbastanza al sicuro per esporsi.",
+        "cambiamento": "Nel cambiamento può riaccendersi il fuoco che ti protegge: ascolta che cosa sta cercando di difendere.",
+        "conoscermi": "Conoscerti, qui, significa forse chiederti che cosa protegga la tua rabbia, prima di giudicarla."
+      },
+      "Acqua-Terra": {
+        "lontananza": "Sentirti lontanə da te può voler dire che porti dentro così tante emozioni altrui da non trovare più le tue.",
+        "freno": "Il freno può nascere proprio da qui: è difficile muoversi quando si porta il peso di tutto ciò che si è assorbito.",
+        "cambiamento": "Nel cambiamento senti tutto con forza, e la mente cerca un appiglio: concediti qualcosa di stabile in cui riposare.",
+        "conoscermi": "Conoscerti, qui, significa forse scoprire che cosa resta quando posi ciò che non è tuo."
+      },
+      "Acqua-Aria": {
+        "lontananza": "Sentirti lontanə da te può voler dire che hai preso le distanze da ciò che senti per proteggerti, e non sei ancora tornatə.",
+        "freno": "Il freno può nascere proprio da qui: senti tanto, poi hai bisogno di allontanarti, e il movimento si ferma a metà.",
+        "cambiamento": "Nel cambiamento hai bisogno di più spazio del solito per capire che cosa hai sentito: concedertelo è una forma di cura.",
+        "conoscermi": "Conoscerti, qui, significa forse riconoscere di quanta distanza hai bisogno per poter restare vicinə."
+      },
+      "Acqua-Acqua": {
+        "lontananza": "Sentirti lontanə da te può voler dire che ti sei scioltə negli altri, come acqua nell'acqua.",
+        "freno": "Il freno può nascere proprio da qui: senti così tanto che ogni passo porta con sé anche le emozioni di chi ti sta accanto.",
+        "cambiamento": "Nel cambiamento senti le correnti più forti di sempre: cerca una riva, anche piccola, a cui tornare ogni giorno.",
+        "conoscermi": "Conoscerti, qui, significa forse imparare dove finisci tu, e dove comincia il resto."
+      }
+    },
+    "dasha": {
+      "Ketu": {
+        "lontananza": "Questo ciclo può spiegare, in parte, la distanza che senti da te: molte cose si staccano, e per un po' può sembrare di non riconoscersi.",
+        "freno": "Il freno che senti può avere a che fare anche con questo tempo: Ketu chiede di lasciare andare, prima di poter andare avanti.",
+        "cambiamento": "Il cambiamento che stai vivendo può essere legato proprio a questo ciclo: qualcosa deve finire perché qualcos'altro possa cominciare.",
+        "conoscermi": "Per conoscerti, questo è un tempo prezioso: è un ciclo che invita a guardarsi dentro come raramente accade."
+      },
+      "Venere": {
+        "lontananza": "Questo ciclo può spiegare, in parte, la distanza che senti da te: forse ti sei allontanatə da ciò che ami davvero, e la vita te lo sta ricordando.",
+        "freno": "Il freno che senti può avere a che fare anche con questo tempo: a volte ci trattiene proprio la difficoltà di permetterci ciò che desideriamo.",
+        "cambiamento": "Il cambiamento che stai vivendo può essere legato proprio a questo ciclo: il modo in cui ami, e ti lasci amare, sta cambiando forma.",
+        "conoscermi": "Per conoscerti, questo è un tempo prezioso: ciò che ami dice moltissimo di chi sei."
+      },
+      "Sole": {
+        "lontananza": "Questo ciclo può spiegare, in parte, la distanza che senti da te: è un tempo che chiede di tornare al centro, proprio quando ti senti più lontanə.",
+        "freno": "Il freno che senti può avere a che fare anche con questo tempo: il bisogno di essere riconosciutə e la paura di esporti possono tirarti in direzioni opposte.",
+        "cambiamento": "Il cambiamento che stai vivendo può essere legato proprio a questo ciclo: stai cambiando pelle, e la tua identità cerca una forma nuova.",
+        "conoscermi": "Per conoscerti, questo è un tempo prezioso: la domanda su chi sei torna con forza, e merita ascolto."
+      },
+      "Luna": {
+        "lontananza": "Questo ciclo può spiegare, in parte, la distanza che senti da te: le emozioni chiedono spazio, e forse è proprio ascoltandole che ti ritrovi.",
+        "freno": "Il freno che senti può avere a che fare anche con questo tempo: emozioni antiche possono riaffiorare e chiedere di essere sentite, prima di lasciarti andare.",
+        "cambiamento": "Il cambiamento che stai vivendo può essere legato proprio a questo ciclo: ciò che cambia fuori sta muovendo maree profonde, dentro.",
+        "conoscermi": "Per conoscerti, questo è un tempo prezioso: il tuo mondo emotivo si fa più visibile, e più leggibile."
+      },
+      "Marte": {
+        "lontananza": "Questo ciclo può spiegare, in parte, la distanza che senti da te: il fuoco chiede di essere ascoltato, e forse ti allontani da te ogni volta che lo spegni.",
+        "freno": "Il freno che senti può avere a che fare anche con questo tempo: un'energia che non trova direzione può trasformarsi in blocco.",
+        "cambiamento": "Il cambiamento che stai vivendo può essere legato proprio a questo ciclo: è un tempo di scelte, e il cambiamento ne è il segno.",
+        "conoscermi": "Per conoscerti, questo è un tempo prezioso: ciò per cui sei dispostə a lottare dice molto di te."
+      },
+      "Rahu": {
+        "lontananza": "Questo ciclo può spiegare, in parte, la distanza che senti da te: desideri nuovi possono farti sentire estraneə a ciò che eri.",
+        "freno": "Il freno che senti può avere a che fare anche con questo tempo: l'inquietudine di Rahu, a volte, paralizza, quando non sai ancora che cosa desideri davvero.",
+        "cambiamento": "Il cambiamento che stai vivendo può essere legato proprio a questo ciclo: Rahu spinge verso l'ignoto, e il cambiamento ne è spesso il primo segnale.",
+        "conoscermi": "Per conoscerti, questo è un tempo prezioso: ciò che desideri con più fame racconta molto di ciò che la tua anima sta cercando."
+      },
+      "Giove": {
+        "lontananza": "Questo ciclo può spiegare, in parte, la distanza che senti da te: è un tempo che può aiutarti a ritrovare il senso, e con lui la strada di casa.",
+        "freno": "Il freno che senti può avere a che fare anche con questo tempo: a volte la grazia arriva proprio quando smettiamo di forzare.",
+        "cambiamento": "Il cambiamento che stai vivendo può essere legato proprio a questo ciclo: Giove allarga i confini, e ciò che cambia può rivelarsi un'apertura.",
+        "conoscermi": "Per conoscerti, questo è un tempo prezioso: è un tempo di maestri e di intuizioni, in cui molto può diventare chiaro."
+      },
+      "Saturno": {
+        "lontananza": "Questo ciclo può spiegare, in parte, la distanza che senti da te: la stanchezza e il peso di questi anni possono farti sentire lontanə da te.",
+        "freno": "Il freno che senti può avere a che fare anche con questo tempo: Saturno rallenta e chiede pazienza: il freno può essere parte del suo insegnamento.",
+        "cambiamento": "Il cambiamento che stai vivendo può essere legato proprio a questo ciclo: ciò che non è più autentico tende a cadere, per lasciare spazio a fondamenta nuove.",
+        "conoscermi": "Per conoscerti, questo è un tempo prezioso: è un tempo che ti mette di fronte a te stessə, senza scorciatoie."
+      },
+      "Mercurio": {
+        "lontananza": "Questo ciclo può spiegare, in parte, la distanza che senti da te: la mente può correre così tanto da lasciare indietro il resto di te.",
+        "freno": "Il freno che senti può avere a che fare anche con questo tempo: la mente può girare a vuoto, cercando la risposta giusta prima di muoversi.",
+        "cambiamento": "Il cambiamento che stai vivendo può essere legato proprio a questo ciclo: sta cambiando il modo in cui pensi, e in cui racconti a te stessə la tua storia.",
+        "conoscermi": "Per conoscerti, questo è un tempo prezioso: è un tempo in cui trovare le parole giuste per te diventa possibile."
+      }
+    }
+  },
+  "chiusura_motivo": {
+    "lontananza": "Mi hai detto che ti senti lontanə da te: nella lettura completa possiamo seguire insieme questi fili fino al punto in cui si sono annodati, e capire da dove ricominciare a tornare.",
+    "freno": "Mi hai detto che qualcosa ti trattiene: nella lettura completa possiamo guardare da vicino da dove nasce quel freno, che cosa sta proteggendo, e in quali condizioni può finalmente allentarsi.",
+    "cambiamento": "Mi hai detto che stai attraversando un cambiamento: nella lettura completa possiamo leggere il tempo che stai vivendo – i cicli, i passaggi, ciò che si sta chiudendo e ciò che si sta aprendo – dentro la tua storia.",
+    "conoscermi": "Mi hai detto che vuoi conoscerti più a fondo: la lettura completa è il luogo in cui questi primi fili diventano una trama, e in cui molte cose di te possono finalmente trovare un nome."
+  },
+  "invito_motivo": {
+    "lontananza": "Ascendente e Luna sono soltanto due fili. Se ti senti lontanə da te, la lettura completa del tuo tema può diventare una mappa per tornare: il Sole, le case, le nakshatra, i cicli che stai attraversando, letti insieme e dentro la tua storia. Se qualcosa di ciò che hai letto ti ha toccatə, possiamo guardarlo insieme.",
+    "freno": "Ascendente e Luna sono soltanto due fili. Se senti che qualcosa ti trattiene, la lettura completa può aiutarti a vedere il disegno intero: dove nasce il freno, che cosa protegge, quali risorse il tuo cielo ti offre per muoverti. Se qualcosa di ciò che hai letto ti ha toccatə, possiamo guardarlo insieme.",
+    "cambiamento": "Ascendente e Luna sono soltanto due fili. Se stai attraversando un cambiamento, la lettura completa può aiutarti a dare un senso al tempo che stai vivendo: i cicli, le case che si attivano, ciò che sta finendo e ciò che sta nascendo. Se qualcosa di ciò che hai letto ti ha toccatə, possiamo guardarlo insieme.",
+    "conoscermi": "Ascendente e Luna sono soltanto due fili. Se desideri conoscerti più a fondo, la lettura completa è il passo successivo: il Sole, tutti i pianeti, le case, le nakshatra e i cicli della tua vita, intrecciati in un unico racconto. Se qualcosa di ciò che hai letto ti ha toccatə, possiamo guardarlo insieme."
   }
 }

@@ -1,9 +1,9 @@
-"""Lettura gratuita (anteprima): quattro punti brevi, ognuno con una prova astrologica.
+"""Lettura gratuita (anteprima): quattro punti, ognuno con apertura, rilancio e una prova astrologica.
 
-I.   Ascendente: come stai al mondo (con il signore dell'Ascendente come prova)
-II.  Luna: ciò che ti nutre e ti ferisce (con il nakshatra come prova)
+I.   Ascendente: segno (con i suoi simboli) e signore dell'Ascendente nella sua casa
+II.  Luna: segno e nakshatra della Luna
 III. La frizione tra l'elemento dell'Ascendente e quello della Luna
-IV.  Il tempo che stai attraversando (Mahadasha e Antardasha in corso)
+IV.  Il tempo che stai attraversando: Mahadasha e Antardasha intrecciate
 """
 from __future__ import annotations
 
@@ -20,20 +20,23 @@ CHIAVE = {"Sole": "sole", "Luna": "luna", "Marte": "marte", "Mercurio": "mercuri
           "Giove": "giove", "Venere": "venere", "Saturno": "saturno"}
 ARTICOLO = {"Sole": "il Sole", "Luna": "la Luna"}
 ELEMENTO_DI = {"Fuoco": "di fuoco", "Terra": "di terra", "Aria": "d'aria", "Acqua": "d'acqua"}
+MESI = ["gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto",
+        "settembre", "ottobre", "novembre", "dicembre"]
 ROMANI = ["I", "II", "III", "IV"]
-
-
-def a_qualcuno(nome: str) -> str:
-    """'a' con la forma giusta: ad Agni, ai Naga, a Brahma."""
-    if nome.startswith("i "):
-        return "ai " + nome[2:]
-    if nome[:1].lower() == "a":
-        return "ad " + nome
-    return "a " + nome
 
 
 def opzione(motivo: str | None) -> dict | None:
     return next((o for o in T["domanda_iniziale"]["opzioni"] if o["id"] == motivo), None)
+
+
+def _ponte(sezione: str, chiave: str, motivo: str | None) -> str:
+    """Frase che collega il punto alla risposta data alla domanda iniziale."""
+    return T["ponte"][sezione].get(chiave, {}).get(motivo or "", "")
+
+
+def _mese_anno(data: str) -> str:
+    a, m, _ = data.split("-")
+    return f"{MESI[int(m) - 1]} {a}"
 
 
 def componi(tema: dict, motivo: str | None = None) -> dict:
@@ -43,54 +46,56 @@ def componi(tema: dict, motivo: str | None = None) -> dict:
     el_l, el_m = BASE["rashi"][rl]["elemento"], BASE["rashi"][rm]["elemento"]
     punti = []
 
-    # I. Ascendente
+    # I. Ascendente, con il suo signore
     signore = SIGNORE_SEGNO[lagna["rashi_numero"] - 1]
-    casa_signore = per_chiave[CHIAVE[signore]]["casa"]
+    ps = per_chiave[CHIAVE[signore]]
+    nome = ARTICOLO.get(signore, signore)
     t = T["lagna"][rl]
     punti.append({
-        **t, "tema": "Ascendente",
-        "prova": (f"Quando sei natə sorgeva {rl} ({BASE['rashi'][rl]['italiano']}), e "
-                  f"{ARTICOLO.get(signore, signore)}, che lo governa, si trova in {casa_signore}ª casa: "
-                  f"{T['signore_lagna_in_casa'][str(casa_signore)]}."),
+        "tema": "Ascendente", **t, "ponte": _ponte("lagna", rl, motivo),
+        "prova": (f"Quando sei natə sorgeva {rl}, {T['simbolo'][rl]}; {nome}, che lo governa, si trova "
+                  f"nella {T['casa_breve'][str(ps['casa'])]} ({ps['casa']}ª casa): "
+                  f"{T['signore_lagna_in_casa'][str(ps['casa'])]}."),
     })
 
-    # II. Luna
-    nak = BASE["nakshatra"][luna["nakshatra"]]
+    # II. Luna, con la sua nakshatra
     t = T["luna"][rm]
     punti.append({
-        **t, "tema": "Luna",
-        "prova": (f"La tua Luna è in {rm} ({BASE['rashi'][rm]['italiano']}), nel nakshatra "
-                  f"{luna['nakshatra']}, legato {a_qualcuno(nak['divinita'])}: {nak['essenza']}."),
+        "tema": "Luna", **t, "ponte": _ponte("luna", rm, motivo),
+        "prova": (f"La tua Luna è in {rm} ({BASE['rashi'][rm]['italiano']}), nella nakshatra "
+                  f"{luna['nakshatra']}: {T['nakshatra_luna'][luna['nakshatra']]}."),
     })
 
     # III. Frizione tra gli elementi
     t = T["frizione"][f"{el_l}-{el_m}"]
-    if el_l == el_m:
-        prova = f"Ascendente ({rl}) e Luna ({rm}) sono entrambi segni {ELEMENTO_DI[el_l]}."
-    else:
-        prova = (f"Il tuo Ascendente è un segno {ELEMENTO_DI[el_l]} ({rl}), "
-                 f"la tua Luna un segno {ELEMENTO_DI[el_m]} ({rm}).")
-    punti.append({"titolo": t["titolo"], "apertura": t["testo"], "svolta": "", "prova": prova,
-                  "tema": "Ascendente e Luna"})
+    prova = (f"Ascendente ({rl}) e Luna ({rm}) sono entrambi segni {ELEMENTO_DI[el_l]}." if el_l == el_m else
+             f"Il tuo Ascendente è un segno {ELEMENTO_DI[el_l]} ({rl}), la tua Luna un segno {ELEMENTO_DI[el_m]} ({rm}).")
+    punti.append({"tema": "Ascendente e Luna", **t, "prova": prova,
+                  "ponte": _ponte("frizione", f"{el_l}-{el_m}", motivo)})
 
-    # IV. Il tempo che stai attraversando
+    # IV. Mahadasha e Antardasha
     d = tema["dasha"]
     md = next((m for m in d["mahadasha"] if m["in_corso"]), None)
     ad = next((a for a in d["antardasha_corrente"] if a["in_corso"]), None)
     if md:
         t = T["dasha"][md["signore"]]
-        prova = (f"Dal {md['inizio'][:4]} al {md['fine'][:4]} stai vivendo la Mahadasha di "
-                 f"{md['signore']}")
-        prova += f", e in questo momento la sottofase di {ad['signore']}." if ad else "."
-        punti.append({"titolo": t["titolo"], "apertura": t["testo"], "svolta": "", "prova": prova,
-                      "tema": "Il tempo che stai attraversando"})
+        svolta, prova = "", f"Mahadasha di {md['signore']}, dal {md['inizio'][:4]} al {md['fine'][:4]}"
+        if ad:
+            if ad["signore"] == md["signore"]:
+                svolta = T["antardasha_stessa"]
+            else:
+                svolta = (T["antardasha_testo"].replace("{fine}", _mese_anno(ad["fine"]))
+                          .replace("{pianeta}", ad["signore"]).replace("{clausola}", T["antardasha"][ad["signore"]]))
+            prova += f" · sottofase (Antardasha) di {ad['signore']} fino a {_mese_anno(ad['fine'])}"
+        punti.append({"tema": "Il tempo che stai attraversando", **t, "svolta": svolta, "prova": prova + ".",
+                      "ponte": _ponte("dasha", md["signore"], motivo)})
 
     for i, p in enumerate(punti):
         p["numero"] = ROMANI[i]
 
     o = opzione(motivo)
-    return {
-        "apertura": o["apertura"] if o else "",
-        "punti": punti,
-        "chiusura": T["chiusura"],
-    }
+    chiusura = dict(T["chiusura"])
+    if o:
+        chiusura["testo"] = chiusura["testo"] + " " + T["chiusura_motivo"][o["id"]]
+    return {"apertura": o["apertura"] if o else "", "punti": punti, "chiusura": chiusura,
+            "invito_testo": T["invito_motivo"][o["id"]] if o else ""}
