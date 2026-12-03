@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: tema-natale
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /api/salute
+    envVars:
+      - key: EMAIL_OBBLIGATORIA
+        value: si
+      - key: PRIVACY_URL
+        value: https://beatricelongari.com/privacy-policy/
+      - key: ALLOWED_ORIGINS
+        value: "*"
+      # Da compilare su Render quando colleghi MailerLite (puoi lasciarle vuote per ora)
+      - key: MAILERLITE_API_KEY
+        sync: false
+      - key: MAILERLITE_GRUPPO_TEMA
+        sync: false
+      - key: MAILERLITE_GRUPPO_NEWSLETTER
+        sync: false
