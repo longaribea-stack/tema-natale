@@ -1,0 +1,419 @@
+{
+  "_nota": "Testi interpretativi. Puoi riscrivere liberamente ogni frase: il codice legge solo questo file. Dopo una modifica, riavvia il server.",
+  "ruoli": {
+    "lagna": {
+      "titolo": "Ascendente",
+      "sanscrito": "Lagna",
+      "sottotitolo": "Il seme del tuo cammino",
+      "intro": "Il Lagna è il segno che sorgeva all'orizzonte orientale nell'istante del tuo primo respiro. Nello Jyotish è il punto più importante del tema: il seme da cui tutte le case prendono forma, il corpo (tanu) con cui la tua anima attraversa questa vita, il modo in cui il karma si incarna. Non dice solo come ti mostri: dice da dove parti."
+    },
+    "luna": {
+      "titolo": "Luna",
+      "sanscrito": "Chandra",
+      "sottotitolo": "La mente che sente",
+      "intro": "Chandra è il manas, la mente che sente, riceve e ricorda. Nello Jyotish la Luna è importante quanto l'Ascendente – per molti astrologi indiani anche di più – perché è da lei che si calcolano i nakshatra e i grandi cicli della vita (le dasha). Racconta come la tua mente si nutre, che cosa la turba, dove trova pace."
+    },
+    "sole": {
+      "titolo": "Sole",
+      "sanscrito": "Surya",
+      "sottotitolo": "La luce dell'anima",
+      "intro": "Surya è l'atman, l'anima, la luce che resta uguale sotto le maree della mente. Nello Jyotish il Sole rappresenta il dharma personale, la volontà, il padre e le figure di guida, il modo in cui la tua coscienza cerca di irradiare. Racconta la direzione verso cui tende la tua anima."
+    }
+  },
+  "rashi": {
+    "Mesha": {
+      "italiano": "Ariete",
+      "elemento": "Fuoco",
+      "modalita": "mobile",
+      "signore": "Marte",
+      "corpo": "Nel corpo cosmico dello Jyotish, Mesha corrisponde alla testa: è lì che spesso senti per primo l'urgenza di muoverti, e lì che si accumula la tensione quando ti trattieni.",
+      "lagna": {
+        "testo": "Mesha è il primo segno dello zodiaco, la testa del Kalapurusha, l'essere cosmico che il cielo disegna: con questo Ascendente entri nella vita come si entra in un nuovo ciclo, con il fuoco di chi deve cominciare. L'ariete è una forza che avanza a testa bassa, e Marte, il guerriero, governa il segno. Qui il Sole è esaltato: la tua presenza porta luce, iniziativa, coraggio. Il cammino ti chiede di trasformare l'impulso in dharma, imparando per che cosa valga davvero la pena combattere.",
+        "domanda": "Quante volte hai frenato uno slancio per paura di sembrare troppo?"
+      },
+      "luna": {
+        "testo": "Con la Luna in Mesha la mente è fuoco: si accende in un istante, sente con intensità e ha bisogno di agire per liberare ciò che prova. Nello Jyotish la Luna in un segno di Marte rende la mente coraggiosa e indipendente, ma anche facilmente irritabile quando viene trattenuta. Il tuo nutrimento passa dal sentirti liberə di iniziare, scegliere, rischiare. La trasformazione, per te, è scoprire che non ogni fuoco va spento o seguito: alcuni vanno semplicemente ascoltati.",
+        "domanda": "Cosa succede dentro di te quando non puoi reagire subito?"
+      },
+      "sole": {
+        "testo": "Il Sole in Mesha è esaltato: è il punto dello zodiaco in cui Surya brilla con la massima forza. La tua anima porta l'energia dell'inizio, della primavera, del coraggio che apre strade, e una naturale attitudine a guidare. Il tuo cammino ti chiede di mettere questa forza al servizio del dharma: un fuoco così potente può illuminare molte vite, a patto di non bruciare ciò che incontra.",
+        "domanda": "Quale inizio stai rimandando da troppo tempo?"
+      },
+      "simbolo": "l'ariete"
+    },
+    "Vrishabha": {
+      "italiano": "Toro",
+      "elemento": "Terra",
+      "modalita": "fisso",
+      "signore": "Venere",
+      "corpo": "Vrishabha corrisponde al volto, alla gola e alla voce: il luogo del gusto, della parola, di ciò che si sceglie di lasciar entrare e di ciò che si fa fatica a dire.",
+      "lagna": {
+        "testo": "Vrishabha è il toro, e nello Jyotish evoca Nandi, il toro sacro che siede davanti al tempio di Shiva in attesa paziente: una forza enorme che ha scelto la quiete. Con questo Ascendente la tua presenza è radicata, sensoriale, stabile, e accanto a te le persone percepiscono una sicurezza quasi fisica. Venere, signora del segno, ti dona un senso innato della bellezza e del valore. Il cammino passa dall'abitare pienamente il corpo e la materia, senza confondere la stabilità con l'immobilità.",
+        "domanda": "Cosa ti fa sentire a casa nel tuo corpo, anche nei giorni difficili?"
+      },
+      "luna": {
+        "testo": "In Vrishabha la Luna è esaltata: è il luogo dello zodiaco in cui la mente trova la sua forma più serena e nutriente. Le tue emozioni sono profonde, costanti, legate ai sensi e alla natura, e hai una capacità rara di creare pace intorno a te. Ti nutrono la bellezza, il cibo condiviso, la musica, il contatto con la terra. La sfida è che ciò che ami diventi un attaccamento: la vera stabilità, per te, nasce dalla fiducia, non dal possesso.",
+        "domanda": "A cosa stai restando aggrappatə per paura di perdere il terreno sotto i piedi?"
+      },
+      "sole": {
+        "testo": "Con il Sole in Vrishabha la tua anima brilla di una luce calda e costante, come il sole sui campi a maggio. Il tuo dharma ha a che fare con il dare valore – alle cose, alle persone, al tempo – e con il costruire ciò che dura. In questo segno di Venere la volontà si esprime attraverso la bellezza e la pazienza più che attraverso la forza. Il cammino ti chiede di riconoscere il tuo valore senza doverlo dimostrare, e di lasciar andare ciò che trattieni solo per paura di perderlo.",
+        "domanda": "Che cosa vale davvero, per te, quando nessunə ti sta guardando?"
+      },
+      "simbolo": "il toro (Nandi)"
+    },
+    "Mithuna": {
+      "italiano": "Gemelli",
+      "elemento": "Aria",
+      "modalita": "duale",
+      "signore": "Mercurio",
+      "corpo": "Mithuna corrisponde alle spalle, alle braccia e alle mani: il gesto che collega, che scrive, che tocca, e il respiro che accompagna ogni parola.",
+      "lagna": {
+        "testo": "Il simbolo di Mithuna, nello Jyotish, è una coppia: un uomo con una mazza e una donna con una vina, lo strumento di Saraswati. Forza e armonia, azione e arte, tenute insieme dal dialogo. Con questo Ascendente entri nella vita attraverso la curiosità e la relazione, con una mente agile che collega idee, persone, mondi. Mercurio, signore del segno, rende la tua presenza giovane e mobile. Il cammino ti chiede di unire le tue due anime invece di oscillare tra loro.",
+        "domanda": "Quando è stata l'ultima volta che hai lasciato riposare la mente?"
+      },
+      "luna": {
+        "testo": "Con la Luna in Mithuna la mente è aria in movimento: sente attraverso le parole, ha bisogno di dare un nome alle emozioni, di parlarne, di scriverle. Nello Jyotish è una Luna brillante e versatile, capace di comprendere molti punti di vista. Ti nutrono lo scambio, lo studio, la leggerezza di un dialogo vero. La trasformazione passa dal lasciare che alcune emozioni restino senza spiegazione, perché ciò che si sente non sempre chiede di essere capito.",
+        "domanda": "C'è qualcosa che stai cercando di capire, quando avresti bisogno di sentirlo?"
+      },
+      "sole": {
+        "testo": "Con il Sole in Mithuna la tua anima si esprime attraverso la parola, l'insegnamento, la capacità di mettere in relazione. Il tuo dharma ha il sapore di Saraswati – conoscenza, arte, comunicazione – e porta con sé molte curiosità, molti talenti, molte strade. Il cammino non ti chiede di sceglierne una sola, ma di trovare il filo che le unisce: quando la mente diventa strumento dell'anima, e non il contrario, la tua luce diventa chiarezza per gli altri.",
+        "domanda": "Qual è il filo che lega le tue tante curiosità?"
+      },
+      "simbolo": "la coppia con la mazza e la vina"
+    },
+    "Karka": {
+      "italiano": "Cancro",
+      "elemento": "Acqua",
+      "modalita": "mobile",
+      "signore": "Luna",
+      "corpo": "Karka corrisponde al petto e al cuore: lo spazio che si chiude per proteggersi e che si apre quando ci si sente al sicuro, il luogo dove il corpo custodisce la memoria degli affetti.",
+      "lagna": {
+        "testo": "Karka è il granchio, che porta la propria casa addosso e sa ritirarsi nel guscio quando il mare si agita. Con questo Ascendente la tua presenza è sensibile, protettiva, profondamente legata alle radici. Governato dalla Luna, è il segno del cuore del Kalapurusha, e qui Giove, il maestro, è esaltato: la tua cura ha qualcosa di sacro, di materno, di guaritore. Il cammino ti chiede di lasciare che il guscio sia una protezione, e non una prigione.",
+        "domanda": "Chi si prende cura di te, mentre tu ti prendi cura degli altri?"
+      },
+      "luna": {
+        "testo": "In Karka la Luna è nel suo segno: la mente è a casa, e la tua sensibilità ha una profondità rara. Senti tutto, anche ciò che non viene detto, e porti dentro una memoria emotiva lunga, che custodisce legami, luoghi, stagioni della vita. Ti nutrono la famiglia (quella d'origine o quella che scegli), la casa, i rituali di cura. La trasformazione passa dal sentirti al sicuro anche fuori dal nido, e dal lasciar andare ciò che il cuore trattiene per fedeltà.",
+        "domanda": "Che cosa significa, per te, sentirti a casa?"
+      },
+      "sole": {
+        "testo": "Con il Sole in Karka la luce dell'anima si fa calda, raccolta, rivolta a proteggere e nutrire. In un segno lunare Surya brilla in modo meno appariscente ma più intimo: il tuo dharma passa dalla cura, dall'accoglienza, dal creare spazi in cui altre persone possano crescere. Il cammino ti chiede di trasformare la sensibilità in forza, e di onorare il passato senza restarne prigionierə.",
+        "domanda": "Quale parte della tua storia è pronta per essere lasciata andare?"
+      },
+      "simbolo": "il granchio"
+    },
+    "Simha": {
+      "italiano": "Leone",
+      "elemento": "Fuoco",
+      "modalita": "fisso",
+      "signore": "Sole",
+      "corpo": "Simha corrisponde allo stomaco e alla parte alta dell'addome, il fuoco della digestione, che nel corpo è anche la capacità di trasformare ciò che vivi in energia.",
+      "lagna": {
+        "testo": "Simha è il leone, re della foresta, e il suo signore è il Sole, re dei pianeti: con questo Ascendente porti nel mondo una presenza regale e calda, che si nota anche quando preferiresti passare inosservatə. Nello Jyotish Simha è il segno dell'atman che si manifesta, della dignità e della generosità di chi sa di avere un centro. Il tuo cammino ti chiede di regnare prima di tutto su te stessə, distinguendo la luce che irradi dal bisogno di essere guardatə.",
+        "domanda": "Dove ti stai facendo più piccolə di quello che sei?"
+      },
+      "luna": {
+        "testo": "Con la Luna in Simha la mente è calda, fiera, generosa: senti in grande, ami con tutto il cuore e hai bisogno di essere riconosciutə nella tua unicità. La Luna in un segno solare unisce mente e anima: quando ti senti vistə fiorisci, quando incontri l'indifferenza ti ritiri dietro una forza che non sempre senti davvero. La trasformazione passa dal diventare tu la fonte di quel riconoscimento che cerchi fuori.",
+        "domanda": "Di chi è lo sguardo che stai ancora aspettando?"
+      },
+      "sole": {
+        "testo": "Il Sole in Simha è nel suo segno, e qui si trova anche il suo moolatrikona, la sede della sua espressione più autentica. La tua anima ha una luce naturale, una forza creativa e un'attitudine alla guida che non ha bisogno di essere costruita. Il tuo dharma è irradiare: creare, ispirare, sostenere. Il cammino ti chiede di usare questa luce per illuminare, non per accecare, restando umile davanti alla grandezza che senti dentro.",
+        "domanda": "Cosa creeresti se nessunə potesse giudicarti?"
+      },
+      "simbolo": "il leone"
+    },
+    "Kanya": {
+      "italiano": "Vergine",
+      "elemento": "Terra",
+      "modalita": "duale",
+      "signore": "Mercurio",
+      "corpo": "Kanya corrisponde all'intestino e al ventre, il luogo in cui si separa ciò che nutre da ciò che va lasciato andare, e dove spesso si deposita la preoccupazione.",
+      "lagna": {
+        "testo": "Il simbolo di Kanya è una giovane donna su una barca, con in mano una spiga di grano e una fiamma: il raccolto e il fuoco sacro, il nutrimento e la purificazione. Con questo Ascendente entri nella vita con uno sguardo attento, capace di discernere ciò che serve da ciò che va lasciato. Mercurio, che qui è esaltato, rende la tua mente precisa e la tua presenza discreta e utile. Il cammino ti chiede di mettere il discernimento al servizio della vita, non del giudizio.",
+        "domanda": "Cosa succederebbe se ti permettessi di essere abbastanza, così come sei?"
+      },
+      "luna": {
+        "testo": "Con la Luna in Kanya la mente cerca ordine, comprensione, purezza: senti attraverso l'analisi, e hai bisogno che le emozioni abbiano un senso. È una Luna che sa curare, servire, migliorare, ma che può diventare severa con sé stessa quando le cose non sono come dovrebbero. Ti nutrono la routine, la cura del corpo, la sensazione di essere utile. La trasformazione passa dall'accogliere ciò che non è perfetto, a partire da te.",
+        "domanda": "Quanto spazio lasci, nella tua giornata, a ciò che non serve a niente?"
+      },
+      "sole": {
+        "testo": "Con il Sole in Kanya la tua anima si esprime attraverso il servizio, la conoscenza pratica, l'arte di prendersi cura dei dettagli che sostengono la vita. Il tuo dharma ha a che fare con la guarigione, l'analisi, il lavoro fatto con devozione. Il cammino ti chiede di riconoscere che la perfezione non è un traguardo ma una pratica, e che il tuo valore non dipende da quanto sei utile.",
+        "domanda": "Con quale voce ti parli quando sbagli?"
+      },
+      "simbolo": "la fanciulla sulla barca, con la spiga e la fiamma"
+    },
+    "Tula": {
+      "italiano": "Bilancia",
+      "elemento": "Aria",
+      "modalita": "mobile",
+      "signore": "Venere",
+      "corpo": "Tula corrisponde alla parte bassa dell'addome e ai reni, il centro dell'equilibrio del corpo, dove si sente la fatica di tenere insieme ciò che tira in direzioni diverse.",
+      "lagna": {
+        "testo": "Il simbolo di Tula è un uomo con una bilancia, seduto in un mercato: lo scambio, la giustizia, la misura. Con questo Ascendente incontri il mondo attraverso la relazione, con un senso innato dell'armonia e della bellezza che ti viene da Venere. È anche il segno in cui Saturno, il pianeta del karma, è esaltato: il tuo cammino ha a che fare con l'equilibrio tra dare e ricevere, e con la giustizia verso gli altri, ma anche verso te stessə.",
+        "domanda": "Quante volte hai detto sì per non disturbare l'armonia?"
+      },
+      "luna": {
+        "testo": "Con la Luna in Tula la mente cerca pace, bellezza, reciprocità: ti senti bene quando le relazioni sono in equilibrio, e soffri le disarmonie più di quanto lasci vedere. È una Luna diplomatica, elegante, capace di sentire l'altrə con grande finezza. La trasformazione passa dal riconoscere che cosa senti tu, distinto da ciò che sentono gli altri, e dal permetterti di rompere un equilibrio quando non è più giusto.",
+        "domanda": "Cosa senti tu, quando togli la voce degli altri?"
+      },
+      "sole": {
+        "testo": "In Tula il Sole è in caduta: la luce dell'anima, qui, non può imporsi, ma deve imparare a brillare insieme all'altro. Nello Jyotish questa posizione chiede un lavoro profondo sull'identità – sul sapere chi sei anche fuori dalle relazioni – e proprio per questo può generare una saggezza relazionale rara, una capacità di mediare, di creare bellezza, di vedere più verità insieme. Il tuo dharma passa dall'equilibrio tra te e l'altro, tra ciò che è giusto e ciò che è gentile.",
+        "domanda": "Quale scelta rimandi perché nessuna ti sembra perfetta?"
+      },
+      "simbolo": "l'uomo con la bilancia"
+    },
+    "Vrishchika": {
+      "italiano": "Scorpione",
+      "elemento": "Acqua",
+      "modalita": "fisso",
+      "signore": "Marte",
+      "corpo": "Vrishchika corrisponde agli organi genitali e al bacino, il luogo dell'energia vitale più profonda, della trasformazione e di tutto ciò che il corpo custodisce in segreto.",
+      "lagna": {
+        "testo": "Vrishchika è lo scorpione, che vive nascosto e conosce il potere del veleno e del suo antidoto. Con questo Ascendente la tua presenza è intensa, magnetica, difficile da ignorare, e il tuo sguardo va naturalmente oltre la superficie. Marte governa il segno, e molti astrologi vi associano anche Ketu: forza e distacco, battaglia e liberazione. Il tuo cammino è una trasformazione continua, in cui ogni crisi può diventare una rinascita.",
+        "domanda": "Che cosa stai trattenendo, per paura di ciò che succederebbe se lo lasciassi andare?"
+      },
+      "luna": {
+        "testo": "In Vrishchika la Luna è in caduta: la mente, qui, non trova quiete facilmente, perché sente tutto con un'intensità che a volte travolge. Le emozioni sono profonde, segrete, totali; le ferite restano a lungo, e la fiducia si costruisce lentamente. Eppure lo Jyotish riconosce in questa posizione un dono raro: la capacità di attraversare il buio e di trasformarlo, un'intuizione che vede ciò che è nascosto. La tua medicina è la verità, nelle relazioni e con te stessə.",
+        "domanda": "Cosa ti servirebbe per fidarti di nuovo, anche solo un po'?"
+      },
+      "sole": {
+        "testo": "Con il Sole in Vrishchika la luce dell'anima scende negli abissi: il tuo dharma ha a che fare con la trasformazione, la ricerca, la guarigione di ciò che è stato rimosso. Hai una forza silenziosa e una capacità di rinascere che spesso stupisce chi ti conosce. Il cammino ti chiede di usare il tuo potere per liberare, e non per controllare, lasciando morire ciò che non ti appartiene più.",
+        "domanda": "Quale versione di te è pronta a finire?"
+      },
+      "simbolo": "lo scorpione"
+    },
+    "Dhanu": {
+      "italiano": "Sagittario",
+      "elemento": "Fuoco",
+      "modalita": "duale",
+      "signore": "Giove",
+      "corpo": "Dhanu corrisponde alle cosce e alle anche, i muscoli più grandi del corpo, quelli che spingono in avanti, verso l'orizzonte, e che si irrigidiscono quando ci si sente fermi.",
+      "lagna": {
+        "testo": "Il simbolo di Dhanu è un arciere con il corpo di cavallo, l'arco teso verso il cielo: l'istinto e lo spirito uniti in un solo slancio. Con questo Ascendente entri nella vita con fiducia e apertura, in cerca di un orizzonte più ampio. Giove, il Guru, governa il segno e ti dona un'inclinazione naturale verso la saggezza, l'insegnamento, la fede. Il tuo cammino è una ricerca di dharma: sapere dove punta la tua freccia, e perché.",
+        "domanda": "Quale orizzonte ti chiama, anche se ancora non sai dove porta?"
+      },
+      "luna": {
+        "testo": "Con la Luna in Dhanu la mente cerca senso: hai bisogno di una visione, di una fede, di qualcosa che dia direzione alle tue giornate. È una Luna ottimista e generosa, che si nutre di studio, di viaggi, di maestri, di spazi aperti. La trasformazione passa dal non saltare oltre le emozioni difficili cercando subito il significato: anche il dolore, prima di insegnare, chiede di essere sentito.",
+        "domanda": "C'è un dolore che hai spiegato prima di averlo vissuto?"
+      },
+      "sole": {
+        "testo": "Con il Sole in Dhanu la tua anima è un'arciera: punta verso la verità, e vuole condividerla. Il tuo dharma ha il sapore del pellegrinaggio, dell'insegnamento, della ricerca filosofica e spirituale. Il cammino ti chiede di scendere dalla visione alla vita di ogni giorno e di incarnare ciò in cui credi, perché la saggezza, nello Jyotish, è sempre qualcosa che si vive.",
+        "domanda": "In cosa credi così tanto da volerlo vivere, non solo pensare?"
+      },
+      "simbolo": "l'arciere dal corpo di cavallo"
+    },
+    "Makara": {
+      "italiano": "Capricorno",
+      "elemento": "Terra",
+      "modalita": "mobile",
+      "signore": "Saturno",
+      "corpo": "Makara corrisponde alle ginocchia e alle articolazioni, ciò che sostiene il peso e permette di piegarsi: il corpo sa quando stai portando più di quanto dovresti.",
+      "lagna": {
+        "testo": "Il simbolo di Makara è il makara, creatura mitica metà animale di terra e metà essere delle acque, cavalcatura della dea Ganga: chi sa muoversi tra il mondo concreto e le profondità. Con questo Ascendente porti nella vita una serietà antica e la capacità di assumerti responsabilità e di costruire nel tempo. Saturno, signore del segno, ti insegna attraverso la pazienza e il limite. Qui Marte è esaltato: la tua forza è disciplinata, e per questo arriva lontano.",
+        "domanda": "Chi ti ha insegnato che devi meritarti il riposo?"
+      },
+      "luna": {
+        "testo": "Con la Luna in Makara la mente è profonda ma riservata: tendi a gestire le emozioni da solə, a metterle in ordine prima di mostrarle. La Luna in un segno di Saturno sente il peso del dovere, e spesso ha imparato presto a essere forte. Ti nutrono la struttura, gli obiettivi, la sensazione di essere competente. La trasformazione passa dal permettere a qualcunə di prendersi cura di te, scoprendo che la vulnerabilità è una forma di fiducia.",
+        "domanda": "Cosa succederebbe se lasciassi che qualcunə si prendesse cura di te?"
+      },
+      "sole": {
+        "testo": "Con il Sole in Makara la luce dell'anima cresce lentamente, come una montagna che si scala un passo alla volta. Il Sole in un segno di Saturno vive una tensione tra luce e limite, tra volontà e tempo: il tuo dharma passa dalla responsabilità, dall'impegno, dalla costruzione di qualcosa che duri oltre te. Il cammino ti chiede di ricordare che vali anche quando ti fermi, e che il riconoscimento più profondo è quello che dai a te stessə.",
+        "domanda": "Chi sei, quando togli i tuoi ruoli?"
+      },
+      "simbolo": "il makara, creatura di terra e d'acqua"
+    },
+    "Kumbha": {
+      "italiano": "Acquario",
+      "elemento": "Aria",
+      "modalita": "fisso",
+      "signore": "Saturno",
+      "corpo": "Kumbha corrisponde ai polpacci e alle caviglie, insieme alla circolazione: ciò che fa scorrere e che permette di restare in piedi a lungo, anche controcorrente.",
+      "lagna": {
+        "testo": "Il simbolo di Kumbha è una persona che versa l'acqua da un vaso: chi ha ricevuto e restituisce, chi nutre la collettività con ciò che porta dentro. Con questo Ascendente la tua presenza è originale, indipendente, spesso sentita come un po' fuori dal coro. Saturno governa il segno, e molti astrologi vi associano anche Rahu: profondità e innovazione, tradizione e rottura. Il tuo cammino ha a che fare con il servizio a qualcosa di più grande dell'individuo.",
+        "domanda": "Quando ti hanno fatto sentire troppo diversə, che cosa hai scelto di nascondere?"
+      },
+      "luna": {
+        "testo": "Con la Luna in Kumbha la mente osserva le emozioni con un certo distacco, come se riguardassero qualcun altrə. Hai bisogno di spazio e di libertà anche nei legami più intimi, e ti nutrono le amicizie, gli ideali condivisi, le comunità che ti somigliano. La Luna in un segno di Saturno conosce la solitudine, ma anche la forza di chi sa stare da solə. La trasformazione passa dal lasciarti toccare, permettendo alla vicinanza di non essere una minaccia.",
+        "domanda": "Quanta vicinanza riesci a sostenere prima di sentire il bisogno di allontanarti?"
+      },
+      "sole": {
+        "testo": "Con il Sole in Kumbha la luce dell'anima si rivolge al collettivo: il tuo dharma passa dal portare acqua – conoscenza, visione, cura – a chi ne ha bisogno. Il Sole in un segno di Saturno sente la tensione tra il desiderio di brillare e il bisogno di servire. Il cammino ti chiede di accogliere la tua diversità come un dono, offrendo la tua originalità al mondo senza sentirti in dovere di giustificarla.",
+        "domanda": "Quale parte di te stai ancora chiedendo il permesso di mostrare?"
+      },
+      "simbolo": "chi versa l'acqua dal vaso"
+    },
+    "Meena": {
+      "italiano": "Pesci",
+      "elemento": "Acqua",
+      "modalita": "duale",
+      "signore": "Giove",
+      "corpo": "Meena corrisponde ai piedi, il punto in cui il corpo tocca la terra: spesso, per chi è molto permeabile, è proprio da lì che si ritorna a sé.",
+      "lagna": {
+        "testo": "Meena è l'ultimo segno dello zodiaco: i due pesci che nuotano in direzioni opposte, l'uno verso il mondo e l'altro verso l'oceano dell'invisibile. Corrisponde ai piedi del Kalapurusha, il punto in cui il ciclo si chiude e si dissolve. Con questo Ascendente la tua presenza è morbida, empatica, permeabile. Giove ne è il signore, e qui Venere è esaltata: amore che diventa devozione, bellezza che diventa preghiera. Il cammino ti chiede di tenere insieme i due pesci, il mondo e lo spirito, senza perderti in nessuno dei due.",
+        "domanda": "Quanto di ciò che senti è davvero tuo?"
+      },
+      "luna": {
+        "testo": "Con la Luna in Meena la mente è oceano: senti il mondo senza confini, le emozioni degli altri ti attraversano come fossero tue, e hai un accesso naturale all'intuizione e al sogno. Ti nutrono l'arte, la musica, il silenzio, la pratica spirituale. È una Luna profondamente compassionevole, che chiede però di imparare a proteggersi: senza confini, anche l'amore più grande rischia di trasformarsi in sacrificio o in fuga.",
+        "domanda": "Da cosa hai bisogno di proteggerti, per poter continuare ad amare il mondo?"
+      },
+      "sole": {
+        "testo": "Con il Sole in Meena la luce dell'anima non ha contorni netti: si esprime attraverso la compassione, l'intuizione, la creatività, la devozione. Il tuo dharma ha a che fare con la dissoluzione dei confini, nell'arte, nella cura, nella spiritualità. Il cammino ti chiede di dare forma al tuo mondo interiore e di restare presente a te stessə mentre ti doni agli altri, perché anche l'oceano ha bisogno di una riva.",
+        "domanda": "Dove finisci tu e dove iniziano gli altri?"
+      },
+      "simbolo": "i due pesci"
+    }
+  },
+  "nakshatra": {
+    "Ashwini": {
+      "divinita": "Ashvini Kumara, i gemelli guaritori",
+      "simbolo": "testa di cavallo",
+      "essenza": "rapidità, guarigione, la forza di chi ricomincia"
+    },
+    "Bharani": {
+      "divinita": "Yama, signore della soglia",
+      "simbolo": "yoni, il grembo",
+      "essenza": "portare a compimento, la capacità di contenere nascita e trasformazione"
+    },
+    "Krittika": {
+      "divinita": "Agni, il fuoco",
+      "simbolo": "lama, fiamma",
+      "essenza": "purificazione, discernimento, la chiarezza che separa"
+    },
+    "Rohini": {
+      "divinita": "Prajapati, il creatore",
+      "simbolo": "carro trainato da buoi",
+      "essenza": "fertilità, bellezza, la crescita lenta di ciò che è amato"
+    },
+    "Mrigashira": {
+      "divinita": "Soma, la Luna",
+      "simbolo": "testa di cervo",
+      "essenza": "ricerca, curiosità, un desiderio gentile che esplora"
+    },
+    "Ardra": {
+      "divinita": "Rudra, la tempesta",
+      "simbolo": "goccia, lacrima",
+      "essenza": "intensità, trasformazione, la pioggia che segue il temporale"
+    },
+    "Punarvasu": {
+      "divinita": "Aditi, madre dello spazio",
+      "simbolo": "faretra di frecce",
+      "essenza": "ritorno, rinnovamento, la fiducia di chi torna a casa"
+    },
+    "Pushya": {
+      "divinita": "Brihaspati, il maestro",
+      "simbolo": "fiore, la mammella della vacca",
+      "essenza": "nutrimento, protezione, la cura che fa crescere"
+    },
+    "Ashlesha": {
+      "divinita": "i Naga, gli spiriti serpente",
+      "simbolo": "serpente avvolto",
+      "essenza": "profondità, intuito, il potere di ciò che abbraccia"
+    },
+    "Magha": {
+      "divinita": "i Pitri, gli antenati",
+      "simbolo": "trono",
+      "essenza": "radici, lignaggio, la dignità di ciò che si eredita"
+    },
+    "Purva Phalguni": {
+      "divinita": "Bhaga, la buona sorte",
+      "simbolo": "amaca, le gambe anteriori del letto",
+      "essenza": "piacere, riposo, la gioia della relazione"
+    },
+    "Uttara Phalguni": {
+      "divinita": "Aryaman, il patto",
+      "simbolo": "le gambe posteriori del letto",
+      "essenza": "lealtà, impegno, l'amicizia che sostiene"
+    },
+    "Hasta": {
+      "divinita": "Savitr, il sole che sorge",
+      "simbolo": "mano aperta",
+      "essenza": "abilità, guarigione, la capacità di dare forma"
+    },
+    "Chitra": {
+      "divinita": "Tvashtar, l'artefice celeste",
+      "simbolo": "gioiello luminoso",
+      "essenza": "bellezza, creatività, l'arte di costruire"
+    },
+    "Swati": {
+      "divinita": "Vayu, il vento",
+      "simbolo": "germoglio mosso dal vento",
+      "essenza": "indipendenza, adattabilità, la libertà che si piega senza spezzarsi"
+    },
+    "Vishakha": {
+      "divinita": "Indra e Agni",
+      "simbolo": "arco trionfale",
+      "essenza": "determinazione, scopo, la tenacia di chi ha una meta"
+    },
+    "Anuradha": {
+      "divinita": "Mitra, l'amicizia",
+      "simbolo": "fiore di loto",
+      "essenza": "devozione, connessione, la fioritura in condizioni difficili"
+    },
+    "Jyeshtha": {
+      "divinita": "Indra, re degli dei",
+      "simbolo": "amuleto, orecchino",
+      "essenza": "responsabilità, protezione, la forza di chi è maggiore"
+    },
+    "Mula": {
+      "divinita": "Nirriti, la dissoluzione",
+      "simbolo": "radici legate insieme",
+      "essenza": "ricerca della radice, sradicamento, ciò che si scopre scavando"
+    },
+    "Purva Ashadha": {
+      "divinita": "Apas, le acque",
+      "simbolo": "ventaglio",
+      "essenza": "invincibilità, purificazione, la forza che rinnova"
+    },
+    "Uttara Ashadha": {
+      "divinita": "i Vishvadeva, gli dei universali",
+      "simbolo": "zanna d'elefante",
+      "essenza": "vittoria duratura, integrità, l'impegno verso ciò che è giusto"
+    },
+    "Shravana": {
+      "divinita": "Vishnu, il preservatore",
+      "simbolo": "orecchio, tre impronte",
+      "essenza": "ascolto, apprendimento, la saggezza che arriva attraverso l'udito"
+    },
+    "Dhanishta": {
+      "divinita": "i Vasu, gli dei dell'abbondanza",
+      "simbolo": "tamburo",
+      "essenza": "ritmo, prosperità, la musica che unisce"
+    },
+    "Shatabhisha": {
+      "divinita": "Varuna, le acque cosmiche",
+      "simbolo": "cerchio vuoto",
+      "essenza": "guarigione, mistero, i cento rimedi"
+    },
+    "Purva Bhadrapada": {
+      "divinita": "Aja Ekapada, il fuoco che non nasce",
+      "simbolo": "spada, le gambe anteriori della pira",
+      "essenza": "trasformazione, intensità, il fuoco della ricerca spirituale"
+    },
+    "Uttara Bhadrapada": {
+      "divinita": "Ahir Budhnya, il serpente degli abissi",
+      "simbolo": "le gambe posteriori della pira",
+      "essenza": "profondità, saggezza, la calma delle acque profonde"
+    },
+    "Revati": {
+      "divinita": "Pushan, il nutritore e protettore dei viaggi",
+      "simbolo": "pesce, tamburo",
+      "essenza": "compassione, protezione, il passaggio sicuro verso il nuovo"
+    }
+  },
+  "dasha": {
+    "Ketu": "un tempo di distacco e interiorità: ciò che non è più essenziale tende a cadere, e lo sguardo si volge verso dentro.",
+    "Venere": "un tempo di relazioni, bellezza e piacere: si impara cosa si ama davvero e quanto ci si permette di riceverlo.",
+    "Sole": "un tempo di identità e direzione: emergono la volontà, il rapporto con l'autorità e il bisogno di essere vistə.",
+    "Luna": "un tempo emotivo e nutritivo: casa, famiglia e bisogni profondi chiedono attenzione e cura.",
+    "Marte": "un tempo di azione e coraggio: energia, conflitti e decisioni spingono a prendere posizione.",
+    "Rahu": "un tempo di desiderio e trasformazione: spinte verso il nuovo, l'ignoto, ciò che non si è ancora vissuto.",
+    "Giove": "un tempo di espansione e senso: crescita, insegnamenti e incontri che ampliano la visione.",
+    "Saturno": "un tempo di struttura e maturazione: si costruisce con pazienza, e la fatica diventa maestra.",
+    "Mercurio": "un tempo di apprendimento e comunicazione: parola, studio, scambi e nuove competenze."
+  },
+  "invito": {
+    "titolo": "Questo è solo l'inizio",
+    "testo": "Ascendente e Luna sono soltanto due fili di una trama molto più ampia: il tema natale prende senso davvero quando viene letto nella sua interezza – il Sole, le case, gli aspetti, gli yoga, i cicli che stai attraversando – dentro la tua storia e il momento che stai vivendo. Se senti che qualcosa di ciò che hai letto ti riguarda, possiamo guardarlo insieme.",
+    "bottone": "Prenota una lettura del tema",
+    "link": "https://beatricelongari.com/tema-natale/"
+  }
+}
