@@ -19,7 +19,10 @@ from .carta_svg import carta_svg
 
 QUI = Path(__file__).parent
 TESTI = json.loads((QUI / "testi.json").read_text(encoding="utf-8"))
-EMAIL_OBBLIGATORIA = os.getenv("EMAIL_OBBLIGATORIA", "si").lower() in ("si", "sì", "true", "1", "yes")
+SI = ("si", "sì", "true", "1", "yes")
+EMAIL_OBBLIGATORIA = os.getenv("EMAIL_OBBLIGATORIA", "si").lower() in SI
+# Iscrizione alla newsletter (con il manuale in regalo): facoltativa, salvo NEWSLETTER_OBBLIGATORIA=si
+NEWSLETTER_OBBLIGATORIA = os.getenv("NEWSLETTER_OBBLIGATORIA", "no").lower() in SI
 
 app = FastAPI(
     title="API Jyotish",
@@ -88,6 +91,8 @@ def tema_natale(req: Richiesta, request: Request, background: BackgroundTasks) -
         raise HTTPException(422, "Inserisci la tua email per ricevere il tema.")
     if req.email and not req.consenso_privacy:
         raise HTTPException(422, "Per continuare serve la presa visione dell'informativa privacy.")
+    if req.email and NEWSLETTER_OBBLIGATORIA and not req.consenso_newsletter:
+        raise HTTPException(422, "Per ricevere la lettura e il manuale in regalo, spunta anche l'iscrizione.")
 
     tema = _calcola(req)
     per_chiave = {p["chiave"]: p for p in tema["pianeti"]}
@@ -125,7 +130,7 @@ def carta(data: str, ora: str, lat: float, lon: float,
 @app.get("/api/configurazione")
 def configurazione() -> dict:
     """Usata dalla pagina per sapere se chiedere l'email."""
-    return {"email_obbligatoria": EMAIL_OBBLIGATORIA,
+    return {"email_obbligatoria": EMAIL_OBBLIGATORIA, "newsletter_obbligatoria": NEWSLETTER_OBBLIGATORIA,
             "privacy_url": os.getenv("PRIVACY_URL", "https://beatricelongari.com/privacy-policy/")}
 
 
