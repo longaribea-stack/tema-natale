@@ -94,6 +94,34 @@
                      border-radius:50%; animation:gira 1.4s linear infinite; }
   @keyframes gira { to { transform:rotate(360deg); } }
 
+  /* ── Ruota del cielo (sfondo animato del percorso) ─── */
+  .ruota { position:fixed; z-index:0; pointer-events:none; width:min(92vh, 900px); aspect-ratio:1;
+           right:calc(min(92vh, 900px) * -0.38); top:50%; transform:translateY(-50%);
+           transition:opacity 1s ease, width 1.2s ease, right 1.2s ease; opacity:.22; }
+  .ruota-giro { width:100%; height:100%; transition:transform 1.4s cubic-bezier(.4,.1,.2,1); }
+  .ruota-parallasse { width:100%; height:100%; transition:transform .6s ease-out; }
+  .ruota svg { width:100%; height:100%; display:block; overflow:visible; }
+  .ruota .anello-esterno { transform-origin:500px 500px; animation:ruota 260s linear infinite; }
+  .ruota .anello-interno { transform-origin:500px 500px; animation:ruota 190s linear infinite reverse; }
+  .ruota .cuore { transform-origin:500px 500px; animation:respira 9s ease-in-out infinite; }
+  @keyframes ruota { to { transform:rotate(360deg); } }
+  @keyframes respira { 50% { transform:scale(1.04); opacity:.8; } }
+  body.in-attesa .ruota { opacity:.26; right:calc(50% - min(92vh, 900px) / 2); }
+  body.in-attesa .ruota .anello-esterno { animation-duration:26s; }
+  body.in-attesa .ruota .anello-interno { animation-duration:20s; }
+  body.risultato .ruota { opacity:0; }
+  body.in-attesa .attesa .cerchio { display:none; }
+  .attesa h2, .attesa p { position:relative; text-shadow:0 0 18px var(--avorio), 0 0 6px var(--avorio); }
+  .percorso { position:relative; z-index:1; }
+  @media (max-width:760px) {
+    .ruota { width:150vw; right:-75vw; top:42%; opacity:.13; }
+    body.in-attesa .ruota { right:-25vw; opacity:.3; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ruota .anello-esterno, .ruota .anello-interno, .ruota .cuore { animation:none; }
+    .ruota-giro, .ruota-parallasse { transition:none; }
+  }
+
   /* ── Risultato ─────────────────────────────────────── */
   #risultato { display:none; }
   .testata { text-align:center; padding:70px 20px 34px; max-width:720px; margin:0 auto; }
@@ -135,6 +163,7 @@
 </style>
 </head>
 <body>
+<div class="ruota" aria-hidden="true"><div class="ruota-parallasse"><div class="ruota-giro"><svg viewBox="0 0 1000 1000" id="ruota-svg"></svg></div></div></div>
 
 <div class="percorso" id="percorso">
   <div class="barra"><span id="avanzamento"></span></div>
@@ -301,7 +330,58 @@ document.getElementById("scelte").addEventListener("click", e => {
   setTimeout(() => mostra(indice("specchio")), 250);
 });
 
+// ── Ruota del cielo ─────────────────────────────────
+(() => {
+  const RASHI = ["Mesha","Vrishabha","Mithuna","Karka","Simha","Kanya","Tula","Vrishchika","Dhanu","Makara","Kumbha","Meena"];
+  const NAK = ["Ashwini","Bharani","Krittika","Rohini","Mrigashira","Ardra","Punarvasu","Pushya","Ashlesha","Magha",
+    "Purva Phalguni","Uttara Phalguni","Hasta","Chitra","Swati","Vishakha","Anuradha","Jyeshtha","Mula","Purva Ashadha",
+    "Uttara Ashadha","Shravana","Dhanishta","Shatabhisha","Purva Bhadrapada","Uttara Bhadrapada","Revati"];
+  const C = 500, col = "var(--petrolio)", acc = "var(--bordeaux)";
+  const pt = (r, g) => [C + r * Math.cos((g - 90) * Math.PI / 180), C + r * Math.sin((g - 90) * Math.PI / 180)];
+  const linea = (r1, r2, g, w = 1) => { const [a, b] = pt(r1, g), [c, d] = pt(r2, g);
+    return `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="${col}" stroke-width="${w}"/>`; };
+  const cerchio = (r, w = 1, c = col) => `<circle cx="${C}" cy="${C}" r="${r}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
+  const testo = (r, g, t, size, colore = col) => { const [x, y] = pt(r, g);
+    return `<text x="${x}" y="${y}" font-size="${size}" fill="${colore}" text-anchor="middle" dominant-baseline="central"
+      transform="rotate(${g} ${x} ${y})" font-family="var(--testo)" letter-spacing="2">${t}</text>`; };
+
+  // anello esterno: le 27 nakshatra, con i 108 pada
+  let est = cerchio(492, 1.2) + cerchio(440, 1);
+  for (let i = 0; i < 108; i++) est += linea(440, i % 4 === 0 ? 492 : 452, i * 360 / 108, i % 4 === 0 ? 1.1 : .6);
+  NAK.forEach((n, i) => est += testo(466, (i + .5) * 360 / 27, n.toUpperCase(), 10.5));
+  // anello interno: i 12 rashi
+  let int = cerchio(420, 1) + cerchio(330, 1.4, acc) + cerchio(318, .8);
+  for (let i = 0; i < 12; i++) int += linea(318, 420, i * 30, 1);
+  for (let i = 0; i < 72; i++) int += linea(410, 420, i * 5, .6);
+  RASHI.forEach((r, i) => int += testo(375, i * 30 + 15, r.toUpperCase(), 17, i % 3 === 0 ? acc : col));
+  // cuore: il rombo nord-indiano a petali, nel cerchio
+  const q = 205, k = 0.56;
+  const petali = [[0,-1],[1,0],[0,1],[-1,0]].map(([dx, dy], i, arr) => {
+    const [nx, ny] = arr[(i + 1) % 4];
+    const ax = C + dx * q, ay = C + dy * q, bx = C + nx * q, by = C + ny * q;
+    const mx = C + (dx + nx) * q * k * .5, my = C + (dy + ny) * q * k * .5;
+    return `M${ax} ${ay} Q${mx} ${my} ${bx} ${by}`; }).join(" ");
+  const cuore = `<g class="cuore">${cerchio(290, .8)}
+    <rect x="${C - q}" y="${C - q}" width="${2 * q}" height="${2 * q}" fill="none" stroke="${col}" stroke-width="1"/>
+    <line x1="${C - q}" y1="${C - q}" x2="${C + q}" y2="${C + q}" stroke="${col}"/><line x1="${C + q}" y1="${C - q}" x2="${C - q}" y2="${C + q}" stroke="${col}"/>
+    <path d="${petali}" fill="none" stroke="${acc}" stroke-width="1.3"/>${cerchio(6, 1.2, acc)}</g>`;
+  document.getElementById("ruota-svg").innerHTML =
+    `<g class="anello-esterno">${est}</g><g class="anello-interno">${int}</g>${cuore}`;
+
+  // la ruota segue appena il puntatore (solo con il mouse)
+  const par = document.querySelector(".ruota-parallasse");
+  if (matchMedia("(pointer: fine)").matches && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    addEventListener("pointermove", e => {
+      const dx = (e.clientX / innerWidth - .5) * 24, dy = (e.clientY / innerHeight - .5) * 24;
+      par.style.transform = `translate(${dx}px, ${dy}px) rotate(${dx / 3}deg)`;
+    });
+  }
+})();
+const giraRuota = n => { document.querySelector(".ruota-giro").style.transform = `rotate(${-30 * n}deg)`; };
+
 function mostra(n) {
+  giraRuota(n);
+  document.body.classList.toggle("in-attesa", passi[n].dataset.tipo === "attesa");
   passi[corrente].classList.remove("attivo");
   corrente = n;
   passi[n].classList.add("attivo");
@@ -454,12 +534,15 @@ function disegna(t) {
   document.getElementById("r-impostazioni").textContent =
     `Zodiaco siderale · ayanamsa ${i.ayanamsa} ${i.ayanamsa_valore} · case per segno intero · nodi ${i.nodi} · fuso ${i.fuso_usato}`;
 
+  document.body.classList.remove("in-attesa");
+  document.body.classList.add("risultato");
   document.getElementById("percorso").style.display = "none";
   document.getElementById("risultato").style.display = "block";
   window.scrollTo({ top: 0 });
 }
 
 document.getElementById("ricomincia").addEventListener("click", () => {
+  document.body.classList.remove("risultato");
   document.getElementById("risultato").style.display = "none";
   document.getElementById("percorso").style.display = "flex";
   mostra(indice("data"));
