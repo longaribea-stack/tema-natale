@@ -63,6 +63,12 @@
             transition:border-color .2s, background .2s; }
   .scelta:hover, .scelta:focus-visible { border-color:var(--bordeaux); outline:none; }
   .scelta.scelta-attiva { border-color:var(--bordeaux); background:#f6ece3; }
+  .ora-ignota { width:100%; margin-top:12px; text-align:center; font-size:.92rem; }
+  .ora-ignota[aria-pressed="true"] { border-color:var(--bordeaux); background:#f6ece3; }
+  .ora-ignota[aria-pressed="true"]::before { content:"✓  "; color:var(--bordeaux); }
+  input[type=time]:disabled { opacity:.4; }
+  .nota-ora { margin:14px 0 0; font-size:.92rem; }
+  .nota-luna { background:var(--carta); border-left:2px solid var(--bordeaux); padding:18px 22px; font-size:.95rem; margin:0 0 10px; }
   .specchio h2 { font-size:clamp(1.9rem, 5.5vw, 2.6rem); line-height:1.2; margin-bottom:22px; }
   .specchio p { font-size:1.05rem; margin:0 0 34px; }
   input[type=text], input[type=email], input[type=time], select {
@@ -74,6 +80,13 @@
   .riga-azioni { display:flex; justify-content:space-between; align-items:center; margin-top:30px; gap:16px; }
   .errore { color:var(--bordeaux); font-size:.9rem; min-height:1.4em; margin-top:10px; }
   .luogo-box { position:relative; }
+  .luogo-riga { display:flex; gap:8px; }
+  .cerca { font-family:var(--testo); font-weight:700; font-size:.75rem; letter-spacing:.18em; text-transform:uppercase;
+           color:var(--petrolio); background:var(--sabbia); border:0; padding:0 22px; cursor:pointer; flex:none; }
+  .cerca:hover { background:#cbb38f; }
+  .piede { position:relative; z-index:1; text-align:center; font-size:.72rem; letter-spacing:.06em; opacity:.6;
+           padding:24px 20px 30px; max-width:640px; margin:0 auto; line-height:1.6; }
+  .piede a { color:inherit; }
   .suggerimenti { position:absolute; top:100%; left:0; right:0; z-index:5; background:var(--carta);
                   border:1px solid var(--linea); border-top:0; list-style:none; margin:0; padding:0; display:none; }
   .suggerimenti li { padding:11px 16px; cursor:pointer; font-size:.92rem; border-top:1px solid var(--linea); }
@@ -220,15 +233,20 @@
       <h2>A che ora?</h2>
       <p class="guida">Più è precisa, più la lettura è fedele: l'Ascendente cambia segno circa ogni due ore. La trovi sul certificato di nascita.</p>
       <input type="time" name="ora" step="60">
+      <button type="button" class="scelta ora-ignota" id="ora-ignota" aria-pressed="false">Non conosco il mio orario di nascita</button>
+      <p class="guida nota-ora" id="nota-ora" hidden>Nessun problema: la tua lettura partirà dalla Luna, che nello Jyotish può fare essa stessa da ascendente.</p>
       <div class="errore"></div>
       <div class="riga-azioni"><button type="button" class="indietro">← Indietro</button><button type="button" class="bottone avanti">Continua</button></div>
     </section>
 
     <section class="passo" data-tipo="luogo">
       <h2>Dove sei natə?</h2>
-      <p class="guida">Scrivi la città e scegli dall'elenco.</p>
+      <p class="guida">Scrivi la città, premi "Cerca" e scegli dall'elenco.</p>
       <div class="luogo-box">
-        <input type="text" id="luogo" autocomplete="off" placeholder="Es. Milano">
+        <div class="luogo-riga">
+          <input type="text" id="luogo" autocomplete="off" placeholder="Es. Milano">
+          <button type="button" class="cerca" id="cerca-luogo">Cerca</button>
+        </div>
         <ul class="suggerimenti" id="suggerimenti"></ul>
       </div>
       <input type="hidden" name="lat"><input type="hidden" name="lon">
@@ -288,6 +306,12 @@
   </div>
 </div>
 
+<footer class="piede">
+  La lettura è uno spunto di riflessione e non sostituisce un percorso medico, psicologico o psicoterapeutico.<br>
+  Calcolo con Swiss Ephemeris · <a id="link-sorgente" href="https://github.com/longaribea-stack/tema-natale" target="_blank" rel="noopener">codice sorgente</a> (AGPL) ·
+  ricerca dei luoghi © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>
+</footer>
+
 <script>
 /* Se la pagina è ospitata su un dominio diverso dall'API, indica qui l'indirizzo
    (oppure definisci window.JYOTISH_API prima di questo script). */
@@ -296,6 +320,7 @@ const MESI = ["Gennaio","Febbraio","Marzo","Aprile","Maggio","Giugno","Luglio","
 const f = document.getElementById("modulo");
 const passi = [...document.querySelectorAll(".passo")];
 const CONTATI = passi.filter(p => !["intro", "specchio", "attesa"].includes(p.dataset.tipo));
+let oraIgnota = false;
 let corrente = 0, emailObbligatoria = true, newsletterObbligatoria = false, opzioni = [], motivo = null;
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -309,6 +334,7 @@ fetch(API + "/api/configurazione").then(r => r.json()).then(c => {
   emailObbligatoria = c.email_obbligatoria;
   newsletterObbligatoria = c.newsletter_obbligatoria === true;
   if (c.privacy_url) document.getElementById("link-privacy").href = c.privacy_url;
+  if (c.codice_sorgente) document.getElementById("link-sorgente").href = c.codice_sorgente;
   if (!emailObbligatoria) f.email.placeholder = "La tua email (facoltativa)";
 }).catch(() => {});
 
@@ -404,7 +430,7 @@ function valida(tipo) {
     if (d.getMonth() + 1 !== +f.mese.value) return "Questa data non esiste: controlla il giorno.";
     if (d > new Date()) return "La data è nel futuro.";
   }
-  if (tipo === "ora" && !/^\d{2}:\d{2}/.test(f.ora.value)) return "Indica l'ora di nascita.";
+  if (tipo === "ora" && !oraIgnota && !/^\d{2}:\d{2}/.test(f.ora.value)) return "Indica l'ora di nascita, oppure scegli \"Non conosco il mio orario di nascita\".";
   if (tipo === "luogo" && !f.lat.value) return "Scegli il luogo dall'elenco dei suggerimenti.";
   return "";
 }
@@ -427,28 +453,42 @@ f.addEventListener("keydown", e => {
   }
 });
 
+// Ora sconosciuta: tutto partirà dalla Luna
+document.getElementById("ora-ignota").addEventListener("click", e => {
+  oraIgnota = !oraIgnota;
+  e.currentTarget.setAttribute("aria-pressed", oraIgnota);
+  f.ora.disabled = oraIgnota;
+  document.getElementById("nota-ora").hidden = !oraIgnota;
+  errore("");
+});
+
 // Ricerca della città (OpenStreetMap · Nominatim)
 const luogo = document.getElementById("luogo"), lista = document.getElementById("suggerimenti");
-let timer, risultati = [], selezionato = -1;
+let risultati = [], selezionato = -1;
 function scegli(d) {
   luogo.value = d.display_name.split(",").slice(0, 3).join(",").trim();
   f.lat.value = d.lat; f.lon.value = d.lon;
   lista.style.display = "none"; errore("");
 }
-luogo.addEventListener("input", () => {
-  f.lat.value = f.lon.value = "";
-  clearTimeout(timer);
+// La ricerca parte solo quando la persona preme "Cerca" o Invio: le regole di OpenStreetMap
+// non permettono i suggerimenti automatici mentre si scrive.
+let ultimaRicerca = 0;
+async function cercaLuogo() {
   const q = luogo.value.trim();
-  if (q.length < 3) { lista.style.display = "none"; return; }
-  timer = setTimeout(async () => {
-    try {
-      const r = await fetch("https://nominatim.openstreetmap.org/search?format=json&limit=6&featuretype=settlement&accept-language=it&q=" + encodeURIComponent(q));
-      risultati = await r.json(); selezionato = -1;
-      lista.innerHTML = risultati.map((d, i) => `<li data-i="${i}">${esc(d.display_name)}</li>`).join("");
-      lista.style.display = risultati.length ? "block" : "none";
-    } catch { lista.style.display = "none"; errore("Non riesco a cercare le città in questo momento. Riprova tra poco."); }
-  }, 450);
-});
+  if (q.length < 2) return errore("Scrivi il nome della città.");
+  if (Date.now() - ultimaRicerca < 1100) return;          // al massimo una richiesta al secondo
+  ultimaRicerca = Date.now();
+  errore("");
+  try {
+    const r = await fetch("https://nominatim.openstreetmap.org/search?format=json&limit=6&featuretype=settlement&accept-language=it&q=" + encodeURIComponent(q));
+    risultati = await r.json(); selezionato = -1;
+    lista.innerHTML = risultati.map((d, i) => `<li data-i="${i}">${esc(d.display_name)}</li>`).join("");
+    lista.style.display = risultati.length ? "block" : "none";
+    if (!risultati.length) errore("Non trovo questa città: prova a scriverla in un altro modo.");
+  } catch { lista.style.display = "none"; errore("Non riesco a cercare le città in questo momento. Riprova tra poco."); }
+}
+luogo.addEventListener("input", () => { f.lat.value = f.lon.value = ""; lista.style.display = "none"; });
+document.getElementById("cerca-luogo").addEventListener("click", cercaLuogo);
 lista.addEventListener("click", e => { const li = e.target.closest("li"); if (li) scegli(risultati[+li.dataset.i]); });
 luogo.addEventListener("keydown", e => {
   const voci = [...lista.children];
@@ -459,7 +499,8 @@ luogo.addEventListener("keydown", e => {
   } else if (e.key === "Enter") {
     e.preventDefault();
     if (lista.style.display === "block" && risultati.length) scegli(risultati[Math.max(selezionato, 0)]);
-    else passi[corrente].querySelector(".avanti").click();
+    else if (f.lat.value) passi[corrente].querySelector(".avanti").click();
+    else cercaLuogo();
   }
 });
 
@@ -477,7 +518,8 @@ f.addEventListener("submit", async e => {
     const r = await fetch(API + "/api/tema-natale", {
       method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
-        data: `${f.anno.value}-${f.mese.value}-${f.giorno.value}`, ora: f.ora.value.slice(0, 5),
+        data: `${f.anno.value}-${f.mese.value}-${f.giorno.value}`,
+        ora: oraIgnota ? "12:00" : f.ora.value.slice(0, 5), ora_sconosciuta: oraIgnota,
         lat: +f.lat.value, lon: +f.lon.value, luogo: luogo.value, nome: f.nome.value.trim(),
         email: email || null, consenso_privacy: f.consenso_privacy.checked,
         consenso_newsletter: f.consenso_newsletter.checked, motivo, sito_web: f.sito_web.value
@@ -501,10 +543,14 @@ function disegna(t) {
   const L = t.lettura;
   document.getElementById("r-titolo").textContent = nome ? `${nome}, ecco i primi fili del tuo cielo` : "Ecco i primi fili del tuo cielo";
   document.getElementById("r-apertura").textContent = L.apertura;
-  document.getElementById("r-dati").textContent = `${formattaData(t.nascita.data)} · ore ${t.nascita.ora} · ${t.nascita.luogo || ""}`;
+  document.getElementById("r-dati").textContent =
+    `${formattaData(t.nascita.data)} · ${t.nascita.ora_sconosciuta ? "ora non nota · carta lunare" : "ore " + t.nascita.ora} · ${t.nascita.luogo || ""}`;
+  document.querySelector(".legenda").innerHTML = L.senza_ora
+    ? "Carta lunare: la Luna (MO) è nella prima casa · SU Sole · MA Marte · ME Mercurio · JP Giove · VE Venere · SA Saturno · RA Rahu · KE Ketu · <u>sottolineato</u>: retrogrado"
+    : "AS Ascendente · SU Sole · MO Luna · MA Marte · ME Mercurio · JP Giove · VE Venere · SA Saturno · RA Rahu · KE Ketu · <u>sottolineato</u>: retrogrado";
   document.getElementById("r-carta").innerHTML = t.carta_svg;
 
-  document.getElementById("r-punti").innerHTML = L.punti.map(p => `
+  document.getElementById("r-punti").innerHTML = (L.nota ? `<p class="nota-luna">${esc(L.nota)}</p>` : "") + L.punti.map(p => `
     <article class="punto">
       <div><span class="numero">${esc(p.numero)}.</span><span class="occhiello tema">${esc(p.tema)}</span></div>
       <h2>${esc(p.titolo)}</h2>
@@ -521,12 +567,14 @@ function disegna(t) {
   document.getElementById("r-invito").innerHTML = `<div class="occhiello">Lettura del tema natale</div><h2>${esc(inv.titolo)}</h2>
     <p>${esc(L.invito_testo || inv.testo)}</p><a class="bottone" href="${esc(inv.link)}" target="_blank" rel="noopener">${esc(inv.bottone)}</a>`;
 
-  const righe = [{ sigla: "AS", nome: "Ascendente", ...t.lagna, casa: 1 }, ...t.pianeti];
+  const righe = L.senza_ora ? t.pianeti : [{ sigla: "AS", nome: "Ascendente", ...t.lagna, casa: 1 }, ...t.pianeti];
   document.getElementById("r-tabella").innerHTML =
     `<tr><th></th><th>Graha</th><th>Segno</th><th>Gradi</th><th>Nakshatra</th><th>Pada</th><th>Casa</th></tr>` +
     righe.map(p => `<tr><td class="sigla">${p.sigla}</td><td>${esc(p.nome)}${p.retrogrado ? " (R)" : ""}</td>
       <td>${esc(p.rashi)}</td><td>${esc(p.gradi_testo)}</td><td>${esc(p.nakshatra)}</td><td>${p.pada}</td><td>${p.casa}</td></tr>`).join("");
-  document.getElementById("r-maha").innerHTML = `<tr><th>Mahadasha</th><th>Dal</th><th>Al</th></tr>` +
+  document.getElementById("r-maha").innerHTML =
+    (L.date_indicative ? `<caption style="caption-side:bottom;text-align:left;font-size:.8rem;opacity:.7;padding-top:10px">${esc(L.date_indicative)}</caption>` : "") +
+    `<tr><th>Mahadasha</th><th>Dal</th><th>Al</th></tr>` +
     t.dasha.mahadasha.map(m => `<tr class="${m.in_corso ? "ora" : ""}"><td>${esc(m.signore)}${m.in_corso ? " · ora" : ""}</td>
       <td>${breve(m.inizio)}</td><td>${breve(m.fine)}</td></tr>`).join("");
 
