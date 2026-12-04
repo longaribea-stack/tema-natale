@@ -39,6 +39,85 @@ def _mese_anno(data: str) -> str:
     return f"{MESI[int(m) - 1]} {a}"
 
 
+def _luna_e_signore(per_chiave: dict) -> str:
+    """Per la carta lunare: dove si trova il signore del segno della Luna, contando dalla Luna."""
+    luna = per_chiave["luna"]
+    signore = SIGNORE_SEGNO[luna["rashi_numero"] - 1]
+    ps = per_chiave[CHIAVE[signore]]
+    if signore == "Luna":
+        return "La Luna governa il suo stesso segno: la tua mente ha radici proprie, e sa nutrirsi da sé."
+    nome = ARTICOLO.get(signore, signore)
+    return (f"{nome[0].upper() + nome[1:]}, che governa il segno della tua Luna, si trova nella "
+            f"{T['casa_breve'][str(ps['casa'])]} contata dalla Luna: {T['signore_lagna_in_casa'][str(ps['casa'])]}.")
+
+
+def componi_lunare(tema: dict, motivo: str | None, incertezza: dict) -> dict:
+    """Lettura per chi non conosce l'ora di nascita: tutto parte dalla Luna (Chandra Lagna)."""
+    per_chiave = {p["chiave"]: p for p in tema["pianeti"]}
+    luna, sole = per_chiave["luna"], per_chiave["sole"]
+    rm, rs = luna["rashi"], sole["rashi"]
+    el_m, el_s = BASE["rashi"][rm]["elemento"], BASE["rashi"][rs]["elemento"]
+    S = T["senza_ora"]
+    punti = []
+
+    t = T["luna"][rm]
+    punti.append({
+        "tema": "Luna", **t, "ponte": _ponte("luna", rm, motivo),
+        "prova": (f"La tua Luna è in {rm} ({BASE['rashi'][rm]['italiano']}), nella nakshatra "
+                  f"{luna['nakshatra']}: {T['nakshatra_luna'][luna['nakshatra']]}. {_luna_e_signore(per_chiave)}"),
+    })
+
+    t = T["frizione"][f"{el_s}-{el_m}"]
+    prova = (f"Sole ({rs}) e Luna ({rm}) sono entrambi segni {ELEMENTO_DI[el_s]}." if el_s == el_m else
+             f"Il tuo Sole è un segno {ELEMENTO_DI[el_s]} ({rs}), la tua Luna un segno {ELEMENTO_DI[el_m]} ({rm}).")
+    punti.append({"tema": "Sole e Luna", **t, "prova": prova,
+                  "ponte": _ponte("frizione", f"{el_s}-{el_m}", motivo)})
+
+    note = [S["nota"]]
+    if incertezza.get("luna"):
+        a, b = incertezza["luna"]
+        note.append(S["luna_cambia"].replace("{a}", a).replace("{b}", b).replace("{mezzo}", rm))
+    elif incertezza.get("nakshatra"):
+        a, b = incertezza["nakshatra"]
+        note.append(S["nakshatra_cambia"].replace("{a}", a).replace("{b}", b).replace("{mezzo}", luna["nakshatra"]))
+
+    if incertezza.get("mahadasha"):
+        note.append(S["dasha_incerta"])
+    else:
+        punto = _punto_dasha(tema, motivo, con_antardasha=not incertezza.get("antardasha"))
+        if punto:
+            punti.append(punto)
+
+    for i, p in enumerate(punti):
+        p["numero"] = ROMANI[i]
+    o = opzione(motivo)
+    chiusura = dict(T["chiusura"])
+    if o:
+        chiusura["testo"] += " " + T["chiusura_motivo"][o["id"]]
+    return {"apertura": o["apertura"] if o else "", "punti": punti, "chiusura": chiusura,
+            "invito_testo": (T["invito_motivo"][o["id"]] if o else BASE["invito"]["testo"]) + " " + S["invito_aggiunta"],
+            "nota": " ".join(note), "senza_ora": True, "date_indicative": S["date_indicative"]}
+
+
+def _punto_dasha(tema: dict, motivo: str | None, con_antardasha: bool = True) -> dict | None:
+    d = tema["dasha"]
+    md = next((m for m in d["mahadasha"] if m["in_corso"]), None)
+    ad = next((a for a in d["antardasha_corrente"] if a["in_corso"]), None) if con_antardasha else None
+    if not md:
+        return None
+    t = T["dasha"][md["signore"]]
+    svolta, prova = "", f"Mahadasha di {md['signore']}, dal {md['inizio'][:4]} al {md['fine'][:4]}"
+    if ad:
+        if ad["signore"] == md["signore"]:
+            svolta = T["antardasha_stessa"]
+        else:
+            svolta = (T["antardasha_testo"].replace("{fine}", _mese_anno(ad["fine"]))
+                      .replace("{pianeta}", ad["signore"]).replace("{clausola}", T["antardasha"][ad["signore"]]))
+        prova += f" · sottofase (Antardasha) di {ad['signore']} fino a {_mese_anno(ad['fine'])}"
+    return {"tema": "Il tempo che stai attraversando", **t, "svolta": svolta, "prova": prova + ".",
+            "ponte": _ponte("dasha", md["signore"], motivo)}
+
+
 def componi(tema: dict, motivo: str | None = None) -> dict:
     per_chiave = {p["chiave"]: p for p in tema["pianeti"]}
     lagna, luna = tema["lagna"], per_chiave["luna"]
@@ -74,21 +153,9 @@ def componi(tema: dict, motivo: str | None = None) -> dict:
                   "ponte": _ponte("frizione", f"{el_l}-{el_m}", motivo)})
 
     # IV. Mahadasha e Antardasha
-    d = tema["dasha"]
-    md = next((m for m in d["mahadasha"] if m["in_corso"]), None)
-    ad = next((a for a in d["antardasha_corrente"] if a["in_corso"]), None)
-    if md:
-        t = T["dasha"][md["signore"]]
-        svolta, prova = "", f"Mahadasha di {md['signore']}, dal {md['inizio'][:4]} al {md['fine'][:4]}"
-        if ad:
-            if ad["signore"] == md["signore"]:
-                svolta = T["antardasha_stessa"]
-            else:
-                svolta = (T["antardasha_testo"].replace("{fine}", _mese_anno(ad["fine"]))
-                          .replace("{pianeta}", ad["signore"]).replace("{clausola}", T["antardasha"][ad["signore"]]))
-            prova += f" · sottofase (Antardasha) di {ad['signore']} fino a {_mese_anno(ad['fine'])}"
-        punti.append({"tema": "Il tempo che stai attraversando", **t, "svolta": svolta, "prova": prova + ".",
-                      "ponte": _ponte("dasha", md["signore"], motivo)})
+    punto = _punto_dasha(tema, motivo)
+    if punto:
+        punti.append(punto)
 
     for i, p in enumerate(punti):
         p["numero"] = ROMANI[i]

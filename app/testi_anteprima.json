@@ -704,5 +704,13 @@
     "freno": "Ascendente e Luna sono soltanto due fili. Se senti che qualcosa ti trattiene, la lettura completa può aiutarti a vedere il disegno intero: dove nasce il freno, che cosa protegge, quali risorse il tuo cielo ti offre per muoverti. Se qualcosa di ciò che hai letto ti ha toccatə, possiamo guardarlo insieme.",
     "cambiamento": "Ascendente e Luna sono soltanto due fili. Se stai attraversando un cambiamento, la lettura completa può aiutarti a dare un senso al tempo che stai vivendo: i cicli, le case che si attivano, ciò che sta finendo e ciò che sta nascendo. Se qualcosa di ciò che hai letto ti ha toccatə, possiamo guardarlo insieme.",
     "conoscermi": "Ascendente e Luna sono soltanto due fili. Se desideri conoscerti più a fondo, la lettura completa è il passo successivo: il Sole, tutti i pianeti, le case, le nakshatra e i cicli della tua vita, intrecciati in un unico racconto. Se qualcosa di ciò che hai letto ti ha toccatə, possiamo guardarlo insieme."
+  },
+  "senza_ora": {
+    "nota": "Senza l'ora di nascita non è possibile calcolare l'Ascendente. Per questo la tua lettura parte dalla Luna, che nello Jyotish può fare essa stessa da ascendente (Chandra Lagna): anche la carta qui sopra è costruita a partire da lei. Se davvero non hai modo di conoscere l'ora, nella lettura completa possiamo ricostruire insieme il tuo Ascendente, partendo dagli eventi e dalle svolte della tua vita.",
+    "luna_cambia": "Il giorno della tua nascita la Luna è passata da {a} a {b}: senza l'ora esatta uso la sua posizione a mezzogiorno, in {mezzo}. Se qualcosa non ti risuona, potrebbe dipendere da questo.",
+    "nakshatra_cambia": "Il giorno della tua nascita la Luna è passata dalla nakshatra {a} alla nakshatra {b}: senza l'ora esatta uso la sua posizione a mezzogiorno, in {mezzo}.",
+    "dasha_incerta": "Anche il grande ciclo che stai attraversando dipende dall'ora esatta, per questo qui non lo indico: lo scopriremo nella lettura completa.",
+    "date_indicative": "Senza l'ora esatta queste date sono indicative e possono spostarsi anche di qualche mese.",
+    "invito_aggiunta": "E se non conosci la tua ora di nascita, nella lettura completa possiamo ricostruire insieme il tuo Ascendente."
   }
 }

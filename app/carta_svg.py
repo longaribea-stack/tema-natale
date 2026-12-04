@@ -53,7 +53,7 @@ def _petali() -> str:
     return " ".join(percorsi)
 
 
-def carta_svg(tema: dict, *, linee: str = "#7A2F3A", testo: str = "#2F4A57",
+def carta_svg(tema: dict, *, con_ascendente: bool = True, linee: str = "#7A2F3A", testo: str = "#2F4A57",
               numeri: str = "#7A2F3A", sfondo: str = "#FDF8F2",
               font: str = "'Lenia Sans', Eosbodycustomfont, 'Helvetica Neue', Arial, sans-serif") -> str:
     out = [
@@ -69,7 +69,7 @@ def carta_svg(tema: dict, *, linee: str = "#7A2F3A", testo: str = "#2F4A57",
         (nx, ny), (px, py) = (_s(*p) for p in _POS[n])
         out.append(f'<text x="{nx}" y="{ny}" font-size="18" fill="{numeri}" '
                    f'text-anchor="middle" dominant-baseline="central">{c["rashi_numero"]}</text>')
-        sigle = (["AS"] if n == 1 else []) + c["pianeti"]
+        sigle = (["AS"] if n == 1 and con_ascendente else []) + c["pianeti"]
         if not sigle:
             continue
         retro = set(c.get("retrogradi", []))

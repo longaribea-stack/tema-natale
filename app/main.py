@@ -54,7 +54,8 @@ def _controlla_limite(ip: str) -> None:
 
 class Richiesta(BaseModel):
     data: str = Field(..., examples=["1990-06-15"], description="Data di nascita, AAAA-MM-GG")
-    ora: str = Field(..., examples=["14:30"], description="Ora locale di nascita, HH:MM")
+    ora: str = Field("12:00", examples=["14:30"], description="Ora locale di nascita, HH:MM")
+    ora_sconosciuta: bool = Field(False, description="Ora non nota: carta e lettura partono dalla Luna")
     lat: float = Field(..., examples=[45.4642], description="Latitudine (nord positiva)")
     lon: float = Field(..., examples=[9.19], description="Longitudine (est positiva)")
     luogo: str | None = Field(None, examples=["Milano"], description="Solo descrittivo")
@@ -72,13 +73,41 @@ class Richiesta(BaseModel):
     sito_web: str | None = Field(None, description="Campo trappola per i bot: deve restare vuoto")
 
 
-def _calcola(req: Richiesta) -> dict:
+def _eta(data: str) -> int:
+    from datetime import date
+    try:
+        n = date.fromisoformat(data)
+    except ValueError:
+        return 0
+    oggi = date.today()
+    return oggi.year - n.year - ((oggi.month, oggi.day) < (n.month, n.day))
+
+
+def _calcola(req: Richiesta, ora: str | None = None) -> dict:
     try:
         return calcola_tema(DatiNascita(
-            data=req.data, ora=req.ora, lat=req.lat, lon=req.lon,
-            fuso=req.fuso, offset_utc=req.offset_utc, nodo_vero=req.nodo_vero))
+            data=req.data, ora=ora or ("12:00" if req.ora_sconosciuta else req.ora), lat=req.lat, lon=req.lon,
+            fuso=req.fuso, offset_utc=req.offset_utc, nodo_vero=req.nodo_vero, lunare=req.ora_sconosciuta))
     except ErroreInput as e:
         raise HTTPException(status_code=422, detail=str(e))
+
+
+def _incertezza(req: Richiesta, tema: dict) -> dict:
+    """Senza ora: che cosa cambia tra l'inizio e la fine del giorno di nascita."""
+    inizio, fine = _calcola(req, "00:00"), _calcola(req, "23:59")
+    def luna(t): return next(p for p in t["pianeti"] if p["chiave"] == "luna")
+    def md(t): return t["dasha"]["mahadasha_corrente"]
+    def ad(t): return next((a["signore"] for a in t["dasha"]["antardasha_corrente"] if a["in_corso"]), None)
+    out = {}
+    if luna(inizio)["rashi"] != luna(fine)["rashi"]:
+        out["luna"] = (luna(inizio)["rashi"], luna(fine)["rashi"])
+    if luna(inizio)["nakshatra"] != luna(fine)["nakshatra"]:
+        out["nakshatra"] = (luna(inizio)["nakshatra"], luna(fine)["nakshatra"])
+    if not (md(inizio) == md(fine) == md(tema)):
+        out["mahadasha"] = True
+    if not (ad(inizio) == ad(fine) == ad(tema)):
+        out["antardasha"] = True
+    return out
 
 
 @app.post("/api/tema-natale")
@@ -100,18 +129,23 @@ def tema_natale(req: Richiesta, request: Request, background: BackgroundTasks) -
     d = tema["dasha"]
 
     risposta = {
-        "nascita": {"data": req.data, "ora": req.ora, "luogo": req.luogo, "lat": req.lat, "lon": req.lon},
+        "nascita": {"data": req.data, "ora": None if req.ora_sconosciuta else req.ora,
+                    "ora_sconosciuta": req.ora_sconosciuta, "luogo": req.luogo, "lat": req.lat, "lon": req.lon},
         **tema,
-        "lettura": lettura.componi(tema, req.motivo),
+        "lettura": (lettura.componi_lunare(tema, req.motivo, _incertezza(req, tema)) if req.ora_sconosciuta
+                    else lettura.componi(tema, req.motivo)),
         "invito": TESTI["invito"],
     }
     if req.includi_svg:
-        risposta["carta_svg"] = carta_svg(tema)
+        risposta["carta_svg"] = carta_svg(tema, con_ascendente=not req.ora_sconosciuta)
 
-    if req.email:
+    # In Italia sotto i 14 anni il consenso al trattamento dei dati online spetta ai genitori:
+    # la lettura si mostra comunque, ma il contatto non viene inviato a MailerLite.
+    if req.email and _eta(req.data) >= 14:
         background.add_task(
-            mailerlite.iscrivi, email=req.email, nome=req.nome, compleanno=req.data, ora=req.ora,
-            luogo=req.luogo, ascendente=tema["lagna"]["rashi"], luna=luna["rashi"], sole=sole["rashi"],
+            mailerlite.iscrivi, email=req.email, nome=req.nome, compleanno=req.data,
+            ora="sconosciuta" if req.ora_sconosciuta else req.ora,
+            luogo=req.luogo, ascendente="" if req.ora_sconosciuta else tema["lagna"]["rashi"], luna=luna["rashi"], sole=sole["rashi"],
             nakshatra=luna["nakshatra"], mahadasha=d["mahadasha_corrente"],
             newsletter=req.consenso_newsletter, ip=ip or None,
             motivo=(lettura.opzione(req.motivo) or {}).get("etichetta", ""))
@@ -131,6 +165,7 @@ def carta(data: str, ora: str, lat: float, lon: float,
 def configurazione() -> dict:
     """Usata dalla pagina per sapere se chiedere l'email."""
     return {"email_obbligatoria": EMAIL_OBBLIGATORIA, "newsletter_obbligatoria": NEWSLETTER_OBBLIGATORIA,
+            "codice_sorgente": os.getenv("CODICE_SORGENTE_URL", "https://github.com/longaribea-stack/tema-natale"),
             "privacy_url": os.getenv("PRIVACY_URL", "https://beatricelongari.com/privacy-policy/")}
 
 

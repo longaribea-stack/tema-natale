@@ -58,6 +58,7 @@ class DatiNascita:
     fuso: str | None = None          # es. "Europe/Rome"; se assente, dedotto dalle coordinate
     offset_utc: float | None = None  # alternativa al fuso, in ore (es. 5.5); utile per date antiche
     nodo_vero: bool = False          # False = nodo medio (uso più diffuso), True = nodo vero
+    lunare: bool = False             # True = carta lunare (Chandra Lagna): la Luna fa da prima casa
 
 
 def _gradi_in_testo(g: float) -> str:
@@ -192,6 +193,8 @@ def calcola_tema(d: DatiNascita) -> dict:
     _, ascmc = swe.houses_ex(jd, d.lat, d.lon, b"W", swe.FLG_SIDEREAL)
     lagna = _posizione(ascmc[0])
     lagna_i = lagna["rashi_numero"] - 1
+    if d.lunare:   # ora di nascita sconosciuta: la Luna fa da Ascendente (Chandra Lagna)
+        lagna_i = int(swe.calc_ut(jd, swe.MOON, FLAGS)[0][0] // 30)
 
     def casa(rashi_numero: int) -> int:
         return (rashi_numero - 1 - lagna_i) % 12 + 1
@@ -241,6 +244,7 @@ def calcola_tema(d: DatiNascita) -> dict:
             "nodi": "veri" if d.nodo_vero else "medi",
             "fuso_usato": fuso,
             "ora_utc": utc.strftime("%Y-%m-%d %H:%M:%S"),
+            "riferimento": "Chandra Lagna (carta lunare)" if d.lunare else "Lagna (Ascendente)",
         },
         "lagna": lagna,
         "pianeti": pianeti,
