@@ -139,9 +139,9 @@ def tema_natale(req: Richiesta, request: Request, background: BackgroundTasks) -
     if req.includi_svg:
         risposta["carta_svg"] = carta_svg(tema, con_ascendente=not req.ora_sconosciuta)
 
-    # In Italia sotto i 14 anni il consenso al trattamento dei dati online spetta ai genitori:
-    # la lettura si mostra comunque, ma il contatto non viene inviato a MailerLite.
-    if req.email and _eta(req.data) >= 14:
+    # A MailerLite arriva solo chi ha scelto il regalo (iscrizione alla newsletter) ed è maggiorenne,
+    # come dice l'informativa privacy del sito. La lettura si mostra comunque a tuttə.
+    if req.email and req.consenso_newsletter and _eta(req.data) >= 18:
         background.add_task(
             mailerlite.iscrivi, email=req.email, nome=req.nome, compleanno=req.data,
             ora="sconosciuta" if req.ora_sconosciuta else req.ora,
